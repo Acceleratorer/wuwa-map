@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-atlas-huanglong-8-8-15",
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Eastern Xuan Peaks",
-  "subtitle": "446 vị trí · 32 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "460 vị trí · 33 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -164,6 +164,14 @@
         "kuro:1524544528017248256",
         "kuro:1524552784429826048",
         "kuro:1524552804830920704",
+        "kuro:1556816157066358784",
+        "kuro:1556816298403422208",
+        "kuro:1556816938991083520",
+        "kuro:1556817034439258112",
+        "kuro:1556817951336685568",
+        "kuro:1556817951500263424",
+        "kuro:1556818717824770048",
+        "kuro:1556818717992542208",
         "kuro:1524544567096229888",
         "kuro:1524180942951137280",
         "kuro:1524838688453148672",
@@ -222,6 +230,11 @@
         "kuro:1528561621104578560",
         "kuro:1528561621280739328",
         "kuro:1524545636064284672",
+        "kuro:1556817482300252160",
+        "kuro:1556817736762880000",
+        "kuro:1556818214888370176",
+        "kuro:1556818473442045952",
+        "kuro:1556818473542709248",
         "kuro:1524545607233290240",
         "kuro:1524545880416047104",
         "kuro:1524545929879474176",
@@ -387,6 +400,7 @@
         "kuro:1528417160940736512",
         "kuro:1524544081907531776",
         "kuro:1524553189859639296",
+        "kuro:1556818917284896768",
         "kuro:1524544052501266432",
         "kuro:1524544863192469504",
         "kuro:1524544891399815168",
@@ -689,9 +703,18 @@
       "imageSrc": "map-packs/private/icons/a42d3e0c9a04c27d98a5.webp"
     },
     {
+      "id": "310001020",
+      "label": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "color": "#9fdb72",
+      "symbol": "•",
+      "groupId": "enemies",
+      "icon": "enemy",
+      "imageSrc": "map-packs/private/icons/f4d155b2bbd01c537e5d.webp"
+    },
+    {
       "id": "320000670",
       "label": "Chúa tể quái thú Ji Breath",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -700,7 +723,7 @@
     {
       "id": "42601620",
       "label": "Shiraren Shigeru",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -709,7 +732,7 @@
     {
       "id": "4028",
       "label": "Chiến lược ba chiều·Bài tập võ thuật",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "activities",
       "icon": "activity",
@@ -718,7 +741,7 @@
     {
       "id": "pzsf",
       "label": "Gió băng phá vỡ rào cản",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "elite-enemies",
       "icon": "elite",
@@ -727,7 +750,7 @@
     {
       "id": "wzdly",
       "label": "Lương Nguyên vô chủ",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -736,7 +759,7 @@
     {
       "id": "310001000",
       "label": "Ji Breath Beast Zun ·Thân thể",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -745,7 +768,7 @@
     {
       "id": "cxxj",
       "label": "cưa tra tấn bị cắt xẻo",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "elite-enemies",
       "icon": "elite",
@@ -754,7 +777,7 @@
     {
       "id": "3530001",
       "label": "Tòa án của sự mất mát và rắc rối",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "bosses",
       "icon": "boss",
@@ -763,7 +786,7 @@
     {
       "id": "68",
       "label": "Nhận hộp chẵn",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -772,7 +795,7 @@
     {
       "id": "69",
       "label": "Fang Ting Yanwu",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -781,7 +804,7 @@
     {
       "id": "71",
       "label": "Kho báu ẩn giấu nguy hiểm",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -790,7 +813,7 @@
     {
       "id": "wbwx",
       "label": "Không có niềm vui hay nỗi buồn",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "elite-enemies",
       "icon": "elite",
@@ -799,7 +822,7 @@
     {
       "id": "72",
       "label": "rèm chuyển hướng",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -808,7 +831,7 @@
     {
       "id": "73",
       "label": "ghế thiền",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -817,7 +840,7 @@
     {
       "id": "77",
       "label": "Thử thách cưỡi máy siêu đám mây",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -826,7 +849,7 @@
     {
       "id": "qzx_02",
       "label": "Rương tiêu chuẩn",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "2",
       "groupId": "collection",
       "icon": "chest",
@@ -835,7 +858,7 @@
     {
       "id": "qzx_03",
       "label": "Rương tinh xảo",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "3",
       "groupId": "collection",
       "icon": "chest",
@@ -844,7 +867,7 @@
     {
       "id": "qzx_01",
       "label": "Rương đơn sơ",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "1",
       "groupId": "collection",
       "icon": "chest",
@@ -853,7 +876,7 @@
     {
       "id": "cx_03",
       "label": "Di sản của thủy triều·Vàng",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -862,7 +885,7 @@
     {
       "id": "cx_02",
       "label": "Di sản thủy triều·Tím",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -871,7 +894,7 @@
     {
       "id": "CS_02",
       "label": "ngọn hải đăng nhỏ",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -3651,6 +3674,118 @@
       "levelId": "0"
     },
     {
+      "id": "kuro:1556816157066358784",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4159.849,
+      "y": 10169.224,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556816298403422208",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4158.946,
+      "y": 10169.224,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556816938991083520",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4329.713,
+      "y": 9972.254,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556817034439258112",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4329.713,
+      "y": 9970.447,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556817482300252160",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4424.584,
+      "y": 9933.402,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556817736762880000",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4542.042,
+      "y": 10079.774,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556817951336685568",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4465.242,
+      "y": 10210.786,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556817951500263424",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4463.435,
+      "y": 10211.689,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556818214888370176",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4708.292,
+      "y": 10034.598,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556818473442045952",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4665.826,
+      "y": 9831.304,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556818473542709248",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4664.922,
+      "y": 9832.207,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556818717824770048",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4116.48,
+      "y": 10486.362,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556818717992542208",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4114.673,
+      "y": 10488.169,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556818917284896768",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 4614.325,
+      "y": 10707.727,
+      "levelId": "0"
+    },
+    {
       "id": "kuro:1524544052501266432",
       "categoryId": "320000670",
       "title": "Chúa tể quái thú Ji Breath",
@@ -4077,7 +4212,7 @@
       "title": "Không có niềm vui hay nỗi buồn",
       "x": 4509,
       "y": 10507.731,
-      "description": "Tầng 56 · 需完成危行任务·雾锁机伶后进入该区域进行挑战",
+      "description": "Tầng 56 · Cần hoàn thành nhiệm vụ nguy hiểm·Máy trạm sương mù trước khi vào khu vực này để thử thách",
       "floorId": "56",
       "levelId": "-4/56"
     },
@@ -4216,6 +4351,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4603.482,
       "y": 10258.673,
+      "description": "Không cần đánh quái, lấy trực tiếp.",
       "levelId": "0"
     },
     {
@@ -4242,7 +4378,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4309.835,
       "y": 10448.414,
-      "description": "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后中间位置采会开启向下的电梯，之后跟着任务一直走，走到第二张图秧秧的位置，暂时别跟着任务跑，朝前方一直走。",
+      "description": "Tầng 56 · Rương kho báu này cần hoàn thành tất cả các nhiệm vụ phụ ở Ẩn Các Sương Mù, sau đó vị trí ở giữa sẽ mở thang máy xuống dưới, sau đó theo nhiệm vụ đi thẳng, đến vị trí YanYan ở bản đồ thứ hai, tạm thời đừng theo nhiệm vụ, cứ đi thẳng về phía trước.",
       "floorId": "56",
       "levelId": "-2/56"
     },
@@ -4252,7 +4388,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4405.609,
       "y": 10452.028,
-      "description": "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后中间位置采会开启向下的电梯，之后跟着任务一直走，走到第二张图电梯这个位置，先去到最下面，走下去就行，有一个基准宝箱。。",
+      "description": "Tầng 56 · Rương kho báu này cần hoàn thành tất cả các nhiệm vụ phụ ở Ẩn Các Sương Mù, sau đó vị trí ở giữa sẽ mở thang máy xuống dưới, sau đó theo nhiệm vụ đi thẳng, đến vị trí thang máy ở bản đồ thứ hai, trước tiên đi xuống dưới cùng, cứ đi xuống là được, sẽ có một rương cơ bản.",
       "floorId": "56",
       "levelId": "-3/56"
     },
@@ -4262,7 +4398,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4259.238,
       "y": 10507.144,
-      "description": "Tầng 57 · 雾隐阁系列任务得最后，在中央区域会开放两个电梯，也就是第三张图的位置，下电梯，之后就会来到第二张图的位置，进入那个水帘洞；进到这里之后，会看到一个任务指引，需要点灯，之后这个基准宝箱就出现了。",
+      "description": "Tầng 57 · Nhiệm vụ series Cốc Ẩn Vũ cuối cùng, ở khu vực trung tâm sẽ mở hai thang máy, đó là vị trí trên bản đồ thứ ba, xuống thang máy, sau đó sẽ đến vị trí bản đồ thứ hai, vào động nước màn; khi vào đây, sẽ thấy một hướng dẫn nhiệm vụ, cần bật đèn, sau đó hòm báu chuẩn này sẽ xuất hiện.",
       "floorId": "57",
       "levelId": "-1/57"
     },
@@ -4362,7 +4498,7 @@
       "title": "Rương tinh xảo",
       "x": 4308.028,
       "y": 10647.191,
-      "description": "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后中间位置采会开启向下的电梯，之后跟着任务一直走，走到千小妹这里，在千小妹这张图的右上角那个板子上，有个精密宝箱，帮助机器人过来，自动获取。。",
+      "description": "Tầng 56 · Hòm báu này cần phải hoàn tất tất cả các nhiệm vụ phụ của Cốc Ẩn Vũ, sau đó vị trí giữa sẽ mở thang cuốn xuống, tiếp theo làm theo nhiệm vụ đi tiếp, đi đến chỗ Thiên Tiểu Muội, trên tấm bảng ở góc phải trên cùng của hình này có một hòm báu tinh xảo, giúp robot đi qua, sẽ tự động nhận được.",
       "floorId": "56",
       "levelId": "-3/56"
     },
@@ -4453,7 +4589,7 @@
       "title": "Rương đơn sơ",
       "x": 4157.139,
       "y": 10507.144,
-      "description": "Tầng 58 · 先接取雾隐阁的任务，然后从第二张图红框位置的雾隐阁入口进入，顺着任务指引走，开了第一个门就能看到。",
+      "description": "Tầng 58 · Trước tiên nhận nhiệm vụ Cốc Ẩn Vũ, sau đó vào Cốc Ẩn Vũ từ lối vào vị trí khung đỏ trên bản đồ thứ hai, đi theo hướng dẫn nhiệm vụ, mở cánh cửa đầu tiên sẽ thấy.",
       "floorId": "58",
       "levelId": "-1/58"
     },
@@ -4463,7 +4599,7 @@
       "title": "Rương đơn sơ",
       "x": 4196.894,
       "y": 10579.426,
-      "description": "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后中间位置采会开启向下的电梯，出了电梯右拐，开一下扫描。",
+      "description": "Tầng 56 · Cần hoàn thành toàn bộ nhiệm vụ phụ ở Wuyin Pavilion. Sau đó thang máy đi xuống sẽ mở ở khu vực trung tâm. Ra khỏi thang máy, rẽ phải và dùng máy quét.",
       "floorId": "56",
       "levelId": "-3/56"
     },
@@ -4473,7 +4609,7 @@
       "title": "Rương đơn sơ",
       "x": 4383.021,
       "y": 10531.539,
-      "description": "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后中间位置采会开启向下的电梯，之后跟着任务一直走，走到第二张图秧秧的位置，暂时别跟着任务跑，朝秧秧左上交心月狐的位置走，开扫描。",
+      "description": "Tầng 56 · Rương kho báu này cần hoàn thành tất cả các nhiệm vụ phụ ở Ẩn Các Sương Mù, sau đó vị trí ở giữa sẽ mở thang máy xuống dưới, sau đó theo nhiệm vụ đi thẳng, đến vị trí YanYan ở bản đồ thứ hai, tạm thời đừng theo nhiệm vụ, đi về phía trên bên trái của YanYan nơi có Hồ Nguyệt Thần, mở quét.",
       "floorId": "56",
       "levelId": "-3/56"
     },
@@ -4483,7 +4619,7 @@
       "title": "Rương đơn sơ",
       "x": 4327.906,
       "y": 10421.308,
-      "description": "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后中间位置采会开启向下的电梯，之后跟着任务一直走，走到第二张图秧秧的位置，暂时别跟着任务跑，朝秧秧面前最远方的亭子，一直走。",
+      "description": "Tầng 56 · Rương kho báu này cần hoàn thành tất cả các nhiệm vụ phụ ở Ẩn Các Sương Mù, sau đó vị trí ở giữa sẽ mở thang máy xuống dưới, sau đó theo nhiệm vụ đi thẳng, đến vị trí YanYan ở bản đồ thứ hai, tạm thời đừng theo nhiệm vụ, đi thẳng đến đình ở xa phía trước của YanYan.",
       "floorId": "56",
       "levelId": "-3/56"
     },
@@ -4493,7 +4629,7 @@
       "title": "Rương đơn sơ",
       "x": 4243.878,
       "y": 10489.976,
-      "description": "Tầng 57 · 雾隐阁系列任务得最后，在中央区域会开放两个电梯，也就是第三张图的位置，下电梯，之后就会来到第二张图的位置，进入那个水帘洞，然后开扫描。",
+      "description": "Tầng 57 · Nhiệm vụ series Cốc Ẩn Vũ cuối cùng, ở khu vực trung tâm sẽ mở hai thang máy, đó là vị trí trên bản đồ thứ ba, xuống thang máy, sau đó sẽ đến vị trí bản đồ thứ hai, vào màn dẫn lối, sau đó bật quét.",
       "floorId": "57",
       "levelId": "-1/57"
     },
@@ -4503,7 +4639,7 @@
       "title": "Rương đơn sơ",
       "x": 4284.536,
       "y": 10490.88,
-      "description": "Tầng 57 · 雾隐阁系列任务得最后，在中央区域会开放两个电梯，也就是第三张图的位置，下电梯，之后就会来到第二张图的位置，进入那个引歧帘，然后开扫描。",
+      "description": "Tầng 57 · Nhiệm vụ series Cốc Ẩn Vũ cuối cùng, ở khu vực trung tâm sẽ mở hai thang máy, đó là vị trí trên bản đồ thứ ba, xuống thang máy, sau đó sẽ đến vị trí bản đồ thứ hai, vào màn dẫn lối, sau đó bật quét.",
       "floorId": "57",
       "levelId": "-1/57"
     },
@@ -4567,7 +4703,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 4513.129,
       "y": 10507.144,
-      "description": "Tầng 56 · 先做完“雾锁机伶”，然后再来一遍这里，就能刷新怪物。",
+      "description": "Tầng 56 · Hoàn thành “Máy trạm sương mù” trước, sau đó quay lại đây một lần nữa, sẽ có thể làm mới quái vật.",
       "floorId": "56",
       "levelId": "-4/56"
     },

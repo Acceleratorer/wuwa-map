@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-906",
   "title": "Etching Plains",
   "subtitle": "394 vị trí · 38 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/906/{x}_{y}.webp",
     "tileSize": 768,
@@ -1372,7 +1372,7 @@
       "title": "Rương tinh xảo",
       "x": 6488.245,
       "y": 3454.193,
-      "description": "Rương kho báu thử thách mô tô, địa điểm thử thách ở hình thứ ba. Nhắc nhẹ: Thử thách này hơi khó (tham khảo phiên bản PC). Không có khó khăn gì khi quan sát mọi người trên phiên bản di động. Phiên bản di động sẽ vượt qua nó nhiều lần. Không, bạn có thể thử bay vô tận sau khi xe mô tô đạt cấp 20, hoặc tìm người giúp đỡ, hoặc bạn chỉ cần mang nó đi xem liệu mình có gặp may mắn và vượt qua hay không (cái mới nhất có tùy chọn vượt qua trực tiếp sau một vài lần thất bại)",
+      "description": "Rương thử thách mô tô; địa điểm ở hình thứ ba. Thử thách khá khó trên PC, còn trên mobile tùy người chơi vì không có tự điều chỉnh độ khó. Nếu gặp khó, nâng mô tô lên cấp 20 để bay qua. Bản cập nhật gần đây còn có tùy chọn vượt qua sau vài lần thất bại.",
       "levelId": "0"
     },
     {

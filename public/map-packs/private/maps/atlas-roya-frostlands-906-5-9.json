@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-906",
   "title": "Fangspire Chasm",
   "subtitle": "448 vị trí · 42 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/906/{x}_{y}.webp",
     "tileSize": 768,
@@ -2043,7 +2043,7 @@
       "title": "Rương đơn sơ",
       "x": 5223.304,
       "y": 2378.993,
-      "description": "Tầng 37 · 传送到牙列石壑（he，四声）的中枢信标，也就是第二张图红框位置，之后沿着道路一个摩托骑过来就可以。",
+      "description": "Tầng 37 · Dịch chuyển đến cột mốc trung tâm ở Nha Liệt Thạch Hốc (he, thanh điệu thứ tư), tức vị trí khung đỏ trong hình thứ hai, sau đó đi theo đường thì một chiếc mô tô sẽ đến.",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -2223,7 +2223,7 @@
       "title": "Rương đơn sơ",
       "x": 4979.351,
       "y": 2941.892,
-      "description": "Tầng 37 · 完成任务不可思议怪谈·驶向何处的列车可获得（可结合相关攻略完成，标点由玩家得鹿梦鱼提供）",
+      "description": "Tầng 37 · Hoàn thành nhiệm vụ Kỳ quái không thể tin nổi · Tàu đi về đâu có thể nhận được (có thể kết hợp với hướng dẫn liên quan, dấu chấm câu do người chơi Dé Mộng Ngư cung cấp)",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -2233,7 +2233,7 @@
       "title": "Lối vào theo tầng",
       "x": 4929.656,
       "y": 2184.12,
-      "description": "Tầng 36 · 联坠长廊地下段分层入口",
+      "description": "Tầng 36 · Lối vào phân tầng đoạn dưới của Hành lang Liên Trụ",
       "floorId": "36",
       "levelId": "-1000000/36"
     },
@@ -2243,7 +2243,7 @@
       "title": "Lối vào theo tầng",
       "x": 4737.268,
       "y": 2982.298,
-      "description": "Tầng 37 · 联坠长廊基座段分层入口",
+      "description": "Tầng 37 · Lối vào phân tầng ở đoạn đế hành lang liên kết",
       "floorId": "37",
       "levelId": "-1000000/37"
     },
@@ -2253,7 +2253,7 @@
       "title": "Lối vào theo tầng",
       "x": 4594.004,
       "y": 3111.737,
-      "description": "Tầng 38 · 深浮长廊分层入口",
+      "description": "Tầng 38 · Lối vào phân tầng Hành lang nổi sâu",
       "floorId": "38",
       "levelId": "-1000000/38"
     },
@@ -2281,7 +2281,7 @@
       "title": "Bóng sắt ẩn giấu",
       "x": 4455.665,
       "y": 2914.668,
-      "description": "Tầng 38 · 隧道里一个（怪会隐身，仔细观察）",
+      "description": "Tầng 38 · Một trong đường hầm (quái sẽ tàng hình, quan sát kỹ)",
       "floorId": "38",
       "levelId": "-1/38"
     },
@@ -2389,7 +2389,7 @@
       "title": "Máy khai thác đá",
       "x": 5202.504,
       "y": 2664.906,
-      "description": "Tầng 37 · 分层地图中的道路下方靠近岩壁",
+      "description": "Tầng 37 · Dưới con đường trong bản đồ phân tầng gần vách đá",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -2399,7 +2399,7 @@
       "title": "Máy khai thác đá",
       "x": 5159.279,
       "y": 2599.165,
-      "description": "Tầng 37 · 分层地图中的道路下方水边",
+      "description": "Tầng 37 · Dưới con đường trong bản đồ phân tầng cạnh nước",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -2409,7 +2409,7 @@
       "title": "Máy khai thác đá",
       "x": 5170.42,
       "y": 2555.425,
-      "description": "Tầng 37 · 分层地图中的道路下方",
+      "description": "Tầng 37 · Dưới con đường trong bản đồ phân tầng",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -3510,7 +3510,7 @@
       "title": "Máy trồng cây",
       "x": 5192.873,
       "y": 2371.548,
-      "description": "Tầng 37 · 在分层地图里联坠长廊基座段 桥下方",
+      "description": "Tầng 37 · Ở bản đồ phân tầng tại đoạn trụ dọc hành lang liên tầng dưới cầu",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -3520,7 +3520,7 @@
       "title": "Máy trồng cây",
       "x": 5249.903,
       "y": 2367.292,
-      "description": "Tầng 37 · 在分层地图里联坠长廊基座段 桥下方",
+      "description": "Tầng 37 · Ở bản đồ phân tầng tại đoạn trụ dọc hành lang liên tầng dưới cầu",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -3530,7 +3530,7 @@
       "title": "Máy trồng cây",
       "x": 5255.722,
       "y": 2366.795,
-      "description": "Tầng 37 · 在分层地图里联坠长廊基座段 桥下方",
+      "description": "Tầng 37 · Ở bản đồ phân tầng tại đoạn trụ dọc hành lang liên tầng dưới cầu",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -4471,7 +4471,7 @@
       "title": "Ảo ảnh quy mô băng giá",
       "x": 5271.308,
       "y": 2252.21,
-      "description": "Tầng 37 · 地下潮汐之遗一只",
+      "description": "Tầng 37 · Một di vật thủy triều ngầm",
       "floorId": "37",
       "levelId": "-1/37"
     },
@@ -4840,7 +4840,7 @@
       "title": "Riling",
       "x": 5190.776,
       "y": 2529.882,
-      "description": "Tầng 37 · 这个位置的日灵，需要显像功能解锁，显像矿岩机麋声骸。",
+      "description": "Tầng 37 · Vị trí này của Nhật Linh, cần chức năng hiển hiện để mở khóa, hiển hiện máy khai thác đá mộ âm thanh hươu cao cổ.",
       "floorId": "37",
       "levelId": "-1/37"
     },

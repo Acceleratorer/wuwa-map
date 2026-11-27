@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Whisperwind Haven",
   "subtitle": "511 vị trí · 44 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -3184,7 +3184,7 @@
       "title": "Giấc mơ hành hương",
       "x": 16988.648,
       "y": 15790.143,
-      "description": "Tầng 11 · 首次完成三个节点目标后可获得三个潮汐之遗奖励（该标点位于地下区域，游戏内可追踪隐秘入口进入）",
+      "description": "Tầng 11 · Sau khi lần đầu hoàn thành ba mục tiêu nút, có thể nhận được ba phần thưởng Di tích Thủy Triều (vị trí này nằm ở khu vực ngầm, có thể theo dõi lối vào bí mật trong game để vào)",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -3265,7 +3265,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 16980.028,
       "y": 15856.941,
-      "description": "Tầng 11 · 惊飞或击杀星币伏翼获得。在洞窟入口处",
+      "description": "Tầng 11 · Nhấn bắn hoặc tiêu diệt Cánh Sao Vàng để nhận. Tại lối vào hang",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -3275,7 +3275,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 16980.028,
       "y": 15855.134,
-      "description": "Tầng 11 · 惊飞或击杀星币伏翼获得。在洞窟入口处",
+      "description": "Tầng 11 · Nhấn bắn hoặc tiêu diệt Cánh Sao Vàng để nhận. Tại lối vào hang",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -3285,7 +3285,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 16982.739,
       "y": 15830.739,
-      "description": "Tầng 11 · 惊飞或击杀星币伏翼获得。在洞窟顶部",
+      "description": "Tầng 11 · Nhấn bắn hoặc tiêu diệt Cánh Sao Vàng để nhận. Ở trên cùng hang",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -3295,7 +3295,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 16982.739,
       "y": 15831.642,
-      "description": "Tầng 11 · 惊飞或击杀星币伏翼获得。在洞窟顶部",
+      "description": "Tầng 11 · Nhấn bắn hoặc tiêu diệt Cánh Sao Vàng để nhận. Ở trên cùng hang",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -3315,7 +3315,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 16984.546,
       "y": 15779.238,
-      "description": "Tầng 11 · 惊飞或击杀星币伏翼获得。洞窟内树上",
+      "description": "Tầng 11 · Nhấn bắn hoặc tiêu diệt Cánh Sao Vàng để nhận. Trên cây trong hang",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -3325,7 +3325,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 16983.642,
       "y": 15778.334,
-      "description": "Tầng 11 · 惊飞或击杀星币伏翼获得。洞窟内树上",
+      "description": "Tầng 11 · Nhấn bắn hoặc tiêu diệt Cánh Sao Vàng để nhận. Trên cây trong hang",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -4914,7 +4914,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 16987.256,
       "y": 15807.247,
-      "description": "Tầng 11 · 传送点东北方向山崖下进入洞窟，完成【巡礼之梦·风车之主】一个节点目标可解锁",
+      "description": "Tầng 11 · Đi xuống hang ở chân vách núi phía đông bắc của điểm dịch chuyển, hoàn thành một mục tiêu nút trong 【Mộng Hành Hương · Chủ Gió Quay】 để mở khóa",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -4942,7 +4942,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 16984.546,
       "y": 15807.247,
-      "description": "Tầng 11 · 传送点东北方向山崖下进入洞窟，完成【巡礼之梦·风车之主】的三个节点目标可解锁",
+      "description": "Tầng 11 · Đi xuống hang ở chân vách núi phía đông bắc của điểm dịch chuyển, hoàn thành ba mục tiêu nút trong 【Mộng Hành Hương · Chủ Gió Quay】 để mở khóa",
       "floorId": "11",
       "levelId": "-1/11"
     },
@@ -4979,7 +4979,7 @@
       "title": "Di sản thủy triều·Tím",
       "x": 16981.835,
       "y": 15806.344,
-      "description": "Tầng 11 · 传送点东北方向山崖下进入洞窟，完成【巡礼之梦·风车之主】两个节点目标可解锁",
+      "description": "Tầng 11 · Đi xuống hang ở chân vách núi phía đông bắc của điểm dịch chuyển, hoàn thành hai mục tiêu nút trong 【Mộng Hành Hương · Chủ Gió Quay】 để mở khóa",
       "floorId": "11",
       "levelId": "-1/11"
     },

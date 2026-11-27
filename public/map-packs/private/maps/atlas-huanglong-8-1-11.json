@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Mt. Firmament",
   "subtitle": "1436 vị trí · 79 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -4119,7 +4119,7 @@
       "title": "vũng lửa ẩn giấu",
       "x": 11962.034,
       "y": 13924.547,
-      "description": "Tầng 1 · 进入山洞后（进入方法可点击旁边地下信标查看山洞位置）。直行前往洞口【不是右转！】（如图一），之后会进行一段滑冰，沿着路一直走变能找到（如图二）",
+      "description": "Tưng 1 · Sau khi vào hang (Nhấp vào đèn hiệu dưới lòng đất bên cạnh lối vào để xem vị trí của hang). Đi thẳng vào cửa hang [không rẽ phải!] (như trong Hình 1). Sau đó, bạn sẽ trượt băng trong một khoảng thời gian và bạn có thể tìm thấy nó bằng cách đi bộ dọc theo con đường (như trong Hình 2).",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -4390,7 +4390,7 @@
       "title": "Cơ chế quy mô du lịch",
       "x": 11985.21,
       "y": 13764.855,
-      "description": "Tầng 1 · 游鳞机枢·凛铓 位于叩天关下层，靠近曜岩或最中间的地板后出现\n游鳞机枢由「角」体表分布的防御模块构筑而成，也就是通常认知上的「龙鳞」。\n游鳞机枢分布于乘霄山各个稷廷遗迹内，以肃清所有擅闯禁区、可能威胁到「角」的来者。",
+      "description": "Tầng 1 · Du Linh Cơ Thù · Lâm Mang nằm ở tầng dưới của Khúc Thiên Quan, xuất hiện gần Yêu Yến hoặc tại sàn giữa.  \nDu Linh Cơ Thù được cấu tạo từ các mô-đun phòng thủ phân bố trên bề mặt của “giác”, chính là những gì thường được gọi là “vảy rồng”.  \nDu Linh Cơ Thù được phân bố trong các di tích Kỳ Đình trên núi Thừa Tiêu, nhằm thanh tẩy tất cả những kẻ xâm nhập khu vực cấm, có thể đe dọa đến “giác”.",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -5491,7 +5491,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 12322.536,
       "y": 13391.13,
-      "description": "Tầng 3 · 分布广泛的矿物，那独一无二的深邃紫色却极具辨识度。因为质地易碎，这种矿物对于加工设备的要求也非常高。",
+      "description": "Tầng 3 · Khoáng vật phân bố rộng, màu tím sâu duy nhất nhưng rất dễ nhận biết. Vì kết cấu dễ vỡ, loại khoáng vật này yêu cầu thiết bị chế biến rất cao.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -5501,7 +5501,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 12325.089,
       "y": 13384.933,
-      "description": "Tầng 3 · 分布广泛的矿物，那独一无二的深邃紫色却极具辨识度。因为质地易碎，这种矿物对于加工设备的要求也非常高。",
+      "description": "Tầng 3 · Khoáng vật phân bố rộng, màu tím sâu duy nhất nhưng rất dễ nhận biết. Vì kết cấu dễ vỡ, loại khoáng vật này yêu cầu thiết bị chế biến rất cao.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -5511,7 +5511,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 12315.648,
       "y": 13382.434,
-      "description": "Tầng 3 · 分布广泛的矿物，那独一无二的深邃紫色却极具辨识度。因为质地易碎，这种矿物对于加工设备的要求也非常高。",
+      "description": "Tầng 3 · Khoáng vật phân bố rộng, màu tím sâu duy nhất nhưng rất dễ nhận biết. Vì kết cấu dễ vỡ, loại khoáng vật này yêu cầu thiết bị chế biến rất cao.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -5537,7 +5537,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 11963.914,
       "y": 13826.923,
-      "description": "Tầng 1 · 位于叩天关下层",
+      "description": "Tầng 1 · Nằm ở tầng dưới của Khóa Thiên Quán",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -5547,7 +5547,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 11965.987,
       "y": 13826.995,
-      "description": "Tầng 1 · 位于叩天关下层",
+      "description": "Tầng 1 · Nằm ở tầng dưới của Khóa Thiên Quán",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -5557,7 +5557,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 11976.668,
       "y": 13935.195,
-      "description": "Tầng 1 · 位于叩天关上层",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -5567,7 +5567,7 @@
       "title": "Cụm Thạch Anh Tím",
       "x": 11976.333,
       "y": 13933.575,
-      "description": "Tầng 1 · 位于叩天关上层",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6062,7 +6062,7 @@
       "title": "cụm tinh thể kim đỏ",
       "x": 11936.816,
       "y": 13844.917,
-      "description": "Tầng 1 · 位于叩天关上层电梯口旁边",
+      "description": "Tầng 1 · Nằm bên cạnh cửa thang máy tầng trên của Khóa Thiên Quán",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6072,7 +6072,7 @@
       "title": "cụm tinh thể kim đỏ",
       "x": 11936.021,
       "y": 13846.281,
-      "description": "Tầng 1 · 位于叩天关上层电梯口旁边",
+      "description": "Tầng 1 · Nằm bên cạnh cửa thang máy tầng trên của Khóa Thiên Quán",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6082,7 +6082,7 @@
       "title": "cụm tinh thể kim đỏ",
       "x": 11935.741,
       "y": 13844.239,
-      "description": "Tầng 1 · 位于叩天关上层电梯口旁边",
+      "description": "Tầng 1 · Nằm bên cạnh cửa thang máy tầng trên của Khóa Thiên Quán",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6092,7 +6092,7 @@
       "title": "cụm tinh thể kim đỏ",
       "x": 11993.915,
       "y": 13891.043,
-      "description": "Tầng 1 · 位于叩天关上层",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6102,7 +6102,7 @@
       "title": "cụm tinh thể kim đỏ",
       "x": 11996.395,
       "y": 13891.232,
-      "description": "Tầng 1 · 位于叩天关上层",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6112,7 +6112,7 @@
       "title": "cụm tinh thể kim đỏ",
       "x": 11993.025,
       "y": 13892.153,
-      "description": "Tầng 1 · 位于叩天关上层",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6154,7 +6154,7 @@
       "title": "Máy bay chiến đấu đá",
       "x": 11942.607,
       "y": 13780.369,
-      "description": "Tầng 1 · 似乎旁边有小怪\n位于山岩区域的静默种残象，以石为筑，体型庞大，危险度隶属于巨浪级\n坚岩构筑的残象，动作笨重而迟缓，但膂力惊人，喜欢以投掷岩石作为进攻手段。",
+      "description": "Tầng 1 · Dường như bên cạnh có quái nhỏ\nTàn tượng im lặng ở khu vực núi đá, xây bằng đá, kích thước lớn, mức nguy hiểm thuộc loại Sóng Lớn\nTàn tượng xây bằng đá rắn, di chuyển nặng nề và chậm chạp, nhưng lực lượng khủng khiếp, thích ném đá làm phương thức tấn công.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -6391,7 +6391,7 @@
       "title": "Rockguard",
       "x": 11898.028,
       "y": 13850.111,
-      "description": "Tầng 1 · 位于叩天关上层 高大的残象守卫，身形如同山脉中的磐岩。\n如同一座坚不可摧的壁垒，但磐石守卫的天性并非守护，而是摧毁一切阻挡自身行进的障碍。",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên, tàn tượng cao lớn canh gác, vóc dáng như tảng đá trong núi.\nNhư một bức tường vững chắc không thể phá vỡ, nhưng bản chất của tảng đá canh gác không phải để bảo vệ, mà là phá hủy mọi chướng ngại cản đường.",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -6655,7 +6655,7 @@
       "title": "Rồng phun hạt",
       "x": 12355.412,
       "y": 13498.766,
-      "description": "Tầng 3 · 这一条路有很多",
+      "description": "Tầng 3 · Con đường này có rất nhiều.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6665,7 +6665,7 @@
       "title": "Rồng phun hạt",
       "x": 12375.145,
       "y": 13534.88,
-      "description": "Tầng 3 · 传送到地下信标，向后转，进入洞穴。",
+      "description": "Tầng 3 · Dịch chuyển tới tín hiệu ngầm, quay lại, vào hang.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6675,7 +6675,7 @@
       "title": "Rồng phun hạt",
       "x": 12395.972,
       "y": 13533.271,
-      "description": "Tầng 3 · 传送到地下信标，转过身，进入洞穴，这一条路都是。",
+      "description": "Tầng 3 · Dịch chuyển tới tín hiệu ngầm, quay người, vào hang, toàn bộ lối này.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6744,7 +6744,7 @@
       "title": "Rồng phun hạt",
       "x": 12336.248,
       "y": 13363.832,
-      "description": "Tầng 3 · 这里一共三株。",
+      "description": "Tầng 3 · Ở đây có tổng cộng ba cây.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6764,7 +6764,7 @@
       "title": "Rồng phun hạt",
       "x": 12345.826,
       "y": 13478.129,
-      "description": "Tầng 3 · 这一条路龙吐珠点位密集，有一些不好分辨，总之这一条路都是龙吐珠。",
+      "description": "Tầng 3 · Trên con đường này các điểm Rồng Phun Ngọc khá dày đặc, một số khó phân biệt, tóm lại cả con đường này đều là Rồng Phun Ngọc.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6774,7 +6774,7 @@
       "title": "Rồng phun hạt",
       "x": 12342.031,
       "y": 13487.526,
-      "description": "Tầng 3 · 这一条路龙吐珠点位密集，有一些不好分辨，总之这一条路都是龙吐珠。",
+      "description": "Tầng 3 · Trên con đường này các điểm Rồng Phun Ngọc khá dày đặc, một số khó phân biệt, tóm lại cả con đường này đều là Rồng Phun Ngọc.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6794,7 +6794,7 @@
       "title": "Rồng phun hạt",
       "x": 12403.832,
       "y": 13533.515,
-      "description": "Tầng 3 · 沿着路走，这一整条路都是。",
+      "description": "Tầng 3 · Đi dọc theo con đường này, cả dọc đường đều có.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -6804,7 +6804,7 @@
       "title": "Rồng phun hạt",
       "x": 12329.499,
       "y": 13371.612,
-      "description": "Tầng 3 · 这里一共三株。",
+      "description": "Tầng 3 · Ở đây có tổng cộng ba cây.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -7579,7 +7579,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 12394.429,
       "y": 13552.353,
-      "description": "Tầng 3 · 此处进，左转直走，需完成主线才能解锁冰封的下面，跟任务走可发现此宝箱，不是任务箱，over。",
+      "description": "Tầng 3 · Vào đây, rẽ trái đi thẳng, cần hoàn thành nhiệm vụ chính để mở phần bên dưới bị đóng băng, theo nhiệm vụ sẽ tìm thấy rương này, không phải rương nhiệm vụ, hết.",
       "floorId": "3",
       "levelId": "-2/3"
     },
@@ -7616,7 +7616,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 11991.154,
       "y": 13828.116,
-      "description": "Tầng 1 · 出传送点往小地图左下方走，左转洞口门口就是宝箱",
+      "description": "Tưng 1 · Ra khỏi điểm trung chuyển và đi đến phía dưới bên trái của bản đồ nhỏ. Rẽ trái, lối vào hang là rương kho báu.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -7626,7 +7626,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 11931.621,
       "y": 13818.579,
-      "description": "Tầng 1 · 电梯处往右上角看（如图二），进入洞口往前走一点就是宝箱，over。",
+      "description": "Tưng 1 · Nhìn vào góc trên bên phải của thang máy (như trong Hình 2), đi vào lỗ và đi về phía trước một chút là hộp kho báu, hết.",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -7761,7 +7761,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 12459.038,
       "y": 13460.6,
-      "description": "Tầng 3 · 在地底下的锚点，找到宝箱后在宝箱上方跳进去就好啦，图二位置建议开启位置同步,如果有水需要操作地下锚点下方的溯流仪",
+      "description": "Tầng 3 · Điểm neo dưới lòng đất, sau khi tìm thấy rương báu, nhảy lên phía trên rương là được, vị trí trong hình 2 nên đồng bộ vị trí khi mở, nếu có nước cần điều khiển thiết bị ngược dòng dưới điểm neo.",
       "floorId": "3",
       "levelId": "-2/3"
     },
@@ -7843,7 +7843,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 11929.814,
       "y": 13840.056,
-      "description": "Tầng 1 · 就在电梯旁边",
+      "description": "Tưng 1 · Ngay cạnh thang máy",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -7988,7 +7988,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 12079.122,
       "y": 13339.681,
-      "description": "Hoàn thành thử thách trượt tuyết trên đỉnh núi để mở ba rương kho báu này. Xem hình 2 để biết vị trí thử thách. Đi bộ từ điểm trung chuyển bên dưới hình 2 tới vị trí hiện tại ở hình 1.",
+      "description": "Hoàn thành thử thách trượt tuyết trên đỉnh Panlongya để mở rương này. Vị trí thử thách xem ở hình thứ ba.",
       "levelId": "0"
     },
     {
@@ -7997,7 +7997,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 12490.391,
       "y": 13749.911,
-      "description": "Tầng 2 · 位于环木阙下层，完成大门前的升降石方解密后解锁（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取任务）",
+      "description": "Tầng 2 · Nằm ở tầng dưới của Hoàn Mộc Quế, mở khóa sau khi giải mật Đá Nâng Hạ trước cổng lớn (cần nhận nhiệm vụ Nguy Hành · Canh Giữ Vĩnh Hằng mới vào được, tìm NPC Trần Bì ở thành phố Kim Châu để nhận nhiệm vụ)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -8007,7 +8007,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 12415.398,
       "y": 13689.374,
-      "description": "Tầng 2 · 位于环木阙下层，完成守望永恒任务后这里的水位会下降露出地面，用附近的声骸挑战·叮咚咚变成叮咚咚后站在旁边的平台上（如图二），站在平台上（不要自己跑过去）让平台推过去撞开此处的冰墙（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Nằm ở tầng dưới của Hoàn Mộc Quế, sau khi hoàn thành nhiệm vụ Canh Giữ Vĩnh Hằng, mực nước ở đây sẽ hạ xuống để lộ mặt đất, dùng Thách Thức Thanh Xác gần đó · Đinh Đông Đông biến thành Đinh Đông Đông rồi đứng trên nền tảng bên cạnh (như hình 2), đứng trên nền tảng (không tự chạy sang) để nền tảng đẩy mở bức tường băng ở đây (cần nhận nhiệm vụ Nguy Hành · Canh Giữ Vĩnh Hằng mới vào được, tìm NPC Trần Bì ở thành phố Kim Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -8026,7 +8026,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 21033.162,
       "y": 21276.862,
-      "description": "Tầng 21 · 传送到下水道右方的信标之后，朝墙壁方向看，第二张图的位置，正对方向上方的窗户，从旁边的柱子攀爬上去，然后钩锁飞过去；之后顺着道路一直走，就会来到一个大厅，开一下感知，就能找到宝箱。（这是比较快的道路，传送信标之后，顺着信标北方向的那条道路，也能走过去。）",
+      "description": "Tầng 21 · Sau khi dịch chuyển đến ngọn hải đăng bên phải cống, nhìn về hướng bức tường, vị trí trong hình thứ hai, cửa sổ phía trên hướng đối diện, leo lên từ các trụ bên cạnh, rồi bay qua bằng móc; sau đó đi theo con đường sẽ đến một đại sảnh, mở cảm giác để tìm rương. (Đây là con đường nhanh hơn, sau khi dịch chuyển tới ngọn hải đăng, đi theo con đường hướng bắc từ hải đăng cũng có thể đi tới.)",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -8153,7 +8153,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20275.2,
       "y": 23503.511,
-      "description": "Tầng 27 · 顺着山洞走到第二张图的位置，总督右手边走过去就是宝箱，是个地洞（在图三画圈的地方）。",
+      "description": "Tầng 27 · Đi theo hang động tới vị trí trong hình thứ hai, đi phía bên phải tay tổng đốc sẽ thấy rương, đó là một hốc đất (ở chỗ được khoanh trên hình thứ ba).",
       "floorId": "27",
       "levelId": "-1/27"
     },
@@ -8468,7 +8468,7 @@
       "title": "Rương tinh xảo",
       "x": 12320.175,
       "y": 13546.246,
-      "description": "Tầng 3 · 先传送到右侧的地下传送点，向前走 走到图一位置向左下角看。然后往里走 注意上方的蓝色灯光，走到蓝色灯光的脚下（图二）然后向左上角的缺口看（图二）然后爬进去，进去之后就看到被封印的宝箱了，解密后打怪即可开启宝箱",
+      "description": "Tầng 3 · Truyền tới điểm truyền dưới lòng đất bên phải, đi thẳng đến vị trí trong hình 1 nhìn về góc dưới bên trái. Sau đó đi vào, chú ý ánh sáng xanh phía trên, đi xuống dưới ánh sáng xanh (hình 2) rồi nhìn về khe hở góc trên bên trái (hình 2) rồi leo vào, vào trong sẽ thấy rương bị phong ấn, giải mã xong đánh quái là có thể mở rương",
       "floorId": "3",
       "levelId": "-2/3"
     },
@@ -8532,7 +8532,7 @@
       "title": "Rương tinh xảo",
       "x": 11981.333,
       "y": 13772.365,
-      "description": "Tầng 1 · 在叩天关下层，先用溯流仪改变成这样子，然后爬上去就好啦",
+      "description": "Tầng 1 · Ở tầng dưới Khúc Thiên Quan, trước tiên dùng Truy Lưu Dụ thay đổi như thế, sau đó leo lên là được.",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -8596,7 +8596,7 @@
       "title": "Rương tinh xảo",
       "x": 12078.562,
       "y": 13340.061,
-      "description": "Hoàn thành thử thách trượt tuyết trên đỉnh núi để mở ba rương kho báu này. Xem hình 2 để biết vị trí thử thách. Đi bộ từ điểm trung chuyển bên dưới hình 2 tới vị trí hiện tại ở hình 1.",
+      "description": "Hoàn thành thử thách trượt tuyết trên đỉnh Panlongya để mở rương này. Vị trí thử thách xem ở hình thứ ba.",
       "levelId": "0"
     },
     {
@@ -8605,7 +8605,7 @@
       "title": "Rương tinh xảo",
       "x": 12307.878,
       "y": 13786.955,
-      "description": "Tầng 2 · 任务宝箱，位于环木阙下层，完成守护第一个防御节点后出现（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Rương nhiệm vụ, nằm ở tầng dưới Hoàn Mộc Quyết, xuất hiện sau khi hoàn thành bảo vệ nút phòng thủ đầu tiên (phần này cần nhận nhiệm vụ Nguy Hành·Canh Giữ Vĩnh Hằng trước khi vào, tìm NPC Trần Bì ở thành Giang Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -8615,7 +8615,7 @@
       "title": "Rương tinh xảo",
       "x": 12258.184,
       "y": 13704.734,
-      "description": "Tầng 2 · 任务宝箱，位于环木阙下层，完成第二个防御节点解密后出现，解密过程为先踩圆形压力板让第二根柱子降下来，然后在第三根自动柱降到光线下时施放移星钥冻结，让光线直接打在接收点上一段时间（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Rương nhiệm vụ, nằm ở tầng dưới Hoàn Mộc Quyết, xuất hiện sau khi hoàn thành giải mã nút phòng thủ thứ hai, quá trình giải mã là bước lên tấm bảng áp lực tròn để cột thứ hai hạ xuống, rồi khi cột tự động thứ ba hạ xuống dưới ánh sáng thì sử dụng Dịch Tinh Ảo khóa băng, để ánh sáng chiếu trực tiếp vào điểm nhận một thời gian (phần này cần nhận nhiệm vụ Nguy Hành·Canh Giữ Vĩnh Hằng trước khi vào, tìm NPC Trần Bì ở thành Giang Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -8625,7 +8625,7 @@
       "title": "Rương tinh xảo",
       "x": 12352.151,
       "y": 13633.355,
-      "description": "Tầng 2 · 任务宝箱，位于环木阙下层，完成守护第三个防御节点挑战后出现。先攻击两个撷光锁消除绝缘光幕后即可开启挑战，注意使用移星钥冻结怪物，否则怪物攻高血厚守护点很脆很容易挑战失败（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Rương nhiệm vụ, nằm ở tầng dưới Hoàn Mộc Quyết, xuất hiện sau khi hoàn thành thử thách bảo vệ nút phòng thủ thứ ba. Trước tiên tấn công hai Khóa Quang Lược để loại bỏ ánh sáng cách điện là có thể mở thử thách, chú ý dùng Dịch Tinh Ảo khóa băng đối với quái, nếu không quái có công cao máu dày và nút phòng thủ rất mong manh, dễ thất bại thử thách (phần này cần nhận nhiệm vụ Nguy Hành·Canh Giữ Vĩnh Hằng trước khi vào, tìm NPC Trần Bì ở thành Giang Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -8635,7 +8635,7 @@
       "title": "Rương tinh xảo",
       "x": 12418.108,
       "y": 13674.014,
-      "description": "Tầng 2 · 任务宝箱，位于环木阙下层，解锁第四个防御节点后出现。解锁过程为先站在圆形压力板上让前两根对准接收点，等第三根自动柱对到接收点时开启移星钥冻结，让光线停留在接收点一段时间（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Rương nhiệm vụ, nằm ở tầng dưới Hoàn Mộc Quyết, xuất hiện sau khi mở khóa nút phòng thủ thứ tư. Quá trình mở khóa là đứng trên tấm bảng áp lực tròn để hai cột trước hướng về điểm nhận, khi cột tự động thứ ba trùng điểm nhận thì dùng Dịch Tinh Ảo khóa băng, để ánh sáng dừng lại ở điểm nhận một thời gian (phần này cần nhận nhiệm vụ Nguy Hành·Canh Giữ Vĩnh Hằng trước khi vào, tìm NPC Trần Bì ở thành Giang Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -8645,7 +8645,7 @@
       "title": "Rương tinh xảo",
       "x": 12507.558,
       "y": 13815.868,
-      "description": "Tầng 2 · 在任务：守望永恒 任务中经过此处，跳下去到环木阙下层的洞中不要直接跳到底，图一所示左侧有个洞口，进去有声骸挑战·叮咚咚，完成后解锁图二的入口即可拿到宝箱，如果错过了就从图三所示洞穴入口重新进来（由玩家雲开提供标点）",
+      "description": "Tầng 2 · Trong nhiệm vụ: Canh Giữ Vĩnh Hằng đi qua đây, nhảy xuống hang dưới Hoàn Mộc Quế, không nhảy thẳng xuống đáy, ở bên trái như hình 1 có một lối vào, vào đó có Thách Thức Thanh Xác · Đinh Đông Đông, hoàn thành sẽ mở khóa lối vào của hình 2 để nhận rương, nếu bỏ lỡ phải vào lại từ lối vào hang như hình 3 (được người chơi Vân Khai cung cấp chỉ dẫn)",
       "floorId": "2",
       "levelId": "-2/2"
     },
@@ -8664,7 +8664,7 @@
       "title": "Rương tinh xảo",
       "x": 21034.734,
       "y": 21340.416,
-      "description": "Tầng 21 · 传送到下水道右方的信标之后，朝墙壁方向看，第二张图的位置，守岸人正对方向上方的窗户，爬上图二左边柱子顶端，滑翔过去，之后顺着道路一直走，就会来到一个大厅，开一下感知，就能找到宝箱。（这是比较快的道路，传送信标之后，顺着信标北方向的那条道路，也能走过去。）",
+      "description": "Tầng 21 · Sau khi dịch chuyển đến ngọn hải đăng bên phải cống, nhìn về hướng bức tường, vị trí trong hình thứ hai, cửa sổ phía trên hướng đối diện với Người Bảo Vệ Bờ, leo lên đỉnh trụ bên trái của hình thứ hai, trượt qua, sau đó đi theo con đường sẽ đến một đại sảnh, mở cảm giác là có thể tìm thấy rương. (Đây là con đường nhanh hơn, sau khi dịch chuyển tới ngọn hải đăng, đi theo con đường hướng bắc từ hải đăng cũng có thể đi tới.)",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -8674,7 +8674,7 @@
       "title": "Rương tinh xảo",
       "x": 20927.548,
       "y": 20938.219,
-      "description": "Tầng 21 · 击败怪物解锁",
+      "description": "Tầng 21 · Đánh bại quái vật để mở khóa",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -8693,7 +8693,7 @@
       "title": "Rương tinh xảo",
       "x": 20544.452,
       "y": 23256.847,
-      "description": "Tầng 26 · 2.6版本主线任务途中可开启  旁边有个隐藏入口进来",
+      "description": "Tầng 26 · Có thể mở trong quá trình thực hiện nhiệm vụ chính phiên bản 2.6, bên cạnh có một lối vào ẩn",
       "floorId": "26",
       "levelId": "-1/26"
     },
@@ -8865,7 +8865,7 @@
       "title": "Rương đơn sơ",
       "x": 11955.112,
       "y": 13788.447,
-      "description": "Tầng 1 · 出传送点往小地图左下方走到溯流仪位置右看，在右边洞口处",
+      "description": "Tưng 1 · Ra khỏi điểm vận chuyển và đi bộ đến vị trí vạch ở dưới cùng bên trái của bản đồ nhỏ. Nhìn sang phải, ở lối vào của lỗ bên phải.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -8875,7 +8875,7 @@
       "title": "Rương đơn sơ",
       "x": 12007.514,
       "y": 13822.915,
-      "description": "Tầng 1 · 出传送点左转洞口进入可获得宝箱，洞口未解锁可从传送点位置沿左下角方向走到溯流仪处左转进入洞口再往左上方洞口进入即可（请与周围宝箱作出区分）",
+      "description": "Tưng 1 · Rẽ trái tại điểm vận chuyển để vào lỗ để lấy rương kho báu. Nếu lỗ không được mở khóa, bạn có thể đi bộ từ vị trí của điểm vận chuyển đến điểm đánh dấu ở góc dưới bên trái. Rẽ trái để vào lỗ và vào lỗ ở phía trên bên trái (vui lòng phân biệt với rương kho báu xung quanh)",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -8885,7 +8885,7 @@
       "title": "Rương đơn sơ",
       "x": 11892.503,
       "y": 13777.308,
-      "description": "Tầng 1 · 传送点右边走有个断裂的楼梯，往上跳，再往前走，有两钩索，勾过去就是宝箱，over。",
+      "description": "Tưng 1 · Có một cầu thang bị hỏng ở phía bên phải của điểm vận chuyển. Nhảy lên và sau đó đi tiếp. Có hai dây móc. Móc qua nó là một cái rương kho báu, qua.",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -8895,7 +8895,7 @@
       "title": "Rương đơn sơ",
       "x": 11911.671,
       "y": 13865.084,
-      "description": "Tầng 1 · 上层，由此洞口进入，可能有怪，over",
+      "description": "Tầng 1 · Tầng trên, đi vào cửa hang này, có thể có quái vật, kết thúc",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -8905,7 +8905,7 @@
       "title": "Rương đơn sơ",
       "x": 11949.916,
       "y": 13891.02,
-      "description": "Tầng 1 · 下层，有两宝箱，over",
+      "description": "Tầng 1 · Tầng dưới, có hai rương báu, over",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -8915,7 +8915,7 @@
       "title": "Rương đơn sơ",
       "x": 12372.841,
       "y": 13541.757,
-      "description": "Tầng 3 · 宝箱在安可身后",
+      "description": "Tầng 3 · Rương ở phía sau Encore",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -9196,7 +9196,7 @@
       "title": "Rương đơn sơ",
       "x": 11997.542,
       "y": 13793.696,
-      "description": "Tầng 1 · 在叩天关中层传送点走到拿黑石处抬头往上面洞口爬进去就能看到，简单来说就是控物的上面有个洞口上直接爬上去",
+      "description": "Tầng 1 · Đi từ điểm truyền tống ở tầng giữa Khúc Thiên Quan đến chỗ lấy Hắc Thạch, ngẩng đầu leo lên lỗ hổng phía trên sẽ thấy, nói nôm na là có một lỗ hổng phía trên vật bị kiểm soát, leo thẳng lên đó.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -9215,7 +9215,7 @@
       "title": "Rương đơn sơ",
       "x": 11951.554,
       "y": 13890.495,
-      "description": "Tầng 1 · 叩天关下层，两个宝箱在一块，要在没回溯到完整之前",
+      "description": "Tầng 1 · Cửa Thấu Thiên tầng dưới, có hai rương báu ở cùng một chỗ, phải mở trước khi quay lại hoàn chỉnh",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -9369,7 +9369,7 @@
       "title": "Rương đơn sơ",
       "x": 20745.035,
       "y": 23167.398,
-      "description": "Tầng 25 · 完成2.6版本主线任务途中可开启，位置在传送点落下之后的后方山洞内（标点由玩家改文件用提供）",
+      "description": "Tầng 25 · Có thể mở khi đang thực hiện nhiệm vụ chính phiên bản 2.6, vị trí bên trong hang phía sau sau khi rơi từ điểm dịch chuyển (dấu chấm do người chơi chỉnh bằng file cung cấp)",
       "floorId": "25",
       "levelId": "-1/25"
     },
@@ -9406,7 +9406,7 @@
       "title": "Rương huy quang",
       "x": 11932.203,
       "y": 13805.766,
-      "description": "Tầng 1 · 在黑石旁边的门内有蚀岩蝶，从传送点直走进入左边小洞（小地图左下方）进洞后往左上看进入洞口，激活溯流仪，打开左边门，用黑石解锁蚀岩蝶，然后往传送点方向直走，到达图二位置，开门解锁宝箱，over。",
+      "description": "Tầng 1 · Trong cánh cửa bên cạnh Hắc Thạch có Bướm Xói Đá. Đi thẳng từ điểm truyền tống vào lỗ hổng nhỏ bên trái (góc dưới bên trái bản đồ nhỏ), sau khi vào hang hãy nhìn lên bên trái, kích hoạt Truy Lưu Dụ, mở cửa trái, dùng Hắc Thạch mở khóa Bướm Xói Đá, rồi đi về phía điểm truyền tống. Đến vị trí hình hai, mở cửa và lấy rương.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -9488,7 +9488,7 @@
       "title": "Rương huy quang",
       "x": 12561.853,
       "y": 13671.105,
-      "description": "Sau khi hoàn thành thử thách parkour ở phía bên phải của Wollongong, bạn sẽ nhận được nó tại đây. Điểm thử thách như trong hình.",
+      "description": "Nhận rương này sau khi hoàn thành thử thách parkour ở phía bên phải Wolong Ridge. Xem hình để biết vị trí thử thách. (Hình được bổ sung sau nên hiện chưa có ảnh rương, mong bạn thông cảm.)",
       "levelId": "0"
     },
     {
@@ -9497,7 +9497,7 @@
       "title": "Rương huy quang",
       "x": 12079.122,
       "y": 13344.37,
-      "description": "Hoàn thành thử thách trượt tuyết trên đỉnh núi để mở ba rương kho báu này. Địa điểm thử thách ở Hình 2. Dịch chuyển đến điểm truyền bên dưới Hình 2 và đi bộ đến địa điểm ở Hình 1.",
+      "description": "Hoàn thành thử thách trượt tuyết trên đỉnh Panlongya để mở rương này. Vị trí thử thách xem ở hình thứ ba.",
       "levelId": "0"
     },
     {
@@ -9506,7 +9506,7 @@
       "title": "Rương huy quang",
       "x": 18538.183,
       "y": 16105.728,
-      "description": "Tầng 18 · 完成危行任务叶落无声后来此处可获得宝箱（可查看相关攻略帮助，标点由玩家kirsly提供）",
+      "description": "Tầng 18 · Hoàn thành nhiệm vụ nguy hiểm \"Lá rơi lặng thầm\" sau đó đến đây có thể nhận rương báu (có thể tham khảo hướng dẫn liên quan, dấu câu do người chơi kirsly cung cấp)",
       "floorId": "18",
       "levelId": "-1/18"
     },
@@ -9681,7 +9681,7 @@
       "title": "Ding dong dong",
       "x": 11955.745,
       "y": 13763.5,
-      "description": "Tầng 1 · 传送到地下信标，回过头就是。",
+      "description": "Tưng 1 · Chiếu sáng đèn hiệu dưới lòng đất, và quay lại.",
       "floorId": "1",
       "levelId": "0"
     },
@@ -10111,7 +10111,7 @@
       "title": "Dingfengduo",
       "x": 11906.15,
       "y": 13892.171,
-      "description": "Tầng 1 · 上层，往里走。定风铎可以存声留音，将这些声音转化为能量。可用它来润声调弦。似乎有人一直在收集，可以用它来换取资源",
+      "description": "Tầng 1 · Tầng trên, đi vào bên trong. Định Phong Đoản có thể lưu lại âm thanh, chuyển những âm thanh này thành năng lượng. Có thể dùng nó để điều hòa dây đàn. Dường như có người luôn sưu tập, có thể dùng nó để đổi tài nguyên",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -10157,7 +10157,7 @@
       "title": "Dingfengduo",
       "x": 12391.301,
       "y": 13535.632,
-      "description": "Tầng 3 · 传送到下层信标，之后转头走进山洞。",
+      "description": "Tầng 3 · Dịch chuyển tới tín hiệu tầng dưới, sau đó quay đầu vào hang.",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -10392,7 +10392,7 @@
       "title": "Dingfengduo",
       "x": 11910.054,
       "y": 13862.4,
-      "description": "Tầng 1 · 位于叩天关下层，悬挂在树枝上",
+      "description": "Tầng 1 · Nằm ở tầng dưới của Khóa Thiên Quán, treo trên cành cây",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -10402,7 +10402,7 @@
       "title": "Dingfengduo",
       "x": 12006.731,
       "y": 13803.49,
-      "description": "Tầng 1 · 位于叩天关中层传送点附近，悬挂在天花板上",
+      "description": "Tầng 1 · Nằm gần điểm dịch chuyển tầng giữa của Khóa Thiên Quán, treo trên trần nhà",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -10412,7 +10412,7 @@
       "title": "Dingfengduo",
       "x": 11979.58,
       "y": 13912.591,
-      "description": "Tầng 1 · 位于叩天关上层地面岩石旁",
+      "description": "Tầng 1 · Nằm cạnh đá mặt đất tầng trên của Khóa Thiên Quán",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -10422,7 +10422,7 @@
       "title": "Dingfengduo",
       "x": 11933.591,
       "y": 13771.324,
-      "description": "Tầng 1 · 位于叩天关上层，悬挂于石锥上",
+      "description": "Tầng 1 · Nằm ở tầng trên của Cửa Thấu Thiên, treo trên mỏm đá",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -10432,7 +10432,7 @@
       "title": "Dingfengduo",
       "x": 11935.479,
       "y": 13813.528,
-      "description": "Tầng 1 · 这个位置进去，就在这里，over。\n定风铎可以存声留音，将这些声音转化为能量。可用它来润声调弦。似乎有人一直在收集，可以用它来换取资源",
+      "description": "Tầng 1 · Vị trí này vào, chính tại đây, xong.\nĐịnh Phong Đồ có thể lưu giữ âm thanh, biến những âm thanh này thành năng lượng. Có thể dùng nó để làm âm thanh và điều chỉnh dây. Dường như có người đang thu thập liên tục, có thể dùng nó để đổi lấy tài nguyên.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -10442,7 +10442,7 @@
       "title": "Dingfengduo",
       "x": 11963.187,
       "y": 13845.853,
-      "description": "Tầng 1 · 藏在墙后哦",
+      "description": "Tưng 1 · Ẩn sau một bức tường",
       "floorId": "1",
       "levelId": "-3/1"
     },
@@ -10735,7 +10735,7 @@
       "title": "Rau",
       "x": 11869.873,
       "y": 13857.513,
-      "description": "Tầng 1 · 无音区中死亡的植物融入地表、石块或石壁中所形成的矿物。由于取出的矿物外观上依旧保持了类似木本植物的原生结构而被称为「植珀」，但实际上和琥珀并没有任何关系",
+      "description": "Tầng 1 · Khoáng vật được hình thành từ thực vật đã chết hòa vào mặt đất, đá hay vách đá trong Vùng Im Lặng. Vì khoáng vật lấy ra vẫn giữ được cấu trúc nguyên thủy giống thực vật thân gỗ nên được gọi là \"Thực Bách\", nhưng thực ra không liên quan gì đến hổ phách",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -10745,7 +10745,7 @@
       "title": "Rau",
       "x": 11864.526,
       "y": 13865.825,
-      "description": "Tầng 1 · 无音区中死亡的植物融入地表、石块或石壁中所形成的矿物。由于取出的矿物外观上依旧保持了类似木本植物的原生结构而被称为「植珀」，但实际上和琥珀并没有任何关系",
+      "description": "Tầng 1 · Khoáng vật được hình thành từ thực vật đã chết hòa vào mặt đất, đá hay vách đá trong Vùng Im Lặng. Vì khoáng vật lấy ra vẫn giữ được cấu trúc nguyên thủy giống thực vật thân gỗ nên được gọi là \"Thực Bách\", nhưng thực ra không liên quan gì đến hổ phách",
       "floorId": "1",
       "levelId": "-1/1"
     },
@@ -10775,7 +10775,7 @@
       "title": "Rau",
       "x": 11930.085,
       "y": 13776.474,
-      "description": "Tầng 1 · 断裂楼梯口处。无音区中死亡的植物融入地表、石块或石壁中所形成的矿物。由于取出的矿物外观上依旧保持了类似木本植物的原生结构而被称为「植珀」，但实际上和琥珀并没有任何关系。",
+      "description": "Tưng 1 · Ở lối vào cầu thang bị hỏng. Thực vật chết trong vùng im lặng hòa trộn vào các khoáng chất được hình thành trên bề mặt, khối hoặc tường. Các khoáng chất được chiết xuất được gọi là \"polyme thực vật\" vì chúng vẫn giữ được cấu trúc tự nhiên của thực vật thân gỗ, nhưng thực tế không liên quan gì đến hổ phách.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -10785,7 +10785,7 @@
       "title": "Rau",
       "x": 11957.746,
       "y": 13777.005,
-      "description": "Tầng 1 · 不确定是不是三，无音区中死亡的植物融入地表、石块或石壁中所形成的矿物。由于取出的矿物外观上依旧保持了类似木本植物的原生结构而被称为「植珀」，但实际上和琥珀并没有任何关系。",
+      "description": "Tưng 1 · Không chắc đó có phải là cây chết thứ ba trong khu vực không có âm thanh hòa quyện vào các khoáng chất hình thành trên bề mặt, khối đá hoặc tường đá hay không. Các khoáng chất được chiết xuất được gọi là \"polyme thực vật\" vì chúng vẫn giữ được cấu trúc tự nhiên của thực vật thân gỗ, nhưng thực tế không liên quan gì đến hổ phách.",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -10795,7 +10795,7 @@
       "title": "Rau",
       "x": 11956.995,
       "y": 13780.01,
-      "description": "Tầng 1 · 可能没有",
+      "description": "Tưng 1 · Có lẽ không",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -12224,7 +12224,7 @@
       "title": "Lối vào theo tầng",
       "x": 11963.226,
       "y": 13778.182,
-      "description": "Tầng 1 · 叩天关分层入口",
+      "description": "Tưng 1 · Lối vào nhiều lớp Tuotianguan",
       "floorId": "1",
       "levelId": "-1000000/1"
     },
@@ -12234,7 +12234,7 @@
       "title": "Lối vào theo tầng",
       "x": 12310.029,
       "y": 13328.354,
-      "description": "Tầng 3 · 眠龙庭分层入口",
+      "description": "Tầng 3 · Lối vào Mian Long Đình phân tầng",
       "floorId": "3",
       "levelId": "-1000000/3"
     },
@@ -12244,7 +12244,7 @@
       "title": "Lối vào theo tầng",
       "x": 12401.7,
       "y": 13685.697,
-      "description": "Tầng 2 · 环木阙·上层入口",
+      "description": "Tầng 2 · Hoàn Mộc Quyết·Lối vào tầng trên",
       "floorId": "2",
       "levelId": "-1000000/2"
     },
@@ -12298,7 +12298,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 12322.804,
       "y": 13368.016,
-      "description": "Tầng 3 · 击败声骸即可开启",
+      "description": "Tầng 3 · Đánh bại Xương Âm để mở",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -12317,7 +12317,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 12438.528,
       "y": 13481.743,
-      "description": "Tầng 3 · 传送点出来往下跳右手边标记处",
+      "description": "Tầng 3 · Ra từ điểm dịch chuyển, nhảy xuống, phía bên phải đánh dấu",
       "floorId": "3",
       "levelId": "-2/3"
     },
@@ -12336,7 +12336,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 11961.699,
       "y": 13768.162,
-      "description": "Tầng 1 · 击败叮叮咚们即可",
+      "description": "Tưng 1 · Đánh bại Ding Dongs",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -12391,7 +12391,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 12389.195,
       "y": 13756.235,
-      "description": "Tầng 2 · 位于环木阙下层，三只晶螯蝎守护（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Nằm ở tầng dưới của Hoàn Mộc Quế, được ba con Bọ Càng Pha Lê canh giữ (cần nhận nhiệm vụ Nguy Hành · Canh Giữ Vĩnh Hằng mới vào được, tìm NPC Trần Bì ở thành phố Kim Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -12401,7 +12401,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 12280.772,
       "y": 13725.515,
-      "description": "Tầng 2 · 位于环木阙下层，四种棱镜怪守护（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Nằm ở tầng dưới của Hoàn Mộc Quế, được bốn loại Quái Thể Lăng Kính canh giữ (cần nhận nhiệm vụ Nguy Hành · Canh Giữ Vĩnh Hằng mới vào được, tìm NPC Trần Bì ở thành phố Kim Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -12777,7 +12777,7 @@
       "title": "Di sản thủy triều·Tím",
       "x": 12418.108,
       "y": 13726.419,
-      "description": "Tầng 2 · 位于环木阙下层，刺玫菇守护。完成守望永恒任务后这里的水位会下降才露出地面（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Nằm ở tầng dưới của Hoàn Mộc Quế, được nấm hồng môn canh giữ. Sau khi hoàn thành nhiệm vụ Canh Giữ Vĩnh Hằng, mực nước ở đây sẽ hạ xuống để lộ mặt đất (cần nhận nhiệm vụ Nguy Hành · Canh Giữ Vĩnh Hằng mới vào được, tìm NPC Trần Bì ở thành phố Kim Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },
@@ -12867,7 +12867,7 @@
       "title": "Cực lạnh ding dong dong",
       "x": 12019.769,
       "y": 13806.815,
-      "description": "Tầng 1 · Lv100 在叩天关中层传送点右边的房间内，可从第二张图示位置的墙壁缺口进入，入口如第三张图示有光源且有一个隐火蜕爬着的地方。 稚形的类人残象，身上残留着少许冰晶，模仿着冰块受到敲击时发出的“叮咚咚”的脆鸣。可以在边上的水里被淹死",
+      "description": "Tầng 1 · Lv100 nằm trong phòng bên phải điểm truyền tống tầng giữa Khúc Thiên Quan, có thể vào qua khe tường ở vị trí minh họa thứ hai, lối vào giống hình minh họa thứ ba có ánh sáng và một nơi ngọn lửa ẩn đang bò. Hình dáng còn non của người giống nhất, trên người còn sót lại ít tinh thể băng, mô phỏng âm thanh giòn \"ding dong dong\" khi băng bị gõ. Có thể bị chết ngập trong nước bên cạnh.",
       "floorId": "1",
       "levelId": "0"
     },
@@ -13390,7 +13390,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 11982.049,
       "y": 13780.569,
-      "description": "Tầng 1 · 首先我们传送到图一标示处的信标，前方会有一个山洞，进入山洞（如图二），进入山洞之后右转（不是直行，不是直行！）（如图三），之后一直沿着路走就能找到信标了。\n（参与潮汐任务 第一幕 第七章 沿途会经过信标哦）",
+      "description": "Tầng 1 · Trước tiên chúng ta dịch chuyển đến ngọn hải đăng ở vị trí được đánh dấu trên hình một, phía trước sẽ có một hang động, vào hang (như hình hai), sau khi vào hang thì rẽ phải (không đi thẳng, không đi thẳng!) (như hình ba), sau đó đi theo con đường sẽ thấy hải đăng.\n(Tham gia nhiệm vụ Thủy Triều Chương I Chương VII sẽ đi qua hải đăng)",
       "floorId": "1",
       "levelId": "-2/1"
     },
@@ -13508,7 +13508,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 12412.424,
       "y": 13516.938,
-      "description": "Tầng 3 · 首先我们来到红圈标示的卧龙冈小路尽头处（如图一）即可看到眠龙庭入口（如图二），进入山洞后一直前行即可找到信标（如图三）。（完成 潮汐任务 第一章 第七幕 过程中可跟随任务指引经过信标处）",
+      "description": "Tầng 3 · Trước hết, chúng ta đến cuối con đường Wolong Gang được đánh dấu bằng vòng đỏ (như hình 1) sẽ thấy lối vào Mian Long Đình (như hình 2), vào hang đi thẳng sẽ tìm thấy tín hiệu (như hình 3). (Trong quá trình hoàn thành Nhiệm vụ Thủy triều Chương 1 Màn 7 có thể theo hướng dẫn nhiệm vụ qua tín hiệu)",
       "floorId": "3",
       "levelId": "-1/3"
     },
@@ -13527,7 +13527,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 12331.369,
       "y": 13653.233,
-      "description": "Tầng 2 · 位于环木阙下层（此处需接取危行任务·守望永恒后进入，找今州城NPC陈皮接取）",
+      "description": "Tầng 2 · Nằm ở tầng dưới của Hoàn Mộc Quế (cần nhận nhiệm vụ Nguy Hành · Canh Giữ Vĩnh Hằng mới vào được, tìm NPC Trần Bì ở thành phố Kim Châu để nhận)",
       "floorId": "2",
       "levelId": "-3/2"
     },

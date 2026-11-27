@@ -55,10 +55,19 @@ const FALLBACK_CATEGORY_GROUP: MapCategoryGroup = {
 const TRANSPARENT_TILE =
   "data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=";
 const MAX_DOM_ICON_MARKERS = 2500;
-const MAP_DATA_VERSION = "route-switcher-v13";
+const MAP_DATA_VERSION = "route-switcher-v14";
 const MAP_ID_ALIASES = new Map<string, string>([
   ["wuwa-kuro-state-8", "wuwa-kuro-state-8-country-1"],
 ]);
+
+interface DocumentPictureInPictureApi {
+  readonly window: Window | null;
+  requestWindow(options?: { width?: number; height?: number }): Promise<Window>;
+}
+
+type WindowWithDocumentPictureInPicture = Window & {
+  documentPictureInPicture?: DocumentPictureInPictureApi;
+};
 
 const DEFAULT_PROFILES: Profile[] = [
   {
@@ -221,6 +230,10 @@ app.innerHTML = `
         <span>Chuyển bản đồ</span>
         ${uiIcon("switch")}
       </button>
+      <button class="secondary-button map-pip-trigger" id="map-pip-trigger" type="button" aria-label="Mở bản đồ nổi trên cửa sổ game" aria-pressed="false" title="Mở bản đồ nổi (trình duyệt desktop hỗ trợ Document PiP)">
+        ${uiIcon("pip")}
+        <span>Mở PiP</span>
+      </button>
       <div class="map-hint">${uiIcon("fit")} Kéo để di chuyển · Cuộn để phóng to</div>
     </main>
   </div>
@@ -335,6 +348,9 @@ function mustQuery<T extends Element>(selector: string): T {
 }
 
 const elements = {
+  mapStage: mustQuery<HTMLElement>(".map-stage"),
+  mapContainer: mustQuery<HTMLElement>("#map"),
+  mapPipTrigger: mustQuery<HTMLButtonElement>("#map-pip-trigger"),
   sidebar: mustQuery<HTMLElement>("#sidebar"),
   sidebarToggle: mustQuery<HTMLButtonElement>("#sidebar-toggle"),
   sidebarScrim: mustQuery<HTMLButtonElement>("#sidebar-scrim"),
@@ -391,6 +407,10 @@ const elements = {
   syncStatus: mustQuery<HTMLElement>("#sync-status"),
   toast: mustQuery<HTMLElement>("#toast"),
 };
+
+elements.mapPipTrigger.hidden =
+  typeof (window as WindowWithDocumentPictureInPicture)
+    .documentPictureInPicture?.requestWindow !== "function";
 
 const demoMapPack = parseMapPack(demoMapPackJson);
 const syncClient = new SyncClient();
@@ -471,6 +491,13 @@ let switchMapId = activeMapPack.id;
 let switchSectionId = catalogSectionForMap(activeMapPack.id)?.id ?? "";
 let switchAreaId = activeAreaId;
 let map: LeafletMap;
+let mapPipWindow: Window | undefined;
+let mapPipPlaceholder: HTMLElement | undefined;
+let mapPipDragCleanup: (() => void) | undefined;
+let mapSwitchDialogPlaceholder: Comment | undefined;
+let mapStageOriginalStyle:
+  | { gridArea: string; width: string; height: string }
+  | undefined;
 let imageBounds: L.LatLngBounds;
 let mapContentBounds: L.LatLngBounds;
 let mapViewBounds: L.LatLngBounds;
@@ -1244,6 +1271,33 @@ function closeDialog(dialog: HTMLDialogElement): void {
   updateFallbackDialogState();
 }
 
+function moveMapSwitcherToPictureInPicture(): void {
+  if (!mapPipWindow || mapPipWindow.closed || mapSwitchDialogPlaceholder) {
+    return;
+  }
+  mapSwitchDialogPlaceholder = document.createComment(
+    "map-switch-dialog-placeholder",
+  );
+  elements.mapSwitchDialog.before(mapSwitchDialogPlaceholder);
+  mapPipWindow.document.body.append(elements.mapSwitchDialog);
+}
+
+function restoreMapSwitcherFromPictureInPicture(): void {
+  if (!mapSwitchDialogPlaceholder?.isConnected) {
+    mapSwitchDialogPlaceholder = undefined;
+    return;
+  }
+  const wasOpen = elements.mapSwitchDialog.open;
+  if (wasOpen) {
+    closeDialog(elements.mapSwitchDialog);
+  }
+  mapSwitchDialogPlaceholder.replaceWith(elements.mapSwitchDialog);
+  mapSwitchDialogPlaceholder = undefined;
+  if (wasOpen) {
+    openDialog(elements.mapSwitchDialog);
+  }
+}
+
 function openMapSwitcher(): void {
   switchMapId = activeMapPack.id;
   switchSectionId = catalogSectionForMap(activeMapPack.id)?.id ?? "";
@@ -1253,6 +1307,7 @@ function openMapSwitcher(): void {
     "";
   renderMapSwitcher();
   setSidebarOpen(false);
+  moveMapSwitcherToPictureInPicture();
   openDialog(elements.mapSwitchDialog);
 }
 
@@ -1649,7 +1704,7 @@ function initializeMap(): void {
     [activeMapDimensions.height - view.minY, view.maxX],
   );
 
-  map = L.map("map", {
+  map = L.map(elements.mapContainer, {
     crs: L.CRS.Simple,
     preferCanvas: true,
     minZoom: -2,
@@ -2116,6 +2171,214 @@ async function changeFloor(value: string): Promise<void> {
   showToast(`Đã chuyển sang ${floorLabel ?? "tầng bản đồ"}.`);
 }
 
+function createMapPipPlaceholder(): HTMLElement {
+  const placeholder = document.createElement("div");
+  placeholder.className = "map-stage map-pip-placeholder";
+
+  const message = document.createElement("p");
+  message.textContent = "Bản đồ đang nổi trên cửa sổ game.";
+
+  const returnButton = document.createElement("button");
+  returnButton.type = "button";
+  returnButton.className = "secondary-button";
+  returnButton.textContent = "Trở về cửa sổ chính";
+  returnButton.addEventListener("click", () => {
+    mapPipWindow?.close();
+  });
+
+  placeholder.append(message, returnButton);
+  return placeholder;
+}
+
+async function copyStylesToPictureInPicture(target: Document): Promise<void> {
+  const stylesheetLoads: Promise<void>[] = [];
+  for (const stylesheet of document.head.querySelectorAll<HTMLLinkElement>(
+    'link[rel="stylesheet"]',
+  )) {
+    const clone = stylesheet.cloneNode(true) as HTMLLinkElement;
+    stylesheetLoads.push(
+      new Promise<void>((resolve) => {
+        let timeoutId: number | undefined;
+        const finish = () => {
+          if (timeoutId !== undefined) {
+            window.clearTimeout(timeoutId);
+          }
+          resolve();
+        };
+        clone.addEventListener("load", finish, { once: true });
+        clone.addEventListener("error", finish, { once: true });
+        target.head.append(clone);
+        if (clone.sheet) {
+          finish();
+        } else {
+          timeoutId = window.setTimeout(finish, 3000);
+        }
+      }),
+    );
+  }
+  for (const style of document.head.querySelectorAll("style")) {
+    target.head.append(style.cloneNode(true));
+  }
+
+  const pictureInPictureStyle = target.createElement("style");
+  pictureInPictureStyle.textContent = `
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { background: #07080c; }
+    .map-pip-shell { position: relative; width: 100%; height: 100%; overflow: hidden; }
+    .map-stage { display: block; grid-area: auto; width: 100%; height: 100%; min-width: 0; min-height: 0; }
+    #map { width: 100%; height: 100%; }
+    .route-overview, .map-hud, .map-hint { display: none !important; }
+    .map-switch-trigger { right: auto; bottom: 10px; left: 10px; transform: none; }
+    .map-pip-trigger { right: 10px; bottom: 10px; left: auto; transform: none; }
+    .map-pip-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: #c5c8d4; text-align: center; }
+    .map-pip-placeholder p { margin: 0; padding: 0 20px; }
+    @media (max-width: 820px) {
+      .map-pip-trigger { display: inline-flex; right: 10px; bottom: 10px; }
+      .map-switch-trigger { right: auto; bottom: 10px; left: 10px; }
+    }
+  `;
+  target.head.append(pictureInPictureStyle);
+  target.title = "Wayfinder — bản đồ nổi";
+  target.documentElement.style.height = "100%";
+  target.body.style.height = "100%";
+  target.body.replaceChildren();
+  const shell = target.createElement("div");
+  shell.className = "map-pip-shell";
+  target.body.append(shell);
+  await Promise.all(stylesheetLoads);
+}
+
+function setMapPipButton(isOpen: boolean): void {
+  elements.mapPipTrigger.setAttribute("aria-pressed", String(isOpen));
+  elements.mapPipTrigger.innerHTML = `${uiIcon(isOpen ? "close" : "pip")}<span>${isOpen ? "Trở về" : "Mở PiP"}</span>`;
+}
+
+function bridgePictureInPictureDragEvents(pipWindow: Window): () => void {
+  let mapPointerDown = false;
+  const pipDocument = pipWindow.document;
+  const onMouseDown = (event: MouseEvent) => {
+    mapPointerDown = event.button === 0 &&
+      elements.mapContainer.contains(event.target as Node);
+  };
+  const forwardMouseEvent = (event: MouseEvent, type: "mousemove" | "mouseup") => {
+    if (!mapPointerDown) {
+      return;
+    }
+    document.body.dispatchEvent(new MouseEvent(type, {
+      bubbles: true,
+      cancelable: true,
+      view: window,
+      button: event.button,
+      buttons: event.buttons,
+      clientX: event.clientX,
+      clientY: event.clientY,
+      ctrlKey: event.ctrlKey,
+      metaKey: event.metaKey,
+      shiftKey: event.shiftKey,
+      altKey: event.altKey,
+    }));
+    if (type === "mouseup") {
+      mapPointerDown = false;
+    }
+  };
+  const onMouseMove = (event: MouseEvent) => {
+    forwardMouseEvent(event, "mousemove");
+  };
+  const onMouseUp = (event: MouseEvent) => {
+    forwardMouseEvent(event, "mouseup");
+  };
+
+  pipDocument.addEventListener("mousedown", onMouseDown, true);
+  pipDocument.addEventListener("mousemove", onMouseMove, true);
+  pipDocument.addEventListener("mouseup", onMouseUp, true);
+  return () => {
+    pipDocument.removeEventListener("mousedown", onMouseDown, true);
+    pipDocument.removeEventListener("mousemove", onMouseMove, true);
+    pipDocument.removeEventListener("mouseup", onMouseUp, true);
+  };
+}
+
+function restoreMapFromPictureInPicture(): void {
+  restoreMapSwitcherFromPictureInPicture();
+  mapPipDragCleanup?.();
+  mapPipDragCleanup = undefined;
+  if (mapPipPlaceholder?.isConnected) {
+    mapPipPlaceholder.replaceWith(elements.mapStage);
+  }
+  if (mapStageOriginalStyle) {
+    elements.mapStage.style.gridArea = mapStageOriginalStyle.gridArea;
+    elements.mapStage.style.width = mapStageOriginalStyle.width;
+    elements.mapStage.style.height = mapStageOriginalStyle.height;
+  }
+  mapPipWindow = undefined;
+  mapPipPlaceholder = undefined;
+  mapStageOriginalStyle = undefined;
+  setMapPipButton(false);
+  window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+}
+
+async function toggleMapPictureInPicture(): Promise<void> {
+  if (mapPipWindow && !mapPipWindow.closed) {
+    mapPipWindow.close();
+    return;
+  }
+
+  const pictureInPicture = (window as WindowWithDocumentPictureInPicture)
+    .documentPictureInPicture;
+  if (typeof pictureInPicture?.requestWindow !== "function") {
+    showToast("Trình duyệt này chưa hỗ trợ cửa sổ bản đồ nổi.", "error");
+    return;
+  }
+
+  try {
+    const pipWindow = await pictureInPicture.requestWindow({
+      width: 760,
+      height: 560,
+    });
+    const parent = elements.mapStage.parentElement;
+    if (!parent) {
+      pipWindow.close();
+      throw new Error("Không tìm thấy vùng bản đồ để mở PiP.");
+    }
+
+    mapPipWindow = pipWindow;
+    mapPipPlaceholder = createMapPipPlaceholder();
+    mapStageOriginalStyle = {
+      gridArea: elements.mapStage.style.gridArea,
+      width: elements.mapStage.style.width,
+      height: elements.mapStage.style.height,
+    };
+    parent.replaceChild(mapPipPlaceholder, elements.mapStage);
+    pipWindow.addEventListener("pagehide", restoreMapFromPictureInPicture, {
+      once: true,
+    });
+
+    const pipDocument = pipWindow.document;
+    await copyStylesToPictureInPicture(pipDocument);
+    if (pipWindow.closed) {
+      restoreMapFromPictureInPicture();
+      return;
+    }
+
+    const shell = pipDocument.querySelector<HTMLElement>(".map-pip-shell");
+    if (!shell) {
+      throw new Error("Không tạo được cửa sổ bản đồ nổi.");
+    }
+    elements.mapStage.style.gridArea = "auto";
+    elements.mapStage.style.width = "100%";
+    elements.mapStage.style.height = "100%";
+    shell.append(elements.mapStage);
+    mapPipDragCleanup = bridgePictureInPictureDragEvents(pipWindow);
+    setMapPipButton(true);
+    window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
+  } catch (error) {
+    const pipWindow = mapPipWindow;
+    restoreMapFromPictureInPicture();
+    pipWindow?.close();
+    showToast(`Không mở được PiP: ${errorMessage(error)}`, "error");
+  }
+}
+
 function bindEvents(): void {
   window.addEventListener("online", () => {
     void syncRemoteProgress();
@@ -2163,6 +2426,9 @@ function bindEvents(): void {
     }
   }
   elements.mapSwitchTrigger.addEventListener("click", openMapSwitcher);
+  elements.mapPipTrigger.addEventListener("click", () => {
+    void toggleMapPictureInPicture();
+  });
   elements.confirmMapSwitch.addEventListener("click", () => {
     void confirmMapSwitch();
   });

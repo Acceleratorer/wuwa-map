@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-state-8-country-1",
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Jinzhou",
-  "subtitle": "669 vị trí · 72 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "671 vị trí · 72 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -241,6 +241,8 @@
         "kuro:1287116290944536576",
         "kuro:1287383082180341760",
         "kuro:1287873379048493056",
+        "kuro:1565508757443129344",
+        "kuro:1565508960079302656",
         "kuro:1287107914627497984",
         "kuro:1287122818184835072",
         "kuro:1251283221447794688",
@@ -5978,6 +5980,24 @@
       "x": 9603.614,
       "y": 11933.816,
       "description": "Lắng nghe âm thanh của động vật·Tiếp theo·Hộp kho báu sứ mệnh hót chim hót Bạn có thể xem hướng dẫn tương ứng (dấu câu do người chơi Yu Sheng cung cấp)",
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1565508757443129344",
+      "categoryId": "qzx_02",
+      "title": "Rương tiêu chuẩn",
+      "x": 9592.076,
+      "y": 11796.625,
+      "description": "Nhận được sau khi hoàn thành thử thách lần thứ hai trong nhiệm vụ Ghi chép: Hiệp khách Thanh Nhận.",
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1565508960079302656",
+      "categoryId": "qzx_02",
+      "title": "Rương tiêu chuẩn",
+      "x": 9589.817,
+      "y": 11719.174,
+      "description": "Nhận được sau khi hoàn thành thử thách lần thứ ba trong nhiệm vụ Ghi chép: Hiệp khách Thanh Nhận.",
       "levelId": "0"
     },
     {

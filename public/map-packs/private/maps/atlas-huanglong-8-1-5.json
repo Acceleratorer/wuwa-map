@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Tiger's Maw",
   "subtitle": "747 vị trí · 76 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -5346,7 +5346,7 @@
       "title": "quân đội của Huiying",
       "x": 9794.842,
       "y": 12512.151,
-      "description": "Tầng 7 · 蛰伏于虎口山脉下的啸叫种残象，藏匿于迷雾中捕获诱来的猎物，危险度隶属于怒涛级。\n蛰居于寒冷矿洞中的诱捕者，痴迷于收集、模仿声音，能通过震颤的嗡鸣模仿人类的话语。",
+      "description": "Tầng 7 · Tàn tích của loài “Tiếng Gào” ẩn nấp dưới núi Hổ Khẩu, ẩn trong sương mù săn con mồi bị dụ đến, mức độ nguy hiểm thuộc loại dữ dội.  \nKẻ săn mồi trú ẩn trong hang mỏ lạnh, mê sưu tầm và bắt chước âm thanh, có thể bắt chước lời nói của con người qua những âm rung rền.",
       "floorId": "7",
       "levelId": "-1/7"
     },
@@ -7112,7 +7112,7 @@
       "title": "Lối vào theo tầng",
       "x": 9648.802,
       "y": 12407.235,
-      "description": "Tầng 7 · 虎口矿场分层入口",
+      "description": "Tầng 7 · Lối vào phân tầng Mỏ Hổ Khẩu",
       "floorId": "7",
       "levelId": "-1000000/7"
     },

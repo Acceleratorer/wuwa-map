@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-atlas-huanglong-8-8-13",
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Western Fang Peaks",
-  "subtitle": "280 vị trí · 29 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "296 vị trí · 30 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -45,9 +45,9 @@
     "maxY": 12288
   },
   "initialView": {
-    "minX": 1624.871,
+    "minX": 1593.826,
     "minY": 9871.059000000001,
-    "maxX": 3512.019,
+    "maxX": 3530.993,
     "maxY": 11379.048999999999
   },
   "areas": [
@@ -57,7 +57,7 @@
       "bounds": {
         "minX": 2104.32,
         "minY": 9871.059000000001,
-        "maxX": 3512.019,
+        "maxX": 3530.993,
         "maxY": 10917.346
       },
       "markerIds": [
@@ -148,6 +148,8 @@
         "kuro:1524549264510537728",
         "kuro:1524557035646337024",
         "kuro:1524557067925049344",
+        "kuro:1556821392199479296",
+        "kuro:1556821619452665856",
         "kuro:1524547610483212288",
         "kuro:1524547662672936960",
         "kuro:1524548288495996928",
@@ -190,10 +192,10 @@
       "id": "official-area-2",
       "label": "Thousandform Interstructure",
       "bounds": {
-        "minX": 1624.871,
+        "minX": 1593.826,
         "minY": 9982.193000000001,
         "maxX": 2748.536,
-        "maxY": 11321.224
+        "maxY": 11333.873
       },
       "markerIds": [
         "kuro:1524044496374185984",
@@ -265,6 +267,20 @@
         "kuro:1524556409389961216",
         "kuro:1524556753306112000",
         "kuro:1524556813435654144",
+        "kuro:1556821867019857920",
+        "kuro:1556821867124715520",
+        "kuro:1556822108553048064",
+        "kuro:1556822108662099968",
+        "kuro:1556823088476680192",
+        "kuro:1556823743980888064",
+        "kuro:1556823744152854528",
+        "kuro:1556824101008433152",
+        "kuro:1556824101176205312",
+        "kuro:1556825287218917376",
+        "kuro:1556825789386158080",
+        "kuro:1556825789495209984",
+        "kuro:1556826027699724288",
+        "kuro:1556826027875885056",
         "kuro:1524549674072391680",
         "kuro:1524549998698938368",
         "kuro:1524550489243762688",
@@ -493,9 +509,18 @@
       "imageSrc": "map-packs/private/icons/a42d3e0c9a04c27d98a5.webp"
     },
     {
+      "id": "310001020",
+      "label": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "color": "#f07e83",
+      "symbol": "•",
+      "groupId": "enemies",
+      "icon": "enemy",
+      "imageSrc": "map-packs/private/icons/f4d155b2bbd01c537e5d.webp"
+    },
+    {
       "id": "320000670",
       "label": "Chúa tể quái thú Ji Breath",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -504,7 +529,7 @@
     {
       "id": "mhsz",
       "label": "Chúa tể dã thú",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "elite-enemies",
       "icon": "elite",
@@ -513,7 +538,7 @@
     {
       "id": "wzdly",
       "label": "Lương Nguyên vô chủ",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -522,7 +547,7 @@
     {
       "id": "310001000",
       "label": "Ji Breath Beast Zun ·Thân thể",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -531,7 +556,7 @@
     {
       "id": "5044",
       "label": "Vạn ngục tù ·thân mục nát",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "bosses",
       "icon": "boss",
@@ -540,7 +565,7 @@
     {
       "id": "IconMap_WYQ",
       "label": "vùng im lặng",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "activities",
       "icon": "activity",
@@ -549,7 +574,7 @@
     {
       "id": "68",
       "label": "Nhận hộp chẵn",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -558,7 +583,7 @@
     {
       "id": "69",
       "label": "Fang Ting Yanwu",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -567,7 +592,7 @@
     {
       "id": "71",
       "label": "Kho báu ẩn giấu nguy hiểm",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -576,7 +601,7 @@
     {
       "id": "72",
       "label": "rèm chuyển hướng",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -585,7 +610,7 @@
     {
       "id": "73",
       "label": "ghế thiền",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -594,7 +619,7 @@
     {
       "id": "77",
       "label": "Thử thách cưỡi máy siêu đám mây",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -603,7 +628,7 @@
     {
       "id": "qzx_02",
       "label": "Rương tiêu chuẩn",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "2",
       "groupId": "collection",
       "icon": "chest",
@@ -612,7 +637,7 @@
     {
       "id": "qzx_03",
       "label": "Rương tinh xảo",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "3",
       "groupId": "collection",
       "icon": "chest",
@@ -621,7 +646,7 @@
     {
       "id": "qzx_01",
       "label": "Rương đơn sơ",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "1",
       "groupId": "collection",
       "icon": "chest",
@@ -630,7 +655,7 @@
     {
       "id": "cx_01",
       "label": "Di sản của thủy triều·Xanh",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -639,7 +664,7 @@
     {
       "id": "cx_03",
       "label": "Di sản của thủy triều·Vàng",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -648,7 +673,7 @@
     {
       "id": "cx_02",
       "label": "Di sản thủy triều·Tím",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -657,7 +682,7 @@
     {
       "id": "CS_02",
       "label": "ngọn hải đăng nhỏ",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -666,7 +691,7 @@
     {
       "id": "CS_01",
       "label": "Hub Beacon",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -2282,6 +2307,134 @@
       "levelId": "0"
     },
     {
+      "id": "kuro:1556821392199479296",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3208.433,
+      "y": 10383.36,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556821619452665856",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2671.736,
+      "y": 10193.619,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556821867019857920",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2322.974,
+      "y": 10466.485,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556821867124715520",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2323.878,
+      "y": 10467.388,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556822108553048064",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2127.812,
+      "y": 10436.668,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556822108662099968",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2126.908,
+      "y": 10437.572,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556823088476680192",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2149.496,
+      "y": 10395.106,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556823743980888064",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2108.838,
+      "y": 10336.376,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556823744152854528",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2110.645,
+      "y": 10336.376,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556824101008433152",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2104.32,
+      "y": 10494.494,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556824101176205312",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2105.224,
+      "y": 10495.398,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556825287218917376",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 1916.386,
+      "y": 10596.593,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556825789386158080",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2095.285,
+      "y": 10811.633,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556825789495209984",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2096.188,
+      "y": 10810.729,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556826027699724288",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2147.689,
+      "y": 11011.313,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556826027875885056",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 2149.496,
+      "y": 11010.409,
+      "levelId": "0"
+    },
+    {
       "id": "kuro:1524547610483212288",
       "categoryId": "320000670",
       "title": "Chúa tể quái thú Ji Breath",
@@ -2694,7 +2847,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2703.36,
       "y": 10643.576,
-      "description": "Trong khung màu đỏ của bức tranh thứ hai có hướng dẫn nhiệm vụ màu tím. Bạn sẽ thấy thứ gì đó tương tự như hộp kính (xin lỗi, tôi không chụp ảnh). Sau khi vào sẽ được ném tới vị trí của bức ảnh đầu tiên. Sẽ có một con quái vật màu đỏ. Nó khá đơn giản. Tôi sẽ giết nó bằng Dương Dương của tôi. Sau đó sẽ có điểm chuẩn và thành tích.",
+      "description": "Trong khung đỏ ở hình thứ hai có chỉ dẫn nhiệm vụ màu tím dẫn tới một vật trông như hộp kính (xin lỗi vì chưa chụp ảnh). Đi vào đó sẽ đưa bạn tới vị trí ở hình thứ nhất, nơi có một quái tinh anh tên đỏ. Quái khá dễ; Yangyang có thể hạ nhanh. Sau đó nhận được một rương tiêu chuẩn và một thành tựu (không phải Heart Puppet thông thường).",
       "levelId": "0"
     },
     {
@@ -2721,6 +2874,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 3045.798,
       "y": 10686.042,
+      "description": "Lấy trực tiếp, không cần đánh quái.",
       "levelId": "0"
     },
     {
@@ -2738,7 +2892,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 3006.042,
       "y": 10766.456,
-      "description": "Cần phải được giải tỏa.",
+      "description": "Cần đánh bại quái. Khu vực này có ba rương khóa: một rương thường, một rương tiêu chuẩn và một rương tinh xảo. Hiện có hai rương tiêu chuẩn được đánh dấu; một trong số đó nên đổi thành rương thường.",
       "levelId": "0"
     },
     {

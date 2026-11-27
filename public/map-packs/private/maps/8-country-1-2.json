@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-state-8-country-1-2",
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Xuanfang Hold",
-  "subtitle": "160 vị trí · 25 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "169 vị trí · 26 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -43,7 +43,7 @@
     "minX": 2856.463,
     "minY": 9286.475,
     "maxX": 4511.982,
-    "maxY": 10662.551
+    "maxY": 10683.332
   },
   "areas": [
     {
@@ -158,7 +158,7 @@
       "label": "Boxwood Garden",
       "bounds": {
         "minX": 3088.264,
-        "minY": 9442.406,
+        "minY": 9441.882,
         "maxX": 3990.889,
         "maxY": 10272.225999999999
       },
@@ -191,8 +191,11 @@
         "kuro:1540155456662208512",
         "kuro:1524568420598005760",
         "kuro:1531773390371766272",
+        "kuro:1565514207739850752",
         "kuro:1531773417982869504",
+        "kuro:1565514493687484416",
         "kuro:1531773333362786304",
+        "kuro:1565514710176485376",
         "kuro:1522396674256125952"
       ]
     },
@@ -202,8 +205,8 @@
       "bounds": {
         "minX": 3378.2960000000003,
         "minY": 9613.553,
-        "maxX": 4196.894,
-        "maxY": 10662.551
+        "maxX": 4247.492,
+        "maxY": 10683.332
       },
       "markerIds": [
         "kuro:1524903576084402176",
@@ -211,6 +214,7 @@
         "kuro:1524884225197981696",
         "kuro:1524884658691883008",
         "kuro:1524903758709243904",
+        "kuro:1556819115402846208",
         "kuro:1523693739183554560",
         "kuro:1524837061683302400",
         "kuro:1524889541532827648",
@@ -264,6 +268,11 @@
         "kuro:1524852529219489792",
         "kuro:1524858515934789632",
         "kuro:1524858516039647232",
+        "kuro:1556820566596874240",
+        "kuro:1556820734735540224",
+        "kuro:1556821015523221504",
+        "kuro:1556821015690993664",
+        "kuro:1556821213586644992",
         "kuro:1524551681399177216",
         "kuro:1524169164837343232",
         "kuro:1524834279497252864",
@@ -405,9 +414,18 @@
       "imageSrc": "map-packs/private/icons/579d96f3451caa1d4c5e.webp"
     },
     {
+      "id": "310001020",
+      "label": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "color": "#f8c963",
+      "symbol": "•",
+      "groupId": "enemies",
+      "icon": "enemy",
+      "imageSrc": "map-packs/private/icons/f4d155b2bbd01c537e5d.webp"
+    },
+    {
       "id": "42601610",
       "label": "Youxiajingmeng",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -416,7 +434,7 @@
     {
       "id": "320000670",
       "label": "Chúa tể quái thú Ji Breath",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -425,7 +443,7 @@
     {
       "id": "3510008",
       "label": "Quỹ Huyền Phương Kiến Đông",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -434,7 +452,7 @@
     {
       "id": "3510005",
       "label": "Nhà thuốc Hoa Húc Viên",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -443,7 +461,7 @@
     {
       "id": "3510004",
       "label": "Văn phòng in ấn Bộ Thiên Công",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -452,7 +470,7 @@
     {
       "id": "3510002",
       "label": "Yuju Hongshang",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -461,7 +479,7 @@
     {
       "id": "3510001",
       "label": "Nhà hàng \"Yuan Zhong Xian\"",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -470,7 +488,7 @@
     {
       "id": "wzdly",
       "label": "Lương Nguyên vô chủ",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -479,7 +497,7 @@
     {
       "id": "5045",
       "label": "Đại nạn thiên nghịch",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "bosses",
       "icon": "boss",
@@ -488,7 +506,7 @@
     {
       "id": "68",
       "label": "Nhận hộp chẵn",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -497,7 +515,7 @@
     {
       "id": "69",
       "label": "Fang Ting Yanwu",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -506,7 +524,7 @@
     {
       "id": "71",
       "label": "Kho báu ẩn giấu nguy hiểm",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -515,7 +533,7 @@
     {
       "id": "77",
       "label": "Thử thách cưỡi máy siêu đám mây",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -524,7 +542,7 @@
     {
       "id": "qzx_02",
       "label": "Rương tiêu chuẩn",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "2",
       "groupId": "collection",
       "icon": "chest",
@@ -533,7 +551,7 @@
     {
       "id": "qzx_03",
       "label": "Rương tinh xảo",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "3",
       "groupId": "collection",
       "icon": "chest",
@@ -542,7 +560,7 @@
     {
       "id": "qzx_01",
       "label": "Rương đơn sơ",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "1",
       "groupId": "collection",
       "icon": "chest",
@@ -551,7 +569,7 @@
     {
       "id": "CS_02",
       "label": "ngọn hải đăng nhỏ",
-      "color": "#9fdb72",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -560,7 +578,7 @@
     {
       "id": "CS_01",
       "label": "Hub Beacon",
-      "color": "#8bd3c7",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1450,6 +1468,54 @@
       "levelId": "0"
     },
     {
+      "id": "kuro:1556819115402846208",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3924.932,
+      "y": 10360.772,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556820566596874240",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3266.259,
+      "y": 10281.261,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556820734735540224",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3359.322,
+      "y": 10124.951,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556821015523221504",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3278.908,
+      "y": 10093.327,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556821015690993664",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3279.812,
+      "y": 10094.231,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556821213586644992",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3269.873,
+      "y": 10059.896,
+      "levelId": "0"
+    },
+    {
       "id": "kuro:1524540135758876672",
       "categoryId": "42601610",
       "title": "Youxiajingmeng",
@@ -1771,6 +1837,14 @@
       "levelId": "0"
     },
     {
+      "id": "kuro:1565514207739850752",
+      "categoryId": "qzx_02",
+      "title": "Rương tiêu chuẩn",
+      "x": 3416.245,
+      "y": 9764.442,
+      "levelId": "0"
+    },
+    {
       "id": "kuro:1524154806220607488",
       "categoryId": "qzx_03",
       "title": "Rương tinh xảo",
@@ -1806,6 +1880,14 @@
       "x": 3421.106,
       "y": 9764.966,
       "description": "Ba rương kho báu ẩn giấu",
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1565514493687484416",
+      "categoryId": "qzx_03",
+      "title": "Rương tinh xảo",
+      "x": 3418.955,
+      "y": 9764.442,
       "levelId": "0"
     },
     {
@@ -1862,6 +1944,14 @@
       "x": 3412.622,
       "y": 9767.288,
       "description": "Ba rương kho báu ẩn giấu",
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1565514710176485376",
+      "categoryId": "qzx_01",
+      "title": "Rương đơn sơ",
+      "x": 3413.534,
+      "y": 9764.442,
       "levelId": "0"
     },
     {

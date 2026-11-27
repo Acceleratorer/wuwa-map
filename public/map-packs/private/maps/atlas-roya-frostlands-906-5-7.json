@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-906",
   "title": "Startorch Academy",
   "subtitle": "470 vị trí · 45 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/906/{x}_{y}.webp",
     "tileSize": 768,
@@ -2069,7 +2069,7 @@
       "title": "Khoa Y học Cộng hưởng",
       "x": 4801.699,
       "y": 4990.094,
-      "description": "Tầng 30 · 拉贝尔学部主管的共鸣医疗研究科室兼医务室，以「频率医疗」闻名。主执校医由陆·赫斯坦纲，护士型自主医护助手N.A.N.A.负责协理。",
+      "description": "Tầng 30 · Bộ phận quản lý khoa học của Label, phòng nghiên cứu y học cộng hưởng kiêm phòng y tế, nổi tiếng với \"y học tần số\". Bác sĩ chính được đảm nhiệm bởi Lục Hestang, trợ lý y tế tự động N.A.N.A. chịu trách nhiệm hỗ trợ.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2115,7 +2115,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4779.671,
       "y": 5156.442,
-      "description": "Tầng 30 · 传送到学院运载区的信标，然后开着摩托一路狂奔，就能看到。",
+      "description": "Tầng 30 · Dịch chuyển đến đèn hiệu khu vực vận chuyển của học viện, sau đó lái xe máy phóng thẳng là sẽ thấy.",
       "floorId": "30",
       "levelId": "-3/30"
     },
@@ -2125,7 +2125,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4666.729,
       "y": 4934.174,
-      "description": "Tầng 30 · 传送到运载区信标，第二张图方框位置，然后跳下来就行。",
+      "description": "Tầng 30 · Dịch chuyển đến đèn hiệu khu vực vận chuyển, vị trí ô vuông trong hình thứ hai, sau đó nhảy xuống là xong.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2135,7 +2135,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4691.125,
       "y": 4916.104,
-      "description": "Tầng 30 · 传送到运载区信标，第三张图方框位置，然后跳下来就行。",
+      "description": "Tầng 30 · Dịch chuyển đến đèn hiệu khu vực vận chuyển, vị trí ô vuông trong hình thứ ba, sau đó nhảy xuống là xong.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2145,7 +2145,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4757.082,
       "y": 4945.016,
-      "description": "Tầng 30 · 传送到广场区信标，第三张图方框位置，开个扫描，一直朝前走，跳下来就能看到。",
+      "description": "Tầng 30 · Dịch chuyển đến tín hiệu vuông quảng trường, vị trí hộp vuông trong hình ba, mở chế độ quét, đi thẳng về phía trước, nhảy xuống sẽ thấy.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2155,7 +2155,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4939.595,
       "y": 4952.245,
-      "description": "Tầng 30 · 传送到全息战略的传送点，之后一直向前走，开个扫描就能看到。",
+      "description": "Tầng 30 · Dịch chuyển đến điểm dịch chuyển Chiến lược Holographic, sau đó đi thẳng về phía trước, mở chế độ quét sẽ thấy.",
       "floorId": "30",
       "levelId": "-2/30"
     },
@@ -2165,7 +2165,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4946.824,
       "y": 4814.005,
-      "description": "Tầng 30 · 传送到星空学院的中枢信标，传送过来的面前就是。",
+      "description": "Tầng 30 · Dịch chuyển đến đèn hiệu trung tâm của Học viện Bầu Trời, ngay trước mặt là nơi đến.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2175,7 +2175,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4973.026,
       "y": 4793.224,
-      "description": "Tầng 30 · 传送到星矩学院的中枢信标，之后超前面楼梯走，上一个台阶右转，就能看到。",
+      "description": "Tầng 30 · Dịch chuyển đến đèn hiệu trung tâm của Học viện Tinh Cự, sau đó đi lên cầu thang trước, lên một bậc rẽ phải là sẽ thấy.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2185,7 +2185,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 5000.132,
       "y": 4773.346,
-      "description": "Tầng 30 · 虽然在分区上是教学区，不过直接传送到星矩学院的中枢信标最快，然后朝面前一直走，开着扫描往标点位置找。",
+      "description": "Tầng 30 · Mặc dù về phân khu là khu giảng dạy, nhưng đi thẳng tới tín hiệu trung tâm của Học viện Tinh Cụ là nhanh nhất, sau đó đi thẳng, bật chế độ quét để tìm vị trí đánh dấu.",
       "floorId": "30",
       "levelId": "-2/30"
     },
@@ -2195,7 +2195,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4937.788,
       "y": 4750.758,
-      "description": "Tầng 30 · 虽然分区是教学区，不过不用管，直接传送到星矩学院中枢信标，然后上楼梯，上到平台上，左转，开扫描，很容易看到。",
+      "description": "Tầng 30 · Mặc dù phân khu là khu giảng dạy, nhưng không cần quan tâm, đi thẳng tới tín hiệu trung tâm của Học viện Tinh Cụ, sau đó lên cầu thang, lên đến nền tảng, rẽ trái, bật chế độ quét, rất dễ thấy.",
       "floorId": "30",
       "levelId": "-2/30"
     },
@@ -2250,7 +2250,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4930.56,
       "y": 5179.031,
-      "description": "Tầng 30 · 传送到星矩学院印造台，然后朝前走就能看到。",
+      "description": "Tầng 30 · Dịch chuyển đến bệ in ấn của Học viện Tinh Cự, sau đó đi thẳng là sẽ thấy.",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -2521,7 +2521,7 @@
       "title": "Rương đơn sơ",
       "x": 4928.753,
       "y": 5034.466,
-      "description": "Tầng 30 · 完成任务不可思议怪谈·无法离开的教室可获得（可结合相关攻略完成，标点由玩家得鹿梦鱼提供）",
+      "description": "Tầng 30 · Hoàn thành nhiệm vụ Câu chuyện kỳ lạ không thể tin · Lớp học không thể rời khỏi để nhận được (có thể kết hợp với các hướng dẫn liên quan để hoàn thành, vị trí đánh dấu do người chơi Đe Lục Mộng Ngư cung cấp)",
       "floorId": "30",
       "levelId": "-2/30"
     },
@@ -2558,7 +2558,7 @@
       "title": "Nơi neo đậu xe",
       "x": 4675.9,
       "y": 4974.987,
-      "description": "Tầng 30 · 学院的师生们停放摩托载具的驻车广场，作为管理者与交通督查的S.I.G.M.A.先生，竭诚为学院师生们提供绝对安全、合规的载具升级与修缮服务。",
+      "description": "Tầng 30 · Quảng trường đỗ xe nơi giảng viên và học sinh của học viện để xe gắn máy, với tư cách là quản lý và giám sát giao thông, ông S.I.G.M.A. tận tâm cung cấp dịch vụ nâng cấp và sửa chữa phương tiện hoàn toàn an toàn, hợp pháp cho giảng viên và học sinh.",
       "floorId": "30",
       "levelId": "-3/30"
     },
@@ -2649,7 +2649,7 @@
       "title": "tài xế số một",
       "x": 4676.027,
       "y": 4976.649,
-      "description": "Tầng 30 · 在标点处与图中NPC对话后开启【车手一号】任务",
+      "description": "Tầng 30 · Tại vị trí đánh dấu, nói chuyện với NPC trên hình để mở nhiệm vụ [Tay đua số 1]",
       "floorId": "30",
       "levelId": "-3/30"
     },
@@ -4604,7 +4604,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 4827.458,
       "y": 4804.021,
-      "description": "Tầng 30 · 罗伊冰原-星炬学院-星炬学院·广场区",
+      "description": "Tầng 30 · Đường băng băng giá Roy - Học viện Tinh Cự - Học viện Tinh Cự·Khu quảng trường",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -4614,7 +4614,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 4686.679,
       "y": 4926.53,
-      "description": "Tầng 30 · 罗伊冰原-星炬学院-星炬学院·运载区",
+      "description": "Tầng 30 · Sảnh Băng Roy - Học viện Tinh Cụ - Khu vận chuyển của Học viện Tinh Cụ",
       "floorId": "30",
       "levelId": "-3/30"
     },
@@ -4624,7 +4624,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 4770.382,
       "y": 4938.71,
-      "description": "Tầng 30 · 罗伊冰原-星炬学院-星炬学院·广场区",
+      "description": "Tầng 30 · Đường băng băng giá Roy - Học viện Tinh Cự - Học viện Tinh Cự·Khu quảng trường",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -4634,7 +4634,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 5033.382,
       "y": 4987.853,
-      "description": "Tầng 30 · 罗伊冰原-星炬学院-星炬学院·广场区",
+      "description": "Tầng 30 · Đường băng băng giá Roy - Học viện Tinh Cự - Học viện Tinh Cự·Khu quảng trường",
       "floorId": "30",
       "levelId": "-1/30"
     },
@@ -4644,7 +4644,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 4842.918,
       "y": 5046.212,
-      "description": "Tầng 30 · 罗伊冰原-星炬学院-星炬学院·运载区",
+      "description": "Tầng 30 · Sảnh Băng Roy - Học viện Tinh Cụ - Khu vận chuyển của Học viện Tinh Cụ",
       "floorId": "30",
       "levelId": "-3/30"
     },

@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-906",
   "title": "Giant's Gaze",
   "subtitle": "335 vị trí · 30 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/906/{x}_{y}.webp",
     "tileSize": 768,
@@ -2240,7 +2240,7 @@
       "title": "Saw Attack Iron Shadow",
       "x": 6621.479,
       "y": 5641.484,
-      "description": "Tầng 34 · 地下部分两个",
+      "description": "Tầng 34 · Hai chỗ ở phần ngầm",
       "floorId": "34",
       "levelId": "-1/34"
     },
@@ -2250,7 +2250,7 @@
       "title": "Saw Attack Iron Shadow",
       "x": 6616.754,
       "y": 5657.54,
-      "description": "Tầng 34 · 地下部分两个",
+      "description": "Tầng 34 · Hai chỗ ở phần ngầm",
       "floorId": "34",
       "levelId": "-1/34"
     },

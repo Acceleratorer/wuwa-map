@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Hallowed Reach",
   "subtitle": "571 vị trí · 46 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -2689,7 +2689,7 @@
       "title": "Hộp Thoại·Laguna",
       "x": 17641.412,
       "y": 15707.859,
-      "description": "Tầng 10 · 传送到上方，信标往右转，有一个往下的楼梯走下去就找到了（别掉下去，下面是红名怪）",
+      "description": "Tầng 10 · Truyền tống lên phía trên, điểm hiệu bên phải, có một cầu thang xuống hạ, đi xuống sẽ tìm thấy (đừng rơi xuống, dưới có quái đỏ).",
       "floorId": "10",
       "levelId": "-1000000/10"
     },
@@ -5386,7 +5386,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 17624.245,
       "y": 15716.894,
-      "description": "Tầng 10 · 击败红名怪【琉璃双刃】可解锁",
+      "description": "Tầng 10 · Đánh bại quái đỏ 【Lưu Ly Song Kiếm】 để mở khóa",
       "floorId": "10",
       "levelId": "-1/10"
     },
@@ -5907,7 +5907,7 @@
       "title": "Lưỡi đôi tráng men",
       "x": 17617.92,
       "y": 15723.219,
-      "description": "Tầng 10 · 在遗颂河谷附近的隐秘入口进入赞悼圣迹·地下，进入洞穴后不久即可见到",
+      "description": "Tầng 10 · Vào Thánh Tích Tán Đạo ngầm qua lối vào bí mật gần Thung lũng Di Tụng, sau khi vào hang sẽ thấy ngay",
       "floorId": "10",
       "levelId": "-1/10"
     }

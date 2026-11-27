@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-900",
   "title": "Tethys' Deep",
   "subtitle": "415 vị trí · 40 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/900/{x}_{y}.webp",
     "tileSize": 768,
@@ -1441,7 +1441,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2283.354,
       "y": 2456.651,
-      "description": "Tầng 4 · 路边靠墙",
+      "description": "Tầng 4 · Bên đường dựa vào tường",
       "floorId": "4",
       "levelId": "-2/4"
     },
@@ -1451,7 +1451,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2299.79,
       "y": 2431.587,
-      "description": "Tầng 4 · 盆栽间",
+      "description": "Tầng 4 · Giữa các chậu cây",
       "floorId": "4",
       "levelId": "-2/4"
     },
@@ -1506,7 +1506,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2099.468,
       "y": 2168.01,
-      "description": "Tầng 5 · 位于上层，靠墙边，泰提斯之底，收容所npc库库修左边",
+      "description": "Tầng 5 · Nằm trên tầng trên, sát tường, đáy của Tethys, bên trái NPC trong trại Kuku Xu",
       "floorId": "5",
       "levelId": "-1/5"
     },
@@ -1516,7 +1516,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2108.91,
       "y": 2171.019,
-      "description": "Tầng 5 · 位于下一层的展示栏边",
+      "description": "Tầng 5 · Nằm cạnh kệ trưng bày của tầng dưới",
       "floorId": "5",
       "levelId": "-1/5"
     },
@@ -1526,7 +1526,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2150.897,
       "y": 2184.282,
-      "description": "Tầng 5 · 位于楼梯边",
+      "description": "Tầng 5 · Nằm cạnh cầu thang",
       "floorId": "5",
       "levelId": "-1/5"
     },
@@ -1536,7 +1536,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 2106.163,
       "y": 2216.809,
-      "description": "Tầng 5 · 位于谬误收容所地下一层的平台上",
+      "description": "Tầng 5 · Nằm trên nền một tầng hầm của Trại sai lầm",
       "floorId": "5",
       "levelId": "-2/5"
     },
@@ -1726,7 +1726,7 @@
       "title": "Rương tinh xảo",
       "x": 2105.224,
       "y": 2217.261,
-      "description": "Tầng 5 · 在实验室内第一层（不用下楼噢）",
+      "description": "Tầng 5 · Tầng đầu tiên trong phòng thí nghiệm (không cần đi xuống lầu)",
       "floorId": "5",
       "levelId": "-1/5"
     },
@@ -1736,7 +1736,7 @@
       "title": "Rương tinh xảo",
       "x": 2296.772,
       "y": 2416.038,
-      "description": "Tầng 4 · 从电梯往上期间跳入第二层，就可以看到啦",
+      "description": "Tầng 4 · Nhảy vào tầng thứ hai khi đi lên thang máy, sẽ thấy ngay",
       "floorId": "4",
       "levelId": "-2/4"
     },
@@ -1746,7 +1746,7 @@
       "title": "Rương tinh xảo",
       "x": 2114.259,
       "y": 2153.111,
-      "description": "Tầng 5 · 在推演的边界任务中关闭正确电脑后获得，可查看对应攻略（标点由玩家星玖onlive提供）",
+      "description": "Tầng 5 · Có được sau khi tắt đúng máy tính trong nhiệm vụ Biên giới suy diễn, có thể xem hướng dẫn tương ứng (dấu câu do người chơi Xing Jiu onlive cung cấp)",
       "floorId": "5",
       "levelId": "-1/5"
     },
@@ -1756,7 +1756,7 @@
       "title": "Rương tinh xảo",
       "x": 1915.482,
       "y": 2252.499,
-      "description": "Tầng 6 · 在推演的边界任务中关闭正确电脑后获得，可查看对应攻略（标点由玩家星玖onlive提供）",
+      "description": "Tầng 6 · Nhận được sau khi tắt đúng máy tính trong nhiệm vụ Ranh Giới Suy Diễn; có thể tham khảo hướng dẫn tương ứng. Vị trí do người chơi XingjiuOnLive cung cấp.",
       "floorId": "6",
       "levelId": "-1/6"
     },
@@ -1892,7 +1892,7 @@
       "title": "Rương đơn sơ",
       "x": 2121.361,
       "y": 2130.224,
-      "description": "Tầng 5 · 位于桌子后方（若无法进入此房间需和门口酷酷修对话，接取任务<推演的边界>后可进入）",
+      "description": "Tầng 5 · Nằm phía sau bàn (nếu không thể vào phòng này cần nói chuyện với nhân vật Ku Ku tại cửa, sau khi nhận nhiệm vụ <Biên giới suy diễn> mới có thể vào)",
       "floorId": "5",
       "levelId": "-1/5"
     },
@@ -1929,7 +1929,7 @@
       "title": "Rương đơn sơ",
       "x": 1908.697,
       "y": 2277.003,
-      "description": "Tầng 6 · 需开启任务《推演的边界》才能进入此房间（可查看相关攻略完成）",
+      "description": "Tầng 6 · Cần mở nhiệm vụ 《Ranh giới suy diễn》 mới có thể vào phòng này (có thể xem hướng dẫn liên quan để hoàn thành)",
       "floorId": "6",
       "levelId": "-1/6"
     },
@@ -2882,7 +2882,7 @@
       "title": "Lối vào theo tầng",
       "x": 2183.024,
       "y": 2191.003,
-      "description": "Tầng 5 · 谬误收容所分层入口",
+      "description": "Tầng 5 · Lối vào phân tầng Trại sai lầm",
       "floorId": "5",
       "levelId": "-1000000/5"
     },
@@ -2892,7 +2892,7 @@
       "title": "Lối vào theo tầng",
       "x": 2304.835,
       "y": 2372.883,
-      "description": "Tầng 4 · 金枝地分层入口",
+      "description": "Tầng 4 · Lối vào phân tầng Nhánh Vàng",
       "floorId": "4",
       "levelId": "-1000000/4"
     },
@@ -2902,7 +2902,7 @@
       "title": "Lối vào theo tầng",
       "x": 1915.282,
       "y": 2243.551,
-      "description": "Tầng 6 · 艾多斯之镜分层入口",
+      "description": "Tầng 6 · Lối vào phân tầng Gương Aidos",
       "floorId": "6",
       "levelId": "-1000000/6"
     },

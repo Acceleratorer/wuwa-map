@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-atlas-huanglong-8-1-7",
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Dim Forest",
-  "subtitle": "1113 vị trí · 87 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "1114 vị trí · 87 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -463,7 +463,6 @@
         "kuro:1285603838968860672",
         "kuro:1251245593768677376",
         "kuro:1251245676654501888",
-        "kuro:1251348916290490368",
         "kuro:1251993122415403008",
         "kuro:1252717591444172800",
         "kuro:1252722385119662080",
@@ -473,6 +472,8 @@
         "kuro:1282088003767939072",
         "kuro:1287505166411821056",
         "kuro:1288253964388536320",
+        "kuro:1574109511419416576",
+        "kuro:1574109675076964352",
         "kuro:1251245871327719424",
         "kuro:1251289208419254272",
         "kuro:1288223648770375680",
@@ -8591,15 +8592,6 @@
       "levelId": "0"
     },
     {
-      "id": "kuro:1251348916290490368",
-      "categoryId": "qzx_02",
-      "title": "Rương tiêu chuẩn",
-      "x": 9785.57,
-      "y": 13164.825,
-      "description": "Rương kho báu của nhiệm vụ trên bầu trời, có thể nhận được trực tiếp theo nhiệm vụ",
-      "levelId": "0"
-    },
-    {
       "id": "kuro:1251992775562153984",
       "categoryId": "qzx_02",
       "title": "Rương tiêu chuẩn",
@@ -8846,9 +8838,27 @@
       "id": "kuro:1288253964388536320",
       "categoryId": "qzx_02",
       "title": "Rương tiêu chuẩn",
-      "x": 9796.066,
-      "y": 13163.52,
+      "x": 9796.12,
+      "y": 13155.921,
       "description": "Nhiệm vụ biên niên sử: Pie in the Sky II. Rương kho báu liên quan đến nhiệm vụ (hình ảnh do người chơi Xingjiu cung cấp trực tuyến). Vị trí truy cập nhiệm vụ được hiển thị trong Hình 2 (sau khi hoàn thành Pie in the Sky II, hãy đặt thời gian trò chơi lùi lại hai ngày để tự động truy cập)",
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1574109511419416576",
+      "categoryId": "qzx_02",
+      "title": "Rương tiêu chuẩn",
+      "x": 9779.802,
+      "y": 13161.713,
+      "description": "Nhiệm vụ Ghi chép: Bánh từ trên trời rơi xuống II. Đây là rương liên quan đến nhiệm vụ; xem hình để biết nơi nhận. Sau khi hoàn thành phần I, tua thời gian trong game thêm hai ngày để nhiệm vụ tự kích hoạt.",
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1574109675076964352",
+      "categoryId": "qzx_02",
+      "title": "Rương tiêu chuẩn",
+      "x": 9786.127,
+      "y": 13164.424,
+      "description": "Nhiệm vụ Ghi chép: Bánh từ trên trời rơi xuống II. Đây là rương liên quan đến nhiệm vụ; xem hình để biết nơi nhận. Sau khi hoàn thành phần I, tua thời gian trong game thêm hai ngày để nhiệm vụ tự kích hoạt.",
       "levelId": "0"
     },
     {

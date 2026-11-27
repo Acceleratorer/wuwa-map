@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Averardo Vault",
   "subtitle": "893 vị trí · 51 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -1512,7 +1512,7 @@
       "title": "Võ sĩ quyền Anh hạng nặng",
       "x": 18508.8,
       "y": 16128,
-      "description": "Tầng 18 · 位于埃弗拉德金库旁地下区域（秘藏之地地下），可从异构武装传送点前往！做危行任务-叶落无声途中可遇到！地图没显示洞口表示未完成",
+      "description": "Tầng 18 · Nằm ở khu vực dưới lòng đất bên cạnh kho bạc Everlade (Âm hầm Bí tàng), có thể đi từ điểm dịch chuyển Vũ khí dị cấu! Trong quá trình làm nhiệm vụ nguy hiểm - Lá rơi lặng thầm có thể gặp! Bản đồ không hiển thị cửa hang nghĩa là chưa hoàn thành",
       "floorId": "18",
       "levelId": "-2/18"
     },
@@ -8119,7 +8119,7 @@
       "title": "Rương huy quang",
       "x": 18543.134,
       "y": 16107.219,
-      "description": "Tầng 18 · 完成任务后来此处可获得宝箱（可查看相关攻略帮助，标点由玩家kirsly提供）",
+      "description": "Tầng 18 · Hoàn thành nhiệm vụ sau đó đến đây có thể nhận rương báu (có thể tham khảo hướng dẫn liên quan, dấu câu do người chơi kirsly cung cấp)",
       "floorId": "18",
       "levelId": "-1/18"
     },
@@ -8690,7 +8690,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 18521.449,
       "y": 16137.939,
-      "description": "Tầng 18 · 在地下洞穴最深处，120级红名怪【重拳手】，击败敌人后解锁",
+      "description": "Tầng 18 · Ở sâu nhất trong hang ngầm, quái đỏ cấp 120 【Đấm thủ nặng】, đánh bại kẻ thù để mở khóa",
       "floorId": "18",
       "levelId": "-2/18"
     },

@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Nimbus Sanctum",
   "subtitle": "647 vị trí · 55 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -2490,7 +2490,7 @@
       "title": "Giấc mơ hành hương",
       "x": 17094.984,
       "y": 16387.223,
-      "description": "Tầng 12 · 首次完成三个节点目标后可获得三个潮汐之遗奖励（该标点位于地下区域，游戏内可追踪隐秘入口进入，部分任务可能会占用请注意——）",
+      "description": "Tầng 12 · Sau khi lần đầu hoàn thành ba mục tiêu nút, có thể nhận được ba phần thưởng Di tích Thủy Triều (vị trí này nằm ở khu vực ngầm, có thể theo dõi lối vào bí mật trong game để vào, một số nhiệm vụ có thể chiếm dụng xin lưu ý——)",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2664,7 +2664,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17062.249,
       "y": 16399.962,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。在【恶孽双瞳】挑战的西南方向抬头可以看见",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Nhìn lên từ hướng tây nam của thử thách【Nhị Nhãn Ác Nghiệp】 có thể thấy",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2674,7 +2674,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17060.442,
       "y": 16399.059,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。在【恶孽双瞳】挑战的西南方向抬头可以看见",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Nhìn lên từ hướng tây nam của thử thách【Nhị Nhãn Ác Nghiệp】 có thể thấy",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2684,7 +2684,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17110.136,
       "y": 16405.384,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。隐秘入口前方的树上",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Trên cây phía trước lối vào bí mật",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2694,7 +2694,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17111.04,
       "y": 16406.287,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。隐秘入口前方的树上",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Trên cây phía trước lối vào bí mật",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2704,7 +2704,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17113.751,
       "y": 16404.48,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。隐秘入口前方的树上",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Trên cây phía trước lối vào bí mật",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2714,7 +2714,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17116.461,
       "y": 16412.612,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。隐秘入口前方的树上",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Trên cây phía trước lối vào bí mật",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -2724,7 +2724,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17116.461,
       "y": 16413.515,
-      "description": "Tầng 12 · 惊飞或击杀星币伏翼获得。隐秘入口前方的树上",
+      "description": "Tầng 12 · Nhận được khi làm kinh sợ hoặc tiêu diệt Dơi Sao Tiền. Trên cây phía trước lối vào bí mật",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -4546,7 +4546,7 @@
       "title": "Những bức tranh đầy màu sắc",
       "x": 17038.758,
       "y": 16310.513,
-      "description": "Tầng 12 · 在标点的地下位置，可通过埃格拉镇信标东侧的隐秘入口进入。解法可参考图3，按照颜色顺序点击箭头所指位置即可",
+      "description": "Tầng 12 · Tại vị trí ngầm dưới dấu chấm câu, có thể vào qua lối vào bí mật phía đông của cột mốc thị trấn Égla. Giải pháp có thể tham khảo Hình 3, bấm vào vị trí mũi tên chỉ theo thứ tự màu.",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -6007,7 +6007,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 17081.224,
       "y": 16374.664,
-      "description": "Tầng 12 · 完成【巡礼之梦·恶孽双瞳】一个节点目标可解锁",
+      "description": "Tầng 12 · Hoàn thành【Giấc mơ hành hương · Nhân mắt ác nghiệp】một mục tiêu nút có thể mở khóa",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -6053,7 +6053,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 17083.031,
       "y": 16372.856,
-      "description": "Tầng 12 · 完成【巡礼之梦·恶孽双瞳】三个节点目标可解锁",
+      "description": "Tầng 12 · Hoàn thành ba mục tiêu nút của【Giấc Mơ Hành Hương·Nhị Nhãn Ác Nghiệp】 có thể mở khóa",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -6108,7 +6108,7 @@
       "title": "Di sản thủy triều·Tím",
       "x": 17085.741,
       "y": 16371.049,
-      "description": "Tầng 12 · 完成【巡礼之梦·恶孽双瞳】两个节点目标可解锁",
+      "description": "Tầng 12 · Hoàn thành hai mục tiêu nút của【Giấc Mơ Hành Hương·Nhị Nhãn Ác Nghiệp】 có thể mở khóa",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -6741,7 +6741,7 @@
       "title": "Nàng Tiên Biển Mây",
       "x": 17080.32,
       "y": 16276.179,
-      "description": "Tầng 12 · 附近有一个很大的瀑布，可以游进来，或者直接从南方想的地下区域的入口进来。",
+      "description": "Tầng 12 · Gần đó có một thác nước rất lớn, có thể bơi vào, hoặc đi thẳng từ lối vào khu vực ngầm phía nam.",
       "floorId": "12",
       "levelId": "-1/12"
     },
@@ -6751,7 +6751,7 @@
       "title": "Nàng Tiên Biển Mây",
       "x": 17083.934,
       "y": 16274.372,
-      "description": "Tầng 12 · 附近有一个很大的瀑布，可以游进来，或者直接从南方想的地下区域的入口进来。",
+      "description": "Tầng 12 · Gần đó có một thác nước rất lớn, có thể bơi vào, hoặc đi thẳng từ lối vào khu vực ngầm phía nam.",
       "floorId": "12",
       "levelId": "-1/12"
     },

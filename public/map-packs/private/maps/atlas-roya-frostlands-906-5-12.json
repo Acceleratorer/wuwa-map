@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-906",
   "title": "Rebirth Uplands",
   "subtitle": "204 vị trí · 32 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/906/{x}_{y}.webp",
     "tileSize": 768,
@@ -1081,7 +1081,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 4117.384,
       "y": 4434.522,
-      "description": "Tầng 35 · 摩托挑战宝箱，挑战地点在第二张图方框位置",
+      "description": "Tầng 35 · Rương thử thách mô tô, địa điểm thử thách ở vị trí khung trong hình thứ hai",
       "floorId": "35",
       "levelId": "-1/35"
     },
@@ -1091,7 +1091,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 3744.226,
       "y": 4475.181,
-      "description": "Tầng 35 · 完成任务路网危情·下可获得（标点由玩家得鹿梦鱼提供）",
+      "description": "Tầng 35 · Hoàn thành nhiệm vụ Mạng lưới đường nguy cấp · Dưới để nhận được (dấu câu do người chơi Đặc Lộc Mộng Ngư cung cấp)",
       "floorId": "35",
       "levelId": "-1/35"
     },
@@ -1328,7 +1328,7 @@
       "title": "Rương đơn sơ",
       "x": 4020.706,
       "y": 4525.779,
-      "description": "Tầng 35 · 完成任务不可思议怪谈·迷失在雾中隧道可获得（可结合相关攻略完成，标点由玩家得鹿梦鱼提供）",
+      "description": "Tầng 35 · Hoàn thành nhiệm vụ Truyện kỳ quái không thể tin · Lạc trong hầm sương mù để nhận được (có thể kết hợp hướng dẫn liên quan để hoàn thành, dấu câu do người chơi Đặc Lộc Mộng Ngư cung cấp)",
       "floorId": "35",
       "levelId": "-1/35"
     },
@@ -1338,7 +1338,7 @@
       "title": "Lối vào theo tầng",
       "x": 4600.51,
       "y": 4240.047,
-      "description": "Tầng 35 · 落辉长隧分层入口",
+      "description": "Tầng 35 · Lối vào phân tầng của Hầm dài Lạc Huy",
       "floorId": "35",
       "levelId": "-1000000/35"
     },
@@ -1348,7 +1348,7 @@
       "title": "Rương huy quang",
       "x": 3971.012,
       "y": 4497.769,
-      "description": "Tầng 35 · 造路。开辟测界之路：重建呼啸隧道。（该点位由玩家提供）",
+      "description": "Tầng 35 · Xây dựng đường. Mở con đường thử nghiệm: Tái thiết Hầm Gầm Gió. (Điểm này do người chơi cung cấp)",
       "floorId": "35",
       "levelId": "-1/35"
     },
@@ -2124,7 +2124,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 3987.257,
       "y": 4497.2,
-      "description": "Tầng 35 · 罗伊冰原-复生丘原-落辉长隧",
+      "description": "Tầng 35 · Sảnh Băng Roy - Đồi Sinh Lại - Hầm dài Rơi Huy",
       "floorId": "35",
       "levelId": "-1/35"
     },

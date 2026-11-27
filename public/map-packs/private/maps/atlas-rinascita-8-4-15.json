@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Sanguis Plateaus",
   "subtitle": "455 vị trí · 50 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -1304,7 +1304,7 @@
       "title": "khủng long spinosaurus",
       "x": 20776.523,
       "y": 22632.517,
-      "description": "Tầng 24 · 该标点位于地下区域且需先完成以呼嚎致意任务才可进入（当然你可以试试走另外一边进）\n栖息于桑古伊斯狩原的罕见巨型残象，喷吐炙岩，身覆鳞甲，其峥嵘的角冠，是身为霸主的象征。\n与上涨的「黑潮」一同现身的蚀脊龙，以嘶吼向七丘的角斗士们宣告：荣耀的行猎已然开始",
+      "description": "Tầng 24 · Dấu chấm này nằm ở khu vực ngầm và cần hoàn thành nhiệm vụ 'Hô vang chuyển lời' trước mới có thể vào (tất nhiên bạn có thể thử đi từ phía khác)\nLoài voi khổng lồ hiếm gặp cư trú tại Thảo nguyên Sanguis, phun nham nóng, cơ thể phủ vảy, cặp sừng uy nghi là biểu tượng của kẻ bá chủ.\nRồng Ăn mòn sống lưng xuất hiện cùng 'Dòng hải đen' đang dâng lên, rống lên tuyên bố với các đấu sĩ ở bảy ngọn đồi: Cuộc săn vinh quang đã bắt đầu",
       "floorId": "24",
       "levelId": "-1/24"
     },
@@ -1359,7 +1359,7 @@
       "title": "khủng long spinosaurus",
       "x": 20392.939,
       "y": 23441.763,
-      "description": "Tầng 27 · 该标点位于地下区域，请注意——栖息于桑古伊斯狩原的罕见巨型残象，喷吐炙岩，身覆鳞甲，其峥嵘的角冠，是身为霸主的象征。与上涨的「黑潮」一同现身的蚀脊龙，以嘶吼向七丘的角斗士们宣告：荣耀的行猎已然开始",
+      "description": "Tầng 27 · Dấu chấm này nằm ở khu vực ngầm, xin lưu ý——Con voi khổng lồ hiếm gặp cư trú tại Thảo nguyên Sanguis, phun nham nóng, thân phủ vảy, với vương miện sừng uy nghi, biểu tượng của kẻ thống trị. Cùng với \"Dòng Thủy Đen\" đang dâng cao xuất hiện loài Rồng Ăn Mòn Lưng, gầm thét thông báo với các đấu sĩ trên Bảy Đồi: Cuộc săn vinh quang đã bắt đầu",
       "floorId": "27",
       "levelId": "-1/27"
     },
@@ -3985,7 +3985,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20733.289,
       "y": 23213.478,
-      "description": "Tầng 25 · 完成2.6版本主线任务途中可开启（标点由玩家改文件用提供）",
+      "description": "Tầng 25 · Có thể mở khi đang thực hiện nhiệm vụ chính phiên bản 2.6 (dấu chấm do người chơi chỉnh bằng file cung cấp)",
       "floorId": "25",
       "levelId": "-1/25"
     },
@@ -4004,7 +4004,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20511.021,
       "y": 22694.852,
-      "description": "Tầng 23 · 完成《今夜，注定属于月亮》主线任务时可开启",
+      "description": "Tầng 23 · Có thể mở khi hoàn thành nhiệm vụ chính 'Đêm nay, chắc chắn thuộc về mặt trăng'",
       "floorId": "23",
       "levelId": "-1/23"
     },
@@ -4014,7 +4014,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20538.127,
       "y": 22637.929,
-      "description": "Tầng 23 · 完成《今夜，注定属于月亮》主线任务时可开启",
+      "description": "Tầng 23 · Có thể mở khi hoàn thành nhiệm vụ chính 'Đêm nay, chắc chắn thuộc về mặt trăng'",
       "floorId": "23",
       "levelId": "-1/23"
     },
@@ -4195,7 +4195,7 @@
       "title": "Rương tinh xảo",
       "x": 20719.393,
       "y": 23136.19,
-      "description": "Tầng 25 · 完成2.6版本主线任务后可开启宝箱",
+      "description": "Tầng 25 · Có thể mở rương sau khi hoàn thành nhiệm vụ chính phiên bản 2.6",
       "floorId": "25",
       "levelId": "-1/25"
     },
@@ -4214,7 +4214,7 @@
       "title": "Rương tinh xảo",
       "x": 20593.242,
       "y": 22565.647,
-      "description": "Tầng 23 · 完成《今夜，注定属于月亮》主线任务时可开启",
+      "description": "Tầng 23 · Có thể mở khi hoàn thành nhiệm vụ chính 'Đêm nay, chắc chắn thuộc về mặt trăng'",
       "floorId": "23",
       "levelId": "-1/23"
     },
@@ -4274,7 +4274,7 @@
       "title": "Rương đơn sơ",
       "x": 20768.527,
       "y": 23151.134,
-      "description": "Tầng 25 · 过2.6版本主线剧情时可顺路开启",
+      "description": "Tầng 25 · Có thể mở theo lộ trình khi trải qua cốt truyện chính phiên bản 2.6",
       "floorId": "25",
       "levelId": "-1/25"
     },
@@ -4338,7 +4338,7 @@
       "title": "Rương đơn sơ",
       "x": 20537.224,
       "y": 22664.132,
-      "description": "Tầng 23 · 完成《今夜，注定属于月亮》主线任务时可开启",
+      "description": "Tầng 23 · Có thể mở khi hoàn thành nhiệm vụ chính 'Đêm nay, chắc chắn thuộc về mặt trăng'",
       "floorId": "23",
       "levelId": "-1/23"
     },
@@ -4348,7 +4348,7 @@
       "title": "Rương đơn sơ",
       "x": 20599.567,
       "y": 22581.911,
-      "description": "Tầng 23 · 完成《今夜，注定属于月亮》主线任务时可开启",
+      "description": "Tầng 23 · Có thể mở khi hoàn thành nhiệm vụ chính 'Đêm nay, chắc chắn thuộc về mặt trăng'",
       "floorId": "23",
       "levelId": "-1/23"
     },
@@ -4554,7 +4554,7 @@
       "title": "Lối vào theo tầng",
       "x": 20725.203,
       "y": 22626.59,
-      "description": "Tầng 24 · 需完成以呼嚎致意前置任务后开启入口",
+      "description": "Tầng 24 · Cần hoàn thành nhiệm vụ tiền đề 'Hô vang chuyển lời' mới mở được lối vào",
       "floorId": "24",
       "levelId": "-1000000/24"
     },
@@ -4594,7 +4594,7 @@
       "title": "Lối vào theo tầng",
       "x": 20463.161,
       "y": 22624.864,
-      "description": "Tầng 23 · 静思所分层入口（完成《今夜，注定属于月亮》主线任务时可开启）",
+      "description": "Tầng 23 · Lối vào các tầng của Tĩnh Tư Sở (mở khóa khi hoàn thành nhiệm vụ chính \"Đêm nay, chắc chắn thuộc về Mặt Trăng\")",
       "floorId": "23",
       "levelId": "-1000000/23"
     },

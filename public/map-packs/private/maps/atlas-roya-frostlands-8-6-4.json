@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Upphaf Forest Ruins",
   "subtitle": "430 vị trí · 35 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -1532,7 +1532,7 @@
       "title": "Kén rêu",
       "x": 10381.914,
       "y": 4517.159,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1542,7 +1542,7 @@
       "title": "Kén rêu",
       "x": 10381.815,
       "y": 4517.394,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1552,7 +1552,7 @@
       "title": "Kén rêu",
       "x": 10374.036,
       "y": 4511.44,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1562,7 +1562,7 @@
       "title": "Kén rêu",
       "x": 10374.885,
       "y": 4511.63,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1572,7 +1572,7 @@
       "title": "Kén rêu",
       "x": 10374.46,
       "y": 4511.584,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1582,7 +1582,7 @@
       "title": "Kén rêu",
       "x": 10585.904,
       "y": 4301.713,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1592,7 +1592,7 @@
       "title": "Kén rêu",
       "x": 10585.615,
       "y": 4301.306,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1602,7 +1602,7 @@
       "title": "Kén rêu",
       "x": 10588.208,
       "y": 4304.712,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1612,7 +1612,7 @@
       "title": "Kén rêu",
       "x": 10588.344,
       "y": 4304.441,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1622,7 +1622,7 @@
       "title": "Kén rêu",
       "x": 9934.279,
       "y": 3528.77,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1632,7 +1632,7 @@
       "title": "Kén rêu",
       "x": 9934.17,
       "y": 3528.129,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1642,7 +1642,7 @@
       "title": "Kén rêu",
       "x": 9933.872,
       "y": 3534.95,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1652,7 +1652,7 @@
       "title": "Kén rêu",
       "x": 9934.776,
       "y": 3541.32,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1662,7 +1662,7 @@
       "title": "Kén rêu",
       "x": 9934.64,
       "y": 3540.426,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1716,7 +1716,7 @@
       "title": "Tàn dư cuối cùng",
       "x": 9899.972,
       "y": 3619.539,
-      "description": "Tầng 47 · 在渐湖小屋附近",
+      "description": "Tầng 47 · Gần túp lều Sấm Hồ",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -1726,7 +1726,7 @@
       "title": "Tàn dư cuối cùng",
       "x": 9933.402,
       "y": 3596.047,
-      "description": "Tầng 47 · 位于渐湖小屋附近",
+      "description": "Tầng 47 · Nằm gần túp lều Sấm Hồ",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -1736,7 +1736,7 @@
       "title": "Tàn dư cuối cùng",
       "x": 10040.922,
       "y": 3724.348,
-      "description": "Tầng 47 · 位于渐湖小屋连接元林再生舱道路的山崖边",
+      "description": "Tầng 47 · Nằm ở mép vách đá nối túp lều Sấm Hồ với lối đi đến Bình Phục Nguyên Lâm",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -1756,7 +1756,7 @@
       "title": "Tàn dư cuối cùng",
       "x": 10266.805,
       "y": 4250.202,
-      "description": "Tầng 48 · 位于元林再生舱中央巨大石头的顶端。剧情完成后这里的石头会变成叶子，可以顺着叶子爬，从上面的大洞下来更快。",
+      "description": "Tầng 48 · Nằm trên đỉnh tảng đá khổng lồ ở giữa khoang tái sinh Nguyên Lâm. Sau khi hoàn thành cốt truyện, tảng đá này sẽ biến thành lá, có thể trèo theo lá, từ lỗ lớn phía trên xuống sẽ nhanh hơn.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -1766,7 +1766,7 @@
       "title": "Tàn dư cuối cùng",
       "x": 10463.774,
       "y": 4529.393,
-      "description": "Tầng 48 · 位于元林再生舱洞窟的高空中，从附近地表的空洞中也可以看见",
+      "description": "Tầng 48 · Nằm trên không trung trong hang Sinh mệnh Tế bào Nguyên Lâm, cũng có thể nhìn thấy từ các khoảng trống trên mặt đất gần đó",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2044,7 +2044,7 @@
       "title": "Riling",
       "x": 10526.118,
       "y": 4298.993,
-      "description": "Tầng 48 · 忧郁小日灵。",
+      "description": "Tầng 48 · Linh nhị tiểu ngày u sầu.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2097,7 +2097,7 @@
       "title": "Đường đua thử thách hệ thống treo xây dựng đường",
       "x": 10664.358,
       "y": 4218.579,
-      "description": "Tầng 48 · 挑战【造路悬仪挑战赛道7】",
+      "description": "Tầng 48 · Thách thức [Đường đua Thử thách Thí nghiệm Xây đường 7]",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2303,7 +2303,7 @@
       "title": "Bài hát của băng và sắt",
       "x": 10279.797,
       "y": 4343.465,
-      "description": "Tầng 48 · “冰与铁之歌”（需完成危行任务—冰与铁之歌）",
+      "description": "Tầng 48 · “Bài ca băng và sắt” (cần hoàn thành nhiệm vụ nguy hạnh — Bài ca băng và sắt)",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2679,7 +2679,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10377.939,
       "y": 4699.256,
-      "description": "Tầng 48 · 一。顺着道路走，就能看到这个藏宝地的第一个宝箱，之后，沿着这个木板路继续走。（此藏宝地宝箱，如果各位找不到路，可以跟着我的路线走，这五个宝箱描述的最前面，都标了顺序，可以按照我的顺序走。）",
+      "description": "Tầng 48 · Một. Đi theo đường sẽ thấy hòm báu vật đầu tiên tại địa điểm này, sau đó tiếp tục đi theo lối cầu thang gỗ. (Hòm báu vật tại địa điểm này, nếu mọi người không tìm thấy đường, có thể đi theo lộ trình của tôi, năm hòm báu này đều đánh dấu thứ tự ở phần đầu mô tả, có thể đi theo thứ tự của tôi.)",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2689,7 +2689,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10305.656,
       "y": 4807.68,
-      "description": "Tầng 48 · 三。顺着第三张图的小木板路走，会来到第二张图的位置，我们跳到第二张图小爱面对的蓝圈，就能看到宝箱。之后，我们要借用第一张图小爱前方的风柱。（此藏宝地宝箱，如果各位找不到路，可以跟着我的路线走，这五个宝箱描述的最前面，都标了顺序，可以按照我的顺序走。）",
+      "description": "Tầng 48 · Ba. Đi theo đường gỗ nhỏ trong bức tranh thứ ba, sẽ đến vị trí của bức tranh thứ hai, chúng ta nhảy đến vòng tròn màu xanh mà nhân vật nhỏ Ai đối diện trong bức hình thứ hai, sẽ thấy rương báu. Sau đó, chúng ta cần sử dụng cột gió phía trước của nhân vật nhỏ Ai trong bức hình thứ nhất. (Đối với rương báu trong vị trí này, nếu mọi người không tìm thấy đường, có thể theo tuyến đường của tôi, năm rương báu mô tả đầu tiên đều đánh số thứ tự, có thể đi theo thứ tự của tôi.)",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2699,7 +2699,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10347.219,
       "y": 4772.442,
-      "description": "Tầng 48 · 四。朝着第三张图的风柱走，飞上去，不要飞到最高点，来到第二张图的位置，朝前方走，然后左拐爬墙，找不到话开一下扫描，这样就来到第一张图宝箱的位置。（此藏宝地宝箱，如果各位找不到路，可以跟着我的路线走，这五个宝箱描述的最前面，都标了顺序，可以按照我的顺序走。）",
+      "description": "Tầng 48 · Bốn. Đi về phía cột gió trong bức tranh thứ ba, bay lên, không bay lên điểm cao nhất, đến vị trí bức tranh thứ hai, đi thẳng về phía trước, sau đó rẽ trái và trèo tường, nếu không tìm thấy thì mở chế độ quét, như vậy sẽ đến vị trí rương báu trong bức tranh thứ nhất. (Đối với rương báu trong vị trí này, nếu mọi người không tìm thấy đường, có thể theo tuyến đường của tôi, năm rương báu mô tả đầu tiên đều đánh số thứ tự, có thể đi theo thứ tự của tôi.)",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2709,7 +2709,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10314.692,
       "y": 4528.489,
-      "description": "Tầng 48 · 用鹰眼无人机即可",
+      "description": "Tầng 48 · Dùng drone Chim Ưng là được.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2719,7 +2719,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10332.762,
       "y": 4541.139,
-      "description": "Tầng 48 · 用鹰眼无人机即可",
+      "description": "Tầng 48 · Dùng drone Chim Ưng là được.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2729,7 +2729,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10377.939,
       "y": 4546.56,
-      "description": "Tầng 48 · 用鹰眼无人机即可",
+      "description": "Tầng 48 · Dùng drone Chim Ưng là được.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2885,7 +2885,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 9907.2,
       "y": 3459.614,
-      "description": "Tầng 47 · 这个标点在悬崖下方，在基准宝箱的分类里，有一个遇到胆怯日灵的宝箱，这是第二次遇到胆怯日灵。",
+      "description": "Tầng 47 · Dấu này nằm dưới vách đá, trong phân loại hộp kho báu cơ sở, có một hộp kho báu gặp Nhật linh rụt rè, đây là lần thứ hai gặp Nhật linh rụt rè.",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -2913,7 +2913,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10493.175,
       "y": 4483.051,
-      "description": "Tầng 48 · 在标点处第四次与艾尔玛对话，获得成就“她所见的风景”，并获得两个基准奇藏箱。——東方斌鬼",
+      "description": "Tầng 48 · Tại dấu chấm, trò chuyện với Elma lần thứ tư, đạt thành tựu “Phong cảnh cô nhìn thấy” và nhận hai hòm báu vật tiêu chuẩn. — Đông Phương Bân Quỷ",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2923,7 +2923,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 10497.295,
       "y": 4486.051,
-      "description": "Tầng 48 · 在标点处第四次与艾尔玛对话，获得成就“她所见的风景”，并获得两个基准奇藏箱。——東方斌鬼",
+      "description": "Tầng 48 · Tại dấu chấm, trò chuyện với Elma lần thứ tư, đạt thành tựu “Phong cảnh cô nhìn thấy” và nhận hai hòm báu vật tiêu chuẩn. — Đông Phương Bân Quỷ",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2979,7 +2979,7 @@
       "title": "Rương tinh xảo",
       "x": 10100.555,
       "y": 4198.701,
-      "description": "Tầng 48 · 这位置第一次来会碰到冰锥变成怪物，打完之后用显像功能，显像格洛犸图声骸，还会获得两个日灵。",
+      "description": "Tầng 48 · Lần đầu đến vị trí này sẽ gặp băng chùy biến thành quái vật, sau khi đánh xong dùng chức năng hiển hình, hiển hình Glomathu âm hài, còn nhận được hai linh nhật.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -2998,7 +2998,7 @@
       "title": "Rương đơn sơ",
       "x": 10332.762,
       "y": 4756.179,
-      "description": "Tầng 48 · 二。沿着第三张图的木板路走，来到第二张图的位置，走进第二张图蓝圈的位置，就来到第一张图宝箱位置。之后，沿着第一张图木板路走，小爱前方还有一个蓝圈岛屿，下一个宝箱在那里。（此藏宝地宝箱，如果各位找不到路，可以跟着我的路线走，这五个宝箱描述的最前面，都标了顺序，可以按照我的顺序走。）",
+      "description": "Tầng 48 · Hai. Đi theo con đường gỗ trên bản đồ thứ ba, đến vị trí bản đồ thứ hai, đi vào vị trí vòng tròn xanh trên bản đồ thứ hai, sẽ đến vị trí rương trên bản đồ thứ nhất. Sau đó, đi theo con đường gỗ trên bản đồ thứ nhất, phía trước Tiểu Ái còn một đảo vòng tròn xanh, rương tiếp theo ở đó. (Nếu không tìm thấy đường trong khu vực kho báu này, các bạn có thể đi theo lộ trình của tôi, năm rương được mô tả đầu tiên đều có đánh dấu thứ tự, có thể đi theo thứ tự của tôi.)",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3008,7 +3008,7 @@
       "title": "Rương đơn sơ",
       "x": 10350.833,
       "y": 4711.906,
-      "description": "Tầng 48 · 五。从第二张图小爱位置朝前走，开扫描，很容易找到。（此藏宝地宝箱，如果各位找不到路，可以跟着我的路线走，这五个宝箱描述的最前面，都标了顺序，可以按照我的顺序走。）",
+      "description": "Tầng 48 · Năm. Đi thẳng từ vị trí của Tiểu Ái trong bức hình thứ hai, mở chế độ quét, rất dễ tìm thấy. (Hòm báu vật tại địa điểm này, nếu mọi người không tìm thấy đường, có thể đi theo lộ trình của tôi, năm hòm báu này đều đánh dấu thứ tự ở phần đầu mô tả, có thể đi theo thứ tự của tôi.)",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3018,7 +3018,7 @@
       "title": "Rương đơn sơ",
       "x": 10376.132,
       "y": 4520.358,
-      "description": "Tầng 48 · 用鹰眼无人机即可",
+      "description": "Tầng 48 · Dùng drone Chim Ưng là được.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3028,7 +3028,7 @@
       "title": "Rương đơn sơ",
       "x": 10368.904,
       "y": 4548.367,
-      "description": "Tầng 48 · 用鹰眼无人机即可",
+      "description": "Tầng 48 · Dùng drone Chim Ưng là được.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3038,7 +3038,7 @@
       "title": "Rương đơn sơ",
       "x": 10161.092,
       "y": 4538.428,
-      "description": "Tầng 48 · 墙壁边",
+      "description": "Tầng 48 · Bên bức tường",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3048,7 +3048,7 @@
       "title": "Rương đơn sơ",
       "x": 10130.372,
       "y": 4205.929,
-      "description": "Tầng 48 · 这个宝箱较高，需要用摩托飞起来，摩托跳跃点如第二张图，位置在第三张图。",
+      "description": "Tầng 48 · Hòm báu vật này khá cao, cần dùng xe máy bay lên, điểm nhảy xe máy như trong bức hình thứ hai, vị trí trong bức hình thứ ba.",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3148,7 +3148,7 @@
       "title": "Rương huy quang",
       "x": 9876.48,
       "y": 3821.026,
-      "description": "Tầng 47 · 使用显像功能，显像格洛犸图声骸。 该宝箱品质并非固定，根据冰洞次数来决定。全图共4个冰洞。 冰洞第一次为【基准】、第二次【精密】、第三次【涡纹】、第四次【日灵】（之后在地图中选择罗伊冰原·元林遗址地表，日灵归还处山坡上方，与日灵对话，获得成就【日灵三窟】）（感谢玩家反馈。）",
+      "description": "Tầng 47 · Sử dụng chức năng hiện hình, hiện ra hình âm thanh của Gloma. Chất lượng hộp kho báu này không cố định, phụ thuộc vào số lần xuất hiện hang băng. Toàn bản đồ có 4 hang băng. Lần đầu là [Cơ sở], lần thứ hai [Chính xác], lần thứ ba [Vân xoáy], lần thứ tư [Nhật linh] (sau đó trong bản đồ chọn Dãy Băng Roy · Di tích Nguyên Lâm bề mặt, nơi trả Nhật linh, trên sườn đồi, nói chuyện với Nhật linh, nhận thành tích [Ba hang Nhật linh]) (Cảm ơn phản hồi của người chơi.)",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -3167,7 +3167,7 @@
       "title": "Rương huy quang",
       "x": 10400.527,
       "y": 4844.725,
-      "description": "Tầng 48 · 危行任务【冰与铁之歌】，完成此任务的后续任务，获得宝箱。",
+      "description": "Tầng 48 · Nhiệm vụ nguy hiểm [Bài ca Băng và Sắt], hoàn thành nhiệm vụ này và các nhiệm vụ tiếp theo sẽ nhận rương",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4018,7 +4018,7 @@
       "title": "nơi kho báu",
       "x": 10340.433,
       "y": 4760.489,
-      "description": "Tầng 48 · 藏宝地一共有5个宝箱",
+      "description": "Tầng 48 · Toàn bộ kho báu có 5 rương",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4277,7 +4277,7 @@
       "title": "vũ công băng",
       "x": 10554.082,
       "y": 4499.82,
-      "description": "Tầng 48 · 三只一起围绕一只冠顶械隼",
+      "description": "Tầng 48 · Ba con cùng nhau quay quanh một con Chim Ưng Cơ Bản Mũ",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4287,7 +4287,7 @@
       "title": "vũ công băng",
       "x": 10574.185,
       "y": 4492.818,
-      "description": "Tầng 48 · 三只一起围绕一只冠顶械隼",
+      "description": "Tầng 48 · Ba con cùng nhau quay quanh một con Chim Ưng Cơ Bản Mũ",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4297,7 +4297,7 @@
       "title": "vũ công băng",
       "x": 10557.127,
       "y": 4479.419,
-      "description": "Tầng 48 · 三只一起围绕一只冠顶械隼",
+      "description": "Tầng 48 · Ba con cùng nhau quay quanh một con Chim Ưng Cơ Bản Mũ",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4307,7 +4307,7 @@
       "title": "vũ công băng",
       "x": 10494.377,
       "y": 4527.532,
-      "description": "Tầng 48 · 瀑布下猛犸一起 一共两只",
+      "description": "Tầng 48 · Dưới thác nước, voi ma mút cùng nhau, tổng cộng hai con",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4317,7 +4317,7 @@
       "title": "vũ công băng",
       "x": 10480.372,
       "y": 4534.227,
-      "description": "Tầng 48 · 瀑布下猛犸一起 一共两只",
+      "description": "Tầng 48 · Dưới thác nước, voi ma mút cùng nhau, tổng cộng hai con",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4327,7 +4327,7 @@
       "title": "vũ công băng",
       "x": 10436.054,
       "y": 4517.692,
-      "description": "Tầng 48 · 三只一起围绕叮咚咚",
+      "description": "Tầng 48 · Ba con cùng nhau quay quanh DingDongDong",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4337,7 +4337,7 @@
       "title": "vũ công băng",
       "x": 10445.288,
       "y": 4516.129,
-      "description": "Tầng 48 · 三只一起围绕叮咚咚",
+      "description": "Tầng 48 · Ba con cùng nhau quay quanh DingDongDong",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4347,7 +4347,7 @@
       "title": "vũ công băng",
       "x": 10441.168,
       "y": 4519.816,
-      "description": "Tầng 48 · 三只一起围绕叮咚咚",
+      "description": "Tầng 48 · Ba con cùng nhau quay quanh DingDongDong",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4357,7 +4357,7 @@
       "title": "vũ công băng",
       "x": 10493.744,
       "y": 4476.771,
-      "description": "Tầng 48 · 四只一起，来回巡逻",
+      "description": "Tầng 48 · Bốn con cùng nhau, tuần tra qua lại",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4367,7 +4367,7 @@
       "title": "vũ công băng",
       "x": 10490.898,
       "y": 4473.79,
-      "description": "Tầng 48 · 四只一起，来回巡逻",
+      "description": "Tầng 48 · Bốn con cùng nhau, tuần tra qua lại",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4377,7 +4377,7 @@
       "title": "vũ công băng",
       "x": 10496.726,
       "y": 4474.07,
-      "description": "Tầng 48 · 四只一起，来回巡逻",
+      "description": "Tầng 48 · Bốn con cùng nhau, tuần tra qua lại",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4387,7 +4387,7 @@
       "title": "vũ công băng",
       "x": 10438.385,
       "y": 4163.78,
-      "description": "Tầng 48 · 两只一起，水道边",
+      "description": "Tầng 48 · Hai con cùng nhau, bên bờ nước",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4397,7 +4397,7 @@
       "title": "vũ công băng",
       "x": 10431.861,
       "y": 4159.334,
-      "description": "Tầng 48 · 两只一起水道边",
+      "description": "Tầng 48 · Hai con cùng nhau bên bờ nước",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4437,7 +4437,7 @@
       "title": "vũ công băng",
       "x": 10187.195,
       "y": 4144.471,
-      "description": "Tầng 48 · 三个一起，中间那个是假的",
+      "description": "Tầng 48 · Ba con cùng nhau, con giữa là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4447,7 +4447,7 @@
       "title": "vũ công băng",
       "x": 10180.888,
       "y": 4143.107,
-      "description": "Tầng 48 · 三个一起，中间那个是假的",
+      "description": "Tầng 48 · Ba con cùng nhau, con giữa là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4546,7 +4546,7 @@
       "title": "vũ công băng",
       "x": 10296.558,
       "y": 4825.534,
-      "description": "Tầng 48 · 四个在一起，两个是假的",
+      "description": "Tầng 48 · Bốn con ở cùng nhau, hai con là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4556,7 +4556,7 @@
       "title": "vũ công băng",
       "x": 10296.35,
       "y": 4828.976,
-      "description": "Tầng 48 · 四个在一起，两个是假的",
+      "description": "Tầng 48 · Bốn con ở cùng nhau, hai con là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -4566,7 +4566,7 @@
       "title": "vũ công băng",
       "x": 10329.979,
       "y": 4825.967,
-      "description": "Tầng 48 · 异想位置，击杀后获得异想冰盈舞者",
+      "description": "Tầng 48 · Vị trí kỳ dị, sau khi hạ gục sẽ nhận được Kỳ Dị Băng Dương Vũ Sư.",
       "floorId": "48",
       "levelId": "-1/48"
     },

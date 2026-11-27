@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-state-909",
   "progressMapId": "wuwa-kuro-state-909",
   "title": "Solisia Landing",
-  "subtitle": "161 vị trí · 28 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "163 vị trí · 30 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/909/{x}_{y}.webp",
     "tileSize": 768,
@@ -97,6 +97,7 @@
         "maxY": 2648.769
       },
       "markerIds": [
+        "kuro:1566526454856404992",
         "kuro:1496996440592850944",
         "kuro:1499250923766374400",
         "kuro:1499251415565967360",
@@ -121,6 +122,7 @@
         "maxY": 2633.788
       },
       "markerIds": [
+        "kuro:1566526375465660416",
         "kuro:1496996054846234624",
         "kuro:1499238878367014912",
         "kuro:1499247699118350336",
@@ -313,9 +315,27 @@
   ],
   "categories": [
     {
+      "id": "3340004",
+      "label": "Cổ thụ Hư Chất · Solisia Landing (Void-Eroded Ancient Tree · Solisia Landing)",
+      "color": "#8bd3c7",
+      "symbol": "•",
+      "groupId": "activities",
+      "icon": "activity",
+      "imageSrc": "map-packs/private/icons/245e944f2b87d8452e39.webp"
+    },
+    {
+      "id": "3340005",
+      "label": "Survey Base",
+      "color": "#f8c963",
+      "symbol": "•",
+      "groupId": "activities",
+      "icon": "activity",
+      "imageSrc": "map-packs/private/icons/f2d5fd7364b972f3117e.webp"
+    },
+    {
       "id": "47",
       "label": "Đường đua thử thách hệ thống treo xây dựng đường",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -324,7 +344,7 @@
     {
       "id": "320000580",
       "label": "Ảo ảnh gió",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -333,7 +353,7 @@
     {
       "id": "qzx_02",
       "label": "Rương tiêu chuẩn",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "2",
       "groupId": "collection",
       "icon": "chest",
@@ -342,7 +362,7 @@
     {
       "id": "qzx_01",
       "label": "Rương đơn sơ",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "1",
       "groupId": "collection",
       "icon": "chest",
@@ -351,7 +371,7 @@
     {
       "id": "IconMap_WYQ",
       "label": "vùng im lặng",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "activities",
       "icon": "activity",
@@ -360,7 +380,7 @@
     {
       "id": "FCRK",
       "label": "Lối vào theo tầng",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -369,7 +389,7 @@
     {
       "id": "qzx_04",
       "label": "Rương huy quang",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "4",
       "groupId": "collection",
       "icon": "chest",
@@ -378,7 +398,7 @@
     {
       "id": "zscj",
       "label": "Tàn dư cuối cùng",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -387,7 +407,7 @@
     {
       "id": "320000660",
       "label": "Bướm đêm ảo giác",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -396,7 +416,7 @@
     {
       "id": "381037",
       "label": "Đài tưởng niệm sự trở lại của Qingshi",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -405,7 +425,7 @@
     {
       "id": "320000560",
       "label": "Bóng sắt ẩn giấu",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -414,7 +434,7 @@
     {
       "id": "310000840",
       "label": "bóng tối",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -423,7 +443,7 @@
     {
       "id": "320000520",
       "label": "Máy khai thác đá",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -432,7 +452,7 @@
     {
       "id": "57",
       "label": "Dọn dẹp di sản",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -441,7 +461,7 @@
     {
       "id": "58",
       "label": "Đường đua xe máy",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -450,7 +470,7 @@
     {
       "id": "cbd",
       "label": "nơi kho báu",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -459,7 +479,7 @@
     {
       "id": "59",
       "label": "Đường cố định cho xe máy",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -468,7 +488,7 @@
     {
       "id": "cx_03",
       "label": "Di sản của thủy triều·Vàng",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -477,7 +497,7 @@
     {
       "id": "CS_02",
       "label": "ngọn hải đăng nhỏ",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -486,7 +506,7 @@
     {
       "id": "cx_02",
       "label": "Di sản thủy triều·Tím",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -495,7 +515,7 @@
     {
       "id": "CS_01",
       "label": "Hub Beacon",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -504,7 +524,7 @@
     {
       "id": "320000530",
       "label": "Móng sắt công nghiệp nặng",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -513,7 +533,7 @@
     {
       "id": "61",
       "label": "Máy đo độ bóng đúc",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -522,7 +542,7 @@
     {
       "id": "62",
       "label": "khối ảo",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -531,7 +551,7 @@
     {
       "id": "320000510",
       "label": "Máy trồng cây",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -540,7 +560,7 @@
     {
       "id": "64",
       "label": "Trái tim của Darkfield tan vỡ",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -549,7 +569,7 @@
     {
       "id": "42",
       "label": "Riling",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -558,7 +578,7 @@
     {
       "id": "43",
       "label": "Vùng bão từ vật chất ảo",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -599,6 +619,22 @@
     }
   ],
   "markers": [
+    {
+      "id": "kuro:1566526375465660416",
+      "categoryId": "3340004",
+      "title": "Cổ thụ Hư Chất · Solisia Landing (Void-Eroded Ancient Tree · Solisia Landing)",
+      "x": 2592.334,
+      "y": 2218.427,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1566526454856404992",
+      "categoryId": "3340005",
+      "title": "Survey Base",
+      "x": 2848.973,
+      "y": 2228.881,
+      "levelId": "0"
+    },
     {
       "id": "kuro:1496995391425454080",
       "categoryId": "47",
@@ -783,9 +819,9 @@
       "id": "kuro:1500348947188654080",
       "categoryId": "qzx_02",
       "title": "Rương tiêu chuẩn",
-      "x": 2182.123,
-      "y": 2384.333,
-      "description": "Cần hoàn thành “nhiệm vụ nguy hiểm” Shattered Heart of the Dark Plains",
+      "x": 2186.505,
+      "y": 2385.833,
+      "description": "Cần hoàn thành nhiệm vụ nguy hiểm Trái tim Dimmr tan vỡ. Điểm đánh dấu sai; vị trí đúng ở cao hơn một chút.",
       "levelId": "0"
     },
     {
@@ -820,9 +856,9 @@
       "id": "kuro:1500354235265802240",
       "categoryId": "qzx_02",
       "title": "Rương tiêu chuẩn",
-      "x": 2126.709,
-      "y": 2332.552,
-      "description": "Tầng 50 · Cần hoàn thành “nhiệm vụ nguy hiểm” Shattered Heart of the Dark Plains",
+      "x": 2134.751,
+      "y": 2327.474,
+      "description": "Tầng 50 · Cần hoàn thành nhiệm vụ nguy hiểm Trái tim Dimmr tan vỡ; rương ở phía dưới.",
       "floorId": "50",
       "levelId": "-1/50"
     },
@@ -832,8 +868,9 @@
       "title": "Rương tiêu chuẩn",
       "x": 2091.165,
       "y": 2319.694,
-      "description": "Nhiệm vụ nguy hiểm: Trái tim của vùng đồng bằng tối tăm. Món quà cuối cùng từ Sun Spirit. Rương kho báu nằm phía sau viên pha lê và có thể được tìm thấy theo Thần Mặt trời.",
-      "levelId": "0"
+      "description": "Tầng 50 · Nhiệm vụ nguy hiểm: Trái tim của vùng đồng bằng tối tăm. Món quà cuối cùng từ Sun Spirit. Rương kho báu nằm phía sau viên pha lê và có thể được tìm thấy theo Thần Mặt trời.",
+      "floorId": "50",
+      "levelId": "-1/50"
     },
     {
       "id": "kuro:1505803990658424832",
@@ -1152,9 +1189,9 @@
       "id": "kuro:1500352754823962624",
       "categoryId": "qzx_04",
       "title": "Rương huy quang",
-      "x": 2174.199,
-      "y": 2379.779,
-      "description": "Cần hoàn thành “nhiệm vụ nguy hiểm” Shattered Heart of the Dark Plains",
+      "x": 2188.276,
+      "y": 2383.005,
+      "description": "Cần hoàn thành nhiệm vụ nguy hiểm Trái tim Dimmr tan vỡ. Vị trí rương đang được đánh dấu sai.",
       "levelId": "0"
     },
     {

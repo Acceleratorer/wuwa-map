@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-906",
   "title": "Bjart Woods",
   "subtitle": "280 vị trí · 34 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/906/{x}_{y}.webp",
     "tileSize": 768,
@@ -1110,7 +1110,7 @@
       "title": "Đường đua thử thách hệ thống treo xây dựng đường",
       "x": 1625.377,
       "y": 4062.241,
-      "description": "Tầng 39 · 完成该挑战可获得星声等奖励（该挑战需先完成前置任务【光的来处】后解锁）",
+      "description": "Tầng 39 · Hoàn thành thử thách này có thể nhận được phần thưởng như Tiếng sao (thử thách này cần mở khóa sau khi hoàn thành nhiệm vụ tiền đề [Nguồn gốc ánh sáng])",
       "floorId": "39",
       "levelId": "-1/39"
     },
@@ -1754,7 +1754,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 1929.939,
       "y": 4003.539,
-      "description": "Tầng 40 · 顺着危行任务“光的来处”到达第一日数第二层的时候，先别急着过任务，向后看，也就是第二张图的位置，宝箱在琳奈正面面对的建筑上方。",
+      "description": "Tầng 40 · Khi theo nhiệm vụ nguy hành “Nguồn ánh sáng” đến tầng hai của Cây ngày thứ nhất, đừng vội qua nhiệm vụ, nhìn ra phía sau, chính là vị trí trong bản đồ thứ hai, rương kho báu nằm trên tòa nhà phía trước Lìn Nại.",
       "floorId": "40",
       "levelId": "-2/40"
     },
@@ -1764,7 +1764,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 1576.659,
       "y": 4418.259,
-      "description": "Tầng 42 · 顺着危行任务“光的来处”来到第三日树的第一层，站在琳奈的位置，朝着前方一直走，最里面右拐，就能看到宝箱。",
+      "description": "Tầng 42 · Theo nhiệm vụ Mạo hiểm “Nguồn sáng” đến tầng thứ nhất của Cây Ngày Thứ Ba, đứng tại vị trí của Lin Nai, đi thẳng về phía trước, rẽ phải ở cuối cùng, sẽ thấy rương báu.",
       "floorId": "42",
       "levelId": "-1/42"
     },
@@ -1774,7 +1774,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 1614.607,
       "y": 4065.882,
-      "description": "Tầng 39 · 摩托挑战的宝箱，挑战地点就在宝箱位置，这个挑战有前置条件，需要过完危行任务“光的指引”。",
+      "description": "Tầng 39 · Hòm kho báu thử thách xe máy, địa điểm thử thách nằm ngay vị trí hòm kho báu, thử thách này có điều kiện tiền đề, cần hoàn thành nhiệm vụ nguy hiểm \"Dẫn lối ánh sáng\" trước.",
       "floorId": "39",
       "levelId": "-1/39"
     },
@@ -1784,7 +1784,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 1119.473,
       "y": 4096.602,
-      "description": "Tầng 43 · 顺着危行任务“光的来处”来到第四日树的第二层，顺着任务来到最后的横屏2D跑酷小游戏，肯定能看到，记得时不时扫描一下，这个容易漏。",
+      "description": "Tầng 43 · Theo nhiệm vụ Hoạt động nguy hiểm “Nguồn sáng” đến tầng thứ hai của Cây Ngày thứ tư, theo nhiệm vụ đến trò chơi chạy 2D ngang màn hình cuối cùng, chắc chắn sẽ thấy, nhớ thỉnh thoảng quét, cái này dễ bỏ lỡ.",
       "floorId": "43",
       "levelId": "-2/43"
     },
@@ -1821,7 +1821,7 @@
       "title": "Rương tinh xảo",
       "x": 1961.562,
       "y": 3961.976,
-      "description": "Tầng 40 · 跟随危行任务“光的来处”第一次到达这里的时候，留意一下小瀑布这里。",
+      "description": "Tầng 40 · Theo nhiệm vụ nguy hiểm \"Nguồn gốc ánh sáng\" lần đầu tiên đến đây, chú ý đến thác nước nhỏ ở đây.",
       "floorId": "40",
       "levelId": "-1/40"
     },
@@ -1831,7 +1831,7 @@
       "title": "Rương tinh xảo",
       "x": 1848.621,
       "y": 4251.106,
-      "description": "Tầng 41 · 顺着危行任务“光的来处”来到第二日树的第一层，下来之后来到再下面一点的水池里，开一下扫描，很快就能找到。",
+      "description": "Tầng 41 · Theo nhiệm vụ Mạo hiểm “Nguồn sáng” đến tầng thứ nhất của Cây Ngày Thứ Hai, sau khi xuống hãy đến bể nước phía dưới một chút, bật quét một lần, sẽ nhanh chóng tìm thấy.",
       "floorId": "41",
       "levelId": "-1/41"
     },
@@ -1841,7 +1841,7 @@
       "title": "Rương tinh xảo",
       "x": 1613.704,
       "y": 4063.172,
-      "description": "Tầng 39 · 摩托挑战的宝箱，挑战地点就在宝箱位置，这个挑战有前置条件，需要过完危行任务“光的指引”。",
+      "description": "Tầng 39 · Hòm kho báu thử thách xe máy, địa điểm thử thách nằm ngay vị trí hòm kho báu, thử thách này có điều kiện tiền đề, cần hoàn thành nhiệm vụ nguy hiểm \"Dẫn lối ánh sáng\" trước.",
       "floorId": "39",
       "levelId": "-1/39"
     },
@@ -2021,7 +2021,7 @@
       "title": "Rương đơn sơ",
       "x": 1928.132,
       "y": 3933.064,
-      "description": "Tầng 40 · 顺着危行任务“光的来处”，来到第一日树的第二层，站到第二张图琳奈的位置，宝箱在琳奈左手边白色方框位置，爬上去就能看到。",
+      "description": "Tầng 40 · Theo nhiệm vụ nguy hành “Nguồn ánh sáng”, đến tầng hai của Cây ngày thứ nhất, đứng ở vị trí của Lìn Nại trong bản đồ thứ hai, rương kho báu nằm ở ô màu trắng bên tay trái của Lìn Nại, leo lên là thấy.",
       "floorId": "40",
       "levelId": "-1/40"
     },
@@ -2031,7 +2031,7 @@
       "title": "Rương đơn sơ",
       "x": 1976.019,
       "y": 3931.256,
-      "description": "Tầng 40 · 顺着危行任务“光的来处”来到第一日树第二层，站在第二张图琳奈的位置，朝着右手边的楼梯走，也就是第二张图黑色方框区域，上楼梯就能看到宝箱。",
+      "description": "Tầng 40 · Theo nhiệm vụ nguy hành “Nguồn ánh sáng” đến tầng hai của Cây ngày thứ nhất, đứng ở vị trí của Lìn Nại trong bản đồ thứ hai, đi về phía cầu thang bên tay phải, chính là vùng ô màu đen trong bản đồ thứ hai, leo lên cầu thang sẽ thấy rương kho báu.",
       "floorId": "40",
       "levelId": "-2/40"
     },
@@ -2041,7 +2041,7 @@
       "title": "Rương đơn sơ",
       "x": 1847.718,
       "y": 4254.72,
-      "description": "Tầng 41 · 顺着危行任务“光的来处”来到第二日树的第三层，一进来开个扫描就可以看到宝箱。",
+      "description": "Tầng 41 · Theo nhiệm vụ nguy hành “Nguồn ánh sáng” đến tầng ba của Cây ngày thứ hai, vừa vào, bật chế độ quét là có thể thấy rương kho báu.",
       "floorId": "41",
       "levelId": "-3/41"
     },
@@ -2051,7 +2051,7 @@
       "title": "Rương đơn sơ",
       "x": 1887.473,
       "y": 4270.984,
-      "description": "Tầng 41 · 顺着危行任务“光的来处”来到第二日树的第一层，下来之后的视角正对面就能看到这个宝箱，开一下扫描更快哦。",
+      "description": "Tầng 41 · Theo nhiệm vụ nguy hành “Nguồn ánh sáng” đến tầng một của Cây ngày thứ hai, từ góc nhìn sau khi xuống, nhìn thẳng là thấy rương kho báu này, bật quét sẽ nhanh hơn nhé.",
       "floorId": "41",
       "levelId": "-1/41"
     },
@@ -2061,7 +2061,7 @@
       "title": "Rương đơn sơ",
       "x": 963.162,
       "y": 4093.892,
-      "description": "Tầng 43 · 顺着危行任务“光的来处”来到第四日树的第一层，顺着任务走，必然可以看到这个宝箱。",
+      "description": "Tầng 43 · Theo nhiệm vụ Hoạt động nguy hiểm “Nguồn sáng” đến tầng đầu tiên của Cây Ngày thứ tư, theo nhiệm vụ đi, chắc chắn sẽ thấy rương kho báu này.",
       "floorId": "43",
       "levelId": "-1/43"
     },
@@ -2071,7 +2071,7 @@
       "title": "Rương đơn sơ",
       "x": 925.214,
       "y": 4123.708,
-      "description": "Tầng 43 · 顺着危行任务“光的来处”来到第四日树的第二层，用日灵把笼子打破，就能拿到。",
+      "description": "Tầng 43 · Theo nhiệm vụ Hoạt động nguy hiểm “Nguồn sáng” đến tầng thứ hai của Cây Ngày thứ tư, dùng Linh Nhật phá lồng, sẽ lấy được.",
       "floorId": "43",
       "levelId": "-2/43"
     },
@@ -2081,7 +2081,7 @@
       "title": "Rương đơn sơ",
       "x": 893.591,
       "y": 4036.066,
-      "description": "Tầng 43 · 顺着危行任务“光的来处”来到第四日树的第二层，走过跳跳乐，就能看到。",
+      "description": "Tầng 43 · Theo nhiệm vụ Hoạt động nguy hiểm “Nguồn sáng” đến tầng thứ hai của Cây Ngày thứ tư, đi qua trò nhảy nhót sẽ thấy.",
       "floorId": "43",
       "levelId": "-2/43"
     },
@@ -2091,7 +2091,7 @@
       "title": "Rương đơn sơ",
       "x": 1066.165,
       "y": 4095.699,
-      "description": "Tầng 43 · 顺着危行任务“光的来处”来到第四日树的第二层，顺着任务来到最后的横屏2D跑酷小游戏，肯定能看到。",
+      "description": "Tầng 43 · Theo nhiệm vụ Hoạt động nguy hiểm “Nguồn sáng” đến tầng thứ hai của Cây Ngày thứ tư, theo nhiệm vụ đến trò chơi chạy 2D ngang màn hình cuối cùng, chắc chắn sẽ thấy.",
       "floorId": "43",
       "levelId": "-2/43"
     },
@@ -2101,7 +2101,7 @@
       "title": "Rương đơn sơ",
       "x": 1615.511,
       "y": 4067.689,
-      "description": "Tầng 39 · 摩托挑战的宝箱，挑战地点就在宝箱位置，这个挑战有前置条件，需要过完危行任务“光的指引”。",
+      "description": "Tầng 39 · Hòm kho báu thử thách xe máy, địa điểm thử thách nằm ngay vị trí hòm kho báu, thử thách này có điều kiện tiền đề, cần hoàn thành nhiệm vụ nguy hiểm \"Dẫn lối ánh sáng\" trước.",
       "floorId": "39",
       "levelId": "-1/39"
     },
@@ -2156,7 +2156,7 @@
       "title": "Lối vào theo tầng",
       "x": 842.397,
       "y": 4086.718,
-      "description": "Tầng 43 · 第四日树分层入口",
+      "description": "Tầng 43 · Lối vào phân tầng của Cây Ngày Thứ Tư",
       "floorId": "43",
       "levelId": "-1000000/43"
     },
@@ -2166,7 +2166,7 @@
       "title": "Lối vào theo tầng",
       "x": 1685.977,
       "y": 4426.589,
-      "description": "Tầng 42 · 第三日树分层入口",
+      "description": "Tầng 42 · Lối vào phân tầng của Cây Ngày Thứ Ba",
       "floorId": "42",
       "levelId": "-1000000/42"
     },
@@ -2176,7 +2176,7 @@
       "title": "Lối vào theo tầng",
       "x": 1855.208,
       "y": 4348.425,
-      "description": "Tầng 41 · 第二日树分层入口",
+      "description": "Tầng 41 · Lối vào tầng phân chia của Cây ngày thứ hai",
       "floorId": "41",
       "levelId": "-1000000/41"
     },
@@ -2186,7 +2186,7 @@
       "title": "Lối vào theo tầng",
       "x": 2022.442,
       "y": 3968.961,
-      "description": "Tầng 40 · 第一日树分层入口",
+      "description": "Tầng 40 · Lối vào phân tầng Cây ngày đầu tiên",
       "floorId": "40",
       "levelId": "-1000000/40"
     },
@@ -2196,7 +2196,7 @@
       "title": "Rương huy quang",
       "x": 1812.48,
       "y": 4275.501,
-      "description": "Tầng 41 · 顺着危行任务“光的来处”来到第二日树的第二层，一开门就能看到这个涡纹宝箱。",
+      "description": "Tầng 41 · Theo nhiệm vụ nguy hành “Nguồn ánh sáng” đến tầng hai của Cây ngày thứ hai, mở cửa là thấy rương kho báu xoáy này.",
       "floorId": "41",
       "levelId": "-2/41"
     },
@@ -2206,7 +2206,7 @@
       "title": "Rương huy quang",
       "x": 1143.868,
       "y": 4095.699,
-      "description": "Tầng 43 · 顺着危行任务“光的来处”来到第四日树的第二层，顺着任务来到最后的横屏2D跑酷小游戏，肯定能看到，记得时不时开一下扫描，不然很容易漏宝箱。",
+      "description": "Tầng 43 · Theo nhiệm vụ Mạo hiểm “Nguồn sáng” đến tầng thứ hai của Cây Ngày Thứ Tư, theo nhiệm vụ đến minigame chạy 2D màn hình ngang cuối cùng, chắc chắn sẽ thấy, nhớ thỉnh thoảng bật quét một lần, nếu không rất dễ bỏ lỡ rương báu.",
       "floorId": "43",
       "levelId": "-2/43"
     },
@@ -3075,7 +3075,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 1672.505,
       "y": 4051.561,
-      "description": "Tầng 39 · 罗伊冰原-日脉悬林-日树核心",
+      "description": "Tầng 39 · Đồng băng Roy - Rừng treo Nhật mạch - Lõi cây Nhật",
       "floorId": "39",
       "levelId": "-1/39"
     },
@@ -3085,7 +3085,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 1975.883,
       "y": 3972.34,
-      "description": "Tầng 40 · 罗伊冰原-日脉悬林-第一日树·一层",
+      "description": "Tầng 40 · Băng nguyên Roy - Rừng treo Mạch Nhật - Cây ngày thứ nhất · Tầng một",
       "floorId": "40",
       "levelId": "-1/40"
     },
@@ -3095,7 +3095,7 @@
       "title": "ngọn hải đăng nhỏ",
       "x": 918.564,
       "y": 4149.143,
-      "description": "Tầng 43 · 罗伊冰原-日脉悬林-第四日树·一层",
+      "description": "Tầng 43 · Băng nguyên Roya – Rừng Ngày Treo – Cây Ngày Thứ Tư · tầng một",
       "floorId": "43",
       "levelId": "-1/43"
     },

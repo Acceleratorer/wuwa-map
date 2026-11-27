@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Beo Sea",
   "subtitle": "811 vị trí · 42 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -7593,7 +7593,7 @@
       "title": "Lối vào theo tầng",
       "x": 18858.692,
       "y": 18051.226,
-      "description": "Tầng 19 · 阿维纽林地下旧址分层入口",
+      "description": "Tầng 19 · Lối vào tầng của di tích dưới lòng đất Avinue Lin",
       "floorId": "19",
       "levelId": "-1000000/19"
     },
@@ -7621,7 +7621,7 @@
       "title": "Di sản của thủy triều·Xanh",
       "x": 18880.196,
       "y": 18228.959,
-      "description": "Tầng 19 · 过主线路上会遇见，击败浮灵偶和左右手",
+      "description": "Tầng 19 · Đi qua tuyến chính sẽ gặp, đánh bại Bất Linh Ấu và tay trái tay phải",
       "floorId": "19",
       "levelId": "-1/19"
     },

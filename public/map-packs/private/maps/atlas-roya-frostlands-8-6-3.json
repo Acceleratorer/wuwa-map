@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Starblind Crashsite",
   "subtitle": "159 vị trí · 25 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -899,7 +899,7 @@
       "title": "Riling",
       "x": 8838.325,
       "y": 4446.268,
-      "description": "Tầng 44 · 需要使用显像功能，显像格洛犸图声骸，一个精密、一个日灵。",
+      "description": "Tầng 44 · Cần sử dụng chức năng hiển thị, hiển thị khung xương Glomma, một tinh vi, một Nhật Linh.",
       "floorId": "44",
       "levelId": "-1/44"
     },
@@ -1259,7 +1259,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 8763.332,
       "y": 5125.722,
-      "description": "Tầng 45 · 此处需要用摩托跳上来，摩托跳跃地点在第三张图的位置，之后，显像格洛犸图声骸，就会出现三个宝箱。",
+      "description": "Tầng 45 · Ở đây cần dùng xe máy nhảy lên, điểm nhảy xe máy ở vị trí bức hình thứ ba, sau đó, hiển thị khung xương Glomma, sẽ xuất hiện ba rương báu.",
       "floorId": "45",
       "levelId": "-1/45"
     },
@@ -1323,7 +1323,7 @@
       "title": "Rương tinh xảo",
       "x": 8841.939,
       "y": 4447.172,
-      "description": "Tầng 44 · 需要使用显像功能，显像格洛犸图声骸，一个精密、一个日灵。",
+      "description": "Tầng 44 · Cần sử dụng chức năng hiển thị, hiển thị khung xương Glomma, một tinh vi, một Nhật Linh.",
       "floorId": "44",
       "levelId": "-1/44"
     },
@@ -1360,7 +1360,7 @@
       "title": "Rương đơn sơ",
       "x": 8892.536,
       "y": 4758.889,
-      "description": "Tầng 44 · 传送到第三张图方框信标，右转视角，就能看到。",
+      "description": "Tầng 44 · Dịch chuyển đến tín hiệu hộp trên bản đồ thứ ba, quay góc nhìn sang phải, sẽ thấy.",
       "floorId": "44",
       "levelId": "-3/44"
     },
@@ -1370,7 +1370,7 @@
       "title": "Rương đơn sơ",
       "x": 8888.922,
       "y": 4743.529,
-      "description": "Tầng 44 · 传送到第三张图方框信标，视角右转，就能看到。",
+      "description": "Tầng 44 · Dịch chuyển đến tín hiệu hộp trên bản đồ thứ ba, quay góc nhìn sang phải, sẽ thấy.",
       "floorId": "44",
       "levelId": "-3/44"
     },
@@ -1380,7 +1380,7 @@
       "title": "Rương đơn sơ",
       "x": 8754.296,
       "y": 4689.318,
-      "description": "Tầng 44 · 传送到距标点最近的信标，然后拿上第三张图方框位置的模型架构器，就可以进来这个房间。",
+      "description": "Tầng 44 · Di chuyển đến điểm phát tín hiệu gần dấu chấm nhất, sau đó lấy bộ khung kiến trúc nằm ở vị trí ô trên bức hình thứ ba, sẽ có thể vào căn phòng này.",
       "floorId": "44",
       "levelId": "-4/44"
     },
@@ -1390,7 +1390,7 @@
       "title": "Rương đơn sơ",
       "x": 8746.165,
       "y": 4688.414,
-      "description": "Tầng 44 · 传送到距标点最近的信标，然后拿上第三张图方框位置的模型架构器，就可以进来这个房间。",
+      "description": "Tầng 44 · Di chuyển đến điểm phát tín hiệu gần dấu chấm nhất, sau đó lấy bộ khung kiến trúc nằm ở vị trí ô trên bức hình thứ ba, sẽ có thể vào căn phòng này.",
       "floorId": "44",
       "levelId": "-4/44"
     },
@@ -1400,7 +1400,7 @@
       "title": "Rương đơn sơ",
       "x": 8738.936,
       "y": 4700.16,
-      "description": "Tầng 44 · 传送到距标点最近的信标，然后拿上第三张图方框位置的模型架构器，就可以进来这个房间。",
+      "description": "Tầng 44 · Di chuyển đến điểm phát tín hiệu gần dấu chấm nhất, sau đó lấy bộ khung kiến trúc nằm ở vị trí ô trên bức hình thứ ba, sẽ có thể vào căn phòng này.",
       "floorId": "44",
       "levelId": "-4/44"
     },
@@ -1466,7 +1466,7 @@
       "title": "Rương đơn sơ",
       "x": 8771.464,
       "y": 5129.336,
-      "description": "Tầng 45 · 此处需要用摩托跳上来，摩托跳跃地点在第三张图的位置，之后，显像格洛犸图声骸，就会出现三个宝箱。",
+      "description": "Tầng 45 · Ở đây cần dùng xe máy nhảy lên, điểm nhảy xe máy ở vị trí bức hình thứ ba, sau đó, hiển thị khung xương Glomma, sẽ xuất hiện ba rương báu.",
       "floorId": "45",
       "levelId": "-1/45"
     },
@@ -1485,7 +1485,7 @@
       "title": "Rương huy quang",
       "x": 8761.525,
       "y": 5132.951,
-      "description": "Tầng 45 · 此处需要用摩托跳上来，摩托跳跃地点在第三张图的位置，之后，显像格洛犸图声骸，就会出现三个宝箱。",
+      "description": "Tầng 45 · Ở đây cần dùng xe máy nhảy lên, điểm nhảy xe máy ở vị trí bức hình thứ ba, sau đó, hiển thị khung xương Glomma, sẽ xuất hiện ba rương báu.",
       "floorId": "45",
       "levelId": "-1/45"
     },
@@ -1599,7 +1599,7 @@
       "title": "Lối vào theo tầng",
       "x": 8966.174,
       "y": 5241.058,
-      "description": "Tầng 46 · “观测廊道”分层入口",
+      "description": "Tầng 46 · Lối vào phân tầng của 'Hành lang quan sát'",
       "floorId": "46",
       "levelId": "-1000000/46"
     },

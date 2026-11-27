@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Norfall Barrens",
   "subtitle": "888 vị trí · 68 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -3300,7 +3300,7 @@
       "title": "Kén rêu",
       "x": 10380.496,
       "y": 4518.831,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3310,7 +3310,7 @@
       "title": "Kén rêu",
       "x": 10380.026,
       "y": 4517.096,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3320,7 +3320,7 @@
       "title": "Kén rêu",
       "x": 10380.46,
       "y": 4517.629,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3330,7 +3330,7 @@
       "title": "Kén rêu",
       "x": 10381.535,
       "y": 4516.599,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3340,7 +3340,7 @@
       "title": "Kén rêu",
       "x": 10381.86,
       "y": 4518.424,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3350,7 +3350,7 @@
       "title": "Kén rêu",
       "x": 10374.74,
       "y": 4510.88,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3360,7 +3360,7 @@
       "title": "Kén rêu",
       "x": 10585.606,
       "y": 4301.026,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3370,7 +3370,7 @@
       "title": "Kén rêu",
       "x": 10588.606,
       "y": 4305.119,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3380,7 +3380,7 @@
       "title": "Kén rêu",
       "x": 10588.109,
       "y": 4304.757,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3390,7 +3390,7 @@
       "title": "Kén rêu",
       "x": 10588.344,
       "y": 4304.766,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3400,7 +3400,7 @@
       "title": "Kén rêu",
       "x": 10588.344,
       "y": 4304.532,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3410,7 +3410,7 @@
       "title": "Kén rêu",
       "x": 10588.344,
       "y": 4304.676,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3420,7 +3420,7 @@
       "title": "Kén rêu",
       "x": 9934.767,
       "y": 3527.767,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3430,7 +3430,7 @@
       "title": "Kén rêu",
       "x": 9934.523,
       "y": 3527.93,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3440,7 +3440,7 @@
       "title": "Kén rêu",
       "x": 9934.225,
       "y": 3534.562,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3450,7 +3450,7 @@
       "title": "Kén rêu",
       "x": 9934.071,
       "y": 3534.336,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3460,7 +3460,7 @@
       "title": "Kén rêu",
       "x": 9935.011,
       "y": 3541.23,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3470,7 +3470,7 @@
       "title": "Kén rêu",
       "x": 9935.155,
       "y": 3541.365,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3480,7 +3480,7 @@
       "title": "Kén rêu",
       "x": 9934.92,
       "y": 3541.04,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3490,7 +3490,7 @@
       "title": "Kén rêu",
       "x": 9934.55,
       "y": 3540.661,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3500,7 +3500,7 @@
       "title": "Kén rêu",
       "x": 9934.36,
       "y": 3540.616,
-      "description": "Tầng 48 · 地下区域元林再生舱",
+      "description": "Tầng 48 · Khu vực dưới đất, buồng tái sinh Nguyên Lâm",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -3510,7 +3510,7 @@
       "title": "Kén rêu",
       "x": 9050.501,
       "y": 3966.377,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -3520,7 +3520,7 @@
       "title": "Kén rêu",
       "x": 9050.202,
       "y": 3966.241,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -3530,7 +3530,7 @@
       "title": "Kén rêu",
       "x": 9050.763,
       "y": 3966.196,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -3540,7 +3540,7 @@
       "title": "Kén rêu",
       "x": 9055.172,
       "y": 3971.021,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -3550,7 +3550,7 @@
       "title": "Kén rêu",
       "x": 9058.686,
       "y": 3971.581,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -4431,7 +4431,7 @@
       "title": "Đường đua thử thách hệ thống treo xây dựng đường",
       "x": 10527.021,
       "y": 4278.212,
-      "description": "Tầng 48 · 挑战任务【造路悬仪挑战赛道6】",
+      "description": "Tầng 48 · Nhiệm vụ thách thức [Đường đua Thử thách Thí nghiệm Xây đường 6]",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8417,7 +8417,7 @@
       "title": "nơi kho báu",
       "x": 8943.767,
       "y": 4056.025,
-      "description": "Tầng 46 · 藏宝地，有五个宝箱",
+      "description": "Tầng 46 · Khu kho báu, có năm rương kho báu",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -8831,7 +8831,7 @@
       "title": "vũ công băng",
       "x": 10494.196,
       "y": 4471.332,
-      "description": "Tầng 48 · 四只一起",
+      "description": "Tầng 48 · Bốn con cùng nhau",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8841,7 +8841,7 @@
       "title": "vũ công băng",
       "x": 10459.5,
       "y": 4329.586,
-      "description": "Tầng 48 · 两只一起在雪狼两边",
+      "description": "Tầng 48 · Hai con cùng ở hai bên sói tuyết",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8851,7 +8851,7 @@
       "title": "vũ công băng",
       "x": 10461.344,
       "y": 4320.777,
-      "description": "Tầng 48 · 两只一起在雪狼两边",
+      "description": "Tầng 48 · Hai con cùng ở hai bên sói tuyết",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8861,7 +8861,7 @@
       "title": "vũ công băng",
       "x": 10294.57,
       "y": 4099.557,
-      "description": "Tầng 48 · 靠近后会刷怪",
+      "description": "Tầng 48 · Khi gần sẽ xuất hiện quái",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8871,7 +8871,7 @@
       "title": "vũ công băng",
       "x": 10183.978,
       "y": 4149.043,
-      "description": "Tầng 48 · 三个一起，中间那个是假的",
+      "description": "Tầng 48 · Ba con cùng nhau, con giữa là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8987,7 +8987,7 @@
       "title": "vũ công băng",
       "x": 10299.82,
       "y": 4829.193,
-      "description": "Tầng 48 · 四个在一起，两个是假的",
+      "description": "Tầng 48 · Bốn con ở cùng nhau, hai con là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },
@@ -8997,7 +8997,7 @@
       "title": "vũ công băng",
       "x": 10299.937,
       "y": 4825.733,
-      "description": "Tầng 48 · 四个在一起，两个是假的",
+      "description": "Tầng 48 · Bốn con ở cùng nhau, hai con là giả",
       "floorId": "48",
       "levelId": "-1/48"
     },

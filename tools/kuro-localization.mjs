@@ -50,6 +50,68 @@ const MANUAL_TRANSLATIONS = new Map([
     "Tầng 6 · Có thể nhận được sau khi tắt đúng máy tính trong nhiệm vụ Ranh giới suy diễn, có thể tham khảo hướng dẫn tương ứng (dấu câu do người chơi 星玖onlive cung cấp)",
     "Tầng 6 · Nhận được sau khi tắt đúng máy tính trong nhiệm vụ Ranh Giới Suy Diễn; có thể tham khảo hướng dẫn tương ứng. Vị trí do người chơi XingjiuOnLive cung cấp.",
   ],
+  [
+    "纪闻任务：天上掉馅饼二 任务相关宝箱，任务接取位置如图所示（完成天上掉馅饼一后将游戏时间往后调两天自动接取）",
+    "Nhiệm vụ Ghi chép: Bánh từ trên trời rơi xuống II. Đây là rương liên quan đến nhiệm vụ; xem hình để biết nơi nhận. Sau khi hoàn thành phần I, tua thời gian trong game thêm hai ngày để nhiệm vụ tự kích hoạt.",
+  ],
+  [
+    "摩托挑战宝箱，挑战地点在第三张图。温馨提示：这挑战有点小难（指pc端），移动端看人，没有动态难度，移动端会一遍过，不会的，可以摩托搞到20级直接飞过去（最新的已经几次失败后会有选项直接通过）",
+    "Rương thử thách mô tô; địa điểm ở hình thứ ba. Thử thách khá khó trên PC, còn trên mobile tùy người chơi vì không có tự điều chỉnh độ khó. Nếu gặp khó, nâng mô tô lên cấp 20 để bay qua. Bản cập nhật gần đây còn có tùy chọn vượt qua sau vài lần thất bại.",
+  ],
+  [
+    "完成纪闻任务：清刃奇侠 的第二次挑战获得",
+    "Nhận được sau khi hoàn thành thử thách lần thứ hai trong nhiệm vụ Ghi chép: Hiệp khách Thanh Nhận.",
+  ],
+  [
+    "完成纪闻任务：清刃奇侠 的第三次挑战获得",
+    "Nhận được sau khi hoàn thành thử thách lần thứ ba trong nhiệm vụ Ghi chép: Hiệp khách Thanh Nhận.",
+  ],
+  [
+    "完成盘龙崖山顶滑雪挑战开启，挑战地点见第三张图。",
+    "Hoàn thành thử thách trượt tuyết trên đỉnh Panlongya để mở rương này. Vị trí thử thách xem ở hình thứ ba.",
+  ],
+  [
+    "完成卧龙冈右侧跑酷挑战就会到这里获得，挑战地点见图片。（注：这里的图片是后补的，所以宝箱图片暂时没有，见谅。）",
+    "Nhận rương này sau khi hoàn thành thử thách parkour ở phía bên phải Wolong Ridge. Xem hình để biết vị trí thử thách. (Hình được bổ sung sau nên hiện chưa có ảnh rương, mong bạn thông cảm.)",
+  ],
+  ["无需清怪，直接拿", "Không cần đánh quái, lấy trực tiếp."],
+  [
+    "需完成“危行任务”破碎黯原之心 宝箱位置不对",
+    "Cần hoàn thành nhiệm vụ nguy hiểm Trái tim Dimmr tan vỡ. Vị trí rương đang được đánh dấu sai.",
+  ],
+  [
+    "需完成“危行任务”破碎黯原之心，标点有误，需要再往上一点",
+    "Cần hoàn thành nhiệm vụ nguy hiểm Trái tim Dimmr tan vỡ. Điểm đánh dấu sai; vị trí đúng ở cao hơn một chút.",
+  ],
+  [
+    "需要清怪。（此处宝箱为危锁奇藏宝箱，应为朴素、基准、精密宝箱各一个，目前此处标了两个基准宝箱，其中一个基准宝箱应改为朴素宝箱）",
+    "Cần đánh bại quái. Khu vực này có ba rương khóa: một rương thường, một rương tiêu chuẩn và một rương tinh xảo. Hiện có hai rương tiêu chuẩn được đánh dấu; một trong số đó nên đổi thành rương thường.",
+  ],
+  [
+    "需要清怪。（需要完成《失踪事件∶今州来客》任务才会显示）",
+    "Cần đánh bại quái. Rương chỉ xuất hiện sau khi hoàn thành nhiệm vụ Sự kiện mất tích: Khách đến Jinzhou.",
+  ],
+  [
+    "用密钥方块照一下花就行（记闻任务《心花》会占用场景）。",
+    "Chiếu Khối Khóa vào bông hoa là được. (Nhiệm vụ Ghi chép Hoa trong tim có thể chiếm khu vực này.)",
+  ],
+  [
+    "在第二张图的红框位置，有一个紫色的任务指引，会看到一个类似玻璃箱子的东西（抱歉没拍照），进入之后就会扔到第一张图的位置，会有一个红名怪，挺简单的，被我秧秧一下就打没了，然后会有一个基准和成就（并非一般心傀）。",
+    "Trong khung đỏ ở hình thứ hai có chỉ dẫn nhiệm vụ màu tím dẫn tới một vật trông như hộp kính (xin lỗi vì chưa chụp ảnh). Đi vào đó sẽ đưa bạn tới vị trí ở hình thứ nhất, nơi có một quái tinh anh tên đỏ. Quái khá dễ; Yangyang có thể hạ nhanh. Sau đó nhận được một rương tiêu chuẩn và một thành tựu (không phải Heart Puppet thông thường).",
+  ],
+  ["直接拿，无需清怪", "Lấy trực tiếp, không cần đánh quái."],
+  [
+    "Tầng 44 · 从右上角的观测廊道传送点往标点走别直接从封锁舱段传送点往标点走，不在一层",
+    "Tầng 44 · Đi từ điểm dịch chuyển Hành lang Quan sát ở góc trên bên phải đến điểm đánh dấu. Đừng đi từ điểm dịch chuyển Khoang Bị Phong Tỏa vì nó ở tầng khác.",
+  ],
+  [
+    "Tầng 50 · 需完成“危行任务”破碎黯原之心，在底下",
+    "Tầng 50 · Cần hoàn thành nhiệm vụ nguy hiểm Trái tim Dimmr tan vỡ; rương ở phía dưới.",
+  ],
+  [
+    "Tầng 56 · 这个宝箱需要把雾隐阁全部支线任务搞定，然后雾隐阁中间位置才会开启向下的电梯，出了电梯右拐，开一下扫描。",
+    "Tầng 56 · Cần hoàn thành toàn bộ nhiệm vụ phụ ở Wuyin Pavilion. Sau đó thang máy đi xuống sẽ mở ở khu vực trung tâm. Ra khỏi thang máy, rẽ phải và dùng máy quét.",
+  ],
 ]);
 
 export function hasHanText(value) {

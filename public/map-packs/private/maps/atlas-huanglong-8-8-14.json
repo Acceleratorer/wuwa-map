@@ -3,8 +3,8 @@
   "id": "wuwa-kuro-atlas-huanglong-8-8-14",
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Southern Yuan Hills",
-  "subtitle": "600 vị trí · 35 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "subtitle": "622 vị trí · 37 loại điểm",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -429,7 +429,27 @@
         "kuro:1524520915709575168",
         "kuro:1524566376725598208",
         "kuro:1524748717029441536",
+        "kuro:1570241865477246976",
+        "kuro:1570241921743835136",
+        "kuro:1570241969009446912",
+        "kuro:1570242060159102976",
+        "kuro:1570242163276066816",
+        "kuro:1570242214303969280",
+        "kuro:1570242239068098560",
+        "kuro:1570242261787684864",
+        "kuro:1570242287059324928",
+        "kuro:1570242308889718784",
+        "kuro:1570242333452521472",
+        "kuro:1570242355778801664",
+        "kuro:1570242387512905728",
+        "kuro:1570242420694044672",
+        "kuro:1570242443813048320",
         "kuro:1524552257347768320",
+        "kuro:1556819383360151552",
+        "kuro:1556819383527923712",
+        "kuro:1556819383687307264",
+        "kuro:1556819658317750272",
+        "kuro:1556819878782951424",
         "kuro:1523136973244841984",
         "kuro:1523136973358088192",
         "kuro:1523136973479723008",
@@ -576,6 +596,7 @@
         "kuro:1524456426867900416",
         "kuro:1524456602286276608",
         "kuro:1524547341963218944",
+        "kuro:1556820004102959104",
         "kuro:1524547379200249856",
         "kuro:1524830079916818432",
         "kuro:1524830426567655424",
@@ -732,7 +753,7 @@
       "bounds": {
         "minX": 2876.838,
         "minY": 10158.381000000001,
-        "maxX": 3665.619,
+        "maxX": 3687.304,
         "maxY": 11059.199999999999
       },
       "markerIds": [
@@ -744,6 +765,7 @@
         "kuro:1524180704244256768",
         "kuro:1524181042183524352",
         "kuro:1524181724303183872",
+        "kuro:1556820165824339968",
         "kuro:1524831897815601152",
         "kuro:1524551650139029504",
         "kuro:1527808682618507264",
@@ -860,9 +882,18 @@
       "imageSrc": "map-packs/private/icons/0e668c43caac373ec768.webp"
     },
     {
+      "id": "42601650",
+      "label": "Bách hợp mộng ảo (Reverie Lily)",
+      "color": "#f8c963",
+      "symbol": "•",
+      "groupId": "resources",
+      "icon": "resource",
+      "imageSrc": "map-packs/private/icons/1cfd83abcddbfed49726.webp"
+    },
+    {
       "id": "42601540",
       "label": "Đặng Thanh Vân",
-      "color": "#f8c963",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -871,7 +902,7 @@
     {
       "id": "42601550",
       "label": "Lục Hợp Doanh",
-      "color": "#b8a1ff",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -880,7 +911,7 @@
     {
       "id": "42601600",
       "label": "Tề Vân Nghĩa",
-      "color": "#f07e83",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -889,16 +920,25 @@
     {
       "id": "310001010",
       "label": "Jixi Beast Zun·Đầu",
-      "color": "#6cc8ee",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
       "imageSrc": "map-packs/private/icons/a42d3e0c9a04c27d98a5.webp"
     },
     {
+      "id": "310001020",
+      "label": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "color": "#8bd3c7",
+      "symbol": "•",
+      "groupId": "enemies",
+      "icon": "enemy",
+      "imageSrc": "map-packs/private/icons/f4d155b2bbd01c537e5d.webp"
+    },
+    {
       "id": "42601610",
       "label": "Youxiajingmeng",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -907,7 +947,7 @@
     {
       "id": "320000670",
       "label": "Chúa tể quái thú Ji Breath",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -916,7 +956,7 @@
     {
       "id": "42601620",
       "label": "Shiraren Shigeru",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "resources",
       "icon": "resource",
@@ -925,7 +965,7 @@
     {
       "id": "3510007",
       "label": "Quỹ Huyền Phương Kiến Đông",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "locations",
       "icon": "location",
@@ -934,7 +974,7 @@
     {
       "id": "qznf",
       "label": "Gió cuồng nộ trong tù",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "elite-enemies",
       "icon": "elite",
@@ -943,7 +983,7 @@
     {
       "id": "wzdly",
       "label": "Lương Nguyên vô chủ",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -952,7 +992,7 @@
     {
       "id": "310001000",
       "label": "Ji Breath Beast Zun ·Thân thể",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "enemies",
       "icon": "enemy",
@@ -961,7 +1001,7 @@
     {
       "id": "IconMap_WYQ",
       "label": "vùng im lặng",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "activities",
       "icon": "activity",
@@ -970,7 +1010,7 @@
     {
       "id": "7013",
       "label": "Khu định cư còn sót lại của Luoyuan Nanqiu",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "activities",
       "icon": "activity",
@@ -979,7 +1019,7 @@
     {
       "id": "66",
       "label": "Simingjing",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -988,7 +1028,7 @@
     {
       "id": "68",
       "label": "Nhận hộp chẵn",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -997,7 +1037,7 @@
     {
       "id": "69",
       "label": "Fang Ting Yanwu",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1006,7 +1046,7 @@
     {
       "id": "71",
       "label": "Kho báu ẩn giấu nguy hiểm",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1015,7 +1055,7 @@
     {
       "id": "72",
       "label": "rèm chuyển hướng",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1024,7 +1064,7 @@
     {
       "id": "73",
       "label": "ghế thiền",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1033,7 +1073,7 @@
     {
       "id": "77",
       "label": "Thử thách cưỡi máy siêu đám mây",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1042,7 +1082,7 @@
     {
       "id": "qzx_02",
       "label": "Rương tiêu chuẩn",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "2",
       "groupId": "collection",
       "icon": "chest",
@@ -1051,7 +1091,7 @@
     {
       "id": "qzx_03",
       "label": "Rương tinh xảo",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "3",
       "groupId": "collection",
       "icon": "chest",
@@ -1060,7 +1100,7 @@
     {
       "id": "qzx_01",
       "label": "Rương đơn sơ",
-      "color": "#9fdb72",
+      "color": "#f8c963",
       "symbol": "1",
       "groupId": "collection",
       "icon": "chest",
@@ -1069,7 +1109,7 @@
     {
       "id": "cx_01",
       "label": "Di sản của thủy triều·Xanh",
-      "color": "#8bd3c7",
+      "color": "#b8a1ff",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -1078,7 +1118,7 @@
     {
       "id": "cx_03",
       "label": "Di sản của thủy triều·Vàng",
-      "color": "#f8c963",
+      "color": "#f07e83",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -1087,7 +1127,7 @@
     {
       "id": "cx_02",
       "label": "Di sản thủy triều·Tím",
-      "color": "#b8a1ff",
+      "color": "#6cc8ee",
       "symbol": "•",
       "groupId": "collection",
       "icon": "collection",
@@ -1096,7 +1136,7 @@
     {
       "id": "CS_02",
       "label": "ngọn hải đăng nhỏ",
-      "color": "#f07e83",
+      "color": "#9fdb72",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -1105,7 +1145,7 @@
     {
       "id": "CS_01",
       "label": "Hub Beacon",
-      "color": "#6cc8ee",
+      "color": "#8bd3c7",
       "symbol": "•",
       "groupId": "exploration",
       "icon": "exploration",
@@ -3565,6 +3605,126 @@
       "levelId": "0"
     },
     {
+      "id": "kuro:1570241865477246976",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3644.259,
+      "y": 10847.602,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570241921743835136",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3647.494,
+      "y": 10848.063,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570241969009446912",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3644.494,
+      "y": 10848.759,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242060159102976",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3647.259,
+      "y": 10848.994,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242163276066816",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3639.182,
+      "y": 10853.837,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242214303969280",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3640.799,
+      "y": 10854.767,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242239068098560",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3638.459,
+      "y": 10854.858,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242261787684864",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3639.769,
+      "y": 10855.228,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242287059324928",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3648.867,
+      "y": 10853.078,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242308889718784",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3650.268,
+      "y": 10852.888,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242333452521472",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3649.708,
+      "y": 10853.548,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242355778801664",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3649.897,
+      "y": 10850.729,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242387512905728",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3645.208,
+      "y": 10855.048,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242420694044672",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3645.208,
+      "y": 10856.267,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1570242443813048320",
+      "categoryId": "42601650",
+      "title": "Bách hợp mộng ảo (Reverie Lily)",
+      "x": 3646.798,
+      "y": 10855.508,
+      "levelId": "0"
+    },
+    {
       "id": "kuro:1525133117574860800",
       "categoryId": "42601540",
       "title": "Đặng Thanh Vân",
@@ -4848,6 +5008,62 @@
       "levelId": "0"
     },
     {
+      "id": "kuro:1556819383360151552",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3562.616,
+      "y": 10883.915,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556819383527923712",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3564.424,
+      "y": 10883.915,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556819383687307264",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3562.616,
+      "y": 10884.819,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556819658317750272",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3585.205,
+      "y": 10635.445,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556819878782951424",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3585.205,
+      "y": 10636.348,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556820004102959104",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3360.226,
+      "y": 10680.621,
+      "levelId": "0"
+    },
+    {
+      "id": "kuro:1556820165824339968",
+      "categoryId": "310001020",
+      "title": "Thợ săn bất diệt (Unextinguished Hunter)",
+      "x": 3364.744,
+      "y": 10536.056,
+      "levelId": "0"
+    },
+    {
       "id": "kuro:1524541559708307456",
       "categoryId": "42601610",
       "title": "Youxiajingmeng",
@@ -5718,7 +5934,7 @@
       "title": "Rương tinh xảo",
       "x": 3459.614,
       "y": 11090.824,
-      "description": "Cần phải được giải tỏa. (Nó sẽ chỉ được hiển thị sau khi hoàn thành nhiệm vụ \"Sự cố mất tích: Khách đến từ Cẩm Châu\")",
+      "description": "Cần đánh bại quái. Rương chỉ xuất hiện sau khi hoàn thành nhiệm vụ Sự kiện mất tích: Khách đến Jinzhou.",
       "levelId": "0"
     },
     {
@@ -5906,7 +6122,7 @@
       "title": "Rương đơn sơ",
       "x": 4157.139,
       "y": 10747.482,
-      "description": "Tầng 58 · 雾隐阁任务，从第二张图红框位置进入雾隐阁，然后跟着任务指引走，把心月狐雕像往上移动，就能看到这个宝箱。",
+      "description": "Tầng 58 · Nhiệm vụ Cốc Ẩn Vũ, từ vị trí khung đỏ trên bản đồ thứ hai vào Cốc Ẩn Vũ, sau đó đi theo hướng dẫn nhiệm vụ, di chuyển tượng Hồ Tâm Nguyệt lên trên, sẽ thấy hòm báu này.",
       "floorId": "58",
       "levelId": "-1/58"
     },

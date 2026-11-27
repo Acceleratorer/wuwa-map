@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Fagaceae Peninsula",
   "subtitle": "587 vị trí · 46 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -3856,7 +3856,7 @@
       "title": "Ye Yan You Ling",
       "x": 18300.988,
       "y": 15756.649,
-      "description": "Tầng 13 · 从青栎庭园右上角的入口进入下层，经过一个藏宝地后继续往前走即可到达",
+      "description": "Tầng 13 · Vào tầng dưới từ lối vào góc phải trên của Vườn Quercus Xanh, đi qua một kho báu rồi tiếp tục đi thẳng là tới.",
       "floorId": "13",
       "levelId": "-1/13"
     },
@@ -5482,7 +5482,7 @@
       "title": "Rương đơn sơ",
       "x": 18349.779,
       "y": 15647.322,
-      "description": "Tầng 13 · 地下区域最中间石柱的最下方的位置。",
+      "description": "Tầng 13 · Vị trí dưới cùng ở giữa cột đá của khu vực ngầm.",
       "floorId": "13",
       "levelId": "-1/13"
     },
@@ -5492,7 +5492,7 @@
       "title": "Rương đơn sơ",
       "x": 18344.358,
       "y": 15620.216,
-      "description": "Tầng 13 · 地下第2层洞穴里（标点由玩家星玖onlive提供）",
+      "description": "Tầng 13 · Trong hang ở tầng ngầm thứ hai. Vị trí do người chơi XingjiuOnLive cung cấp.",
       "floorId": "13",
       "levelId": "-1/13"
     },
@@ -5502,7 +5502,7 @@
       "title": "Rương huy quang",
       "x": 18360.621,
       "y": 15699.727,
-      "description": "Tầng 13 · 快速逃课方法：在图2处，用珂莱塔或者其他小萝莉穿过牢房最左边的缝隙（图2绿框所示），即可获得（标点由玩家silent和星玖onlive提供）",
+      "description": "Tầng 13 · Cách đi tắt: tại vị trí hình 2, dùng Colette hoặc nhân vật nhỏ người chui qua khe bên trái phòng giam (khung xanh trong hình 2) để lấy. Vị trí do người chơi silent và XingjiuOnLive cung cấp.",
       "floorId": "13",
       "levelId": "-1/13"
     },
@@ -5869,7 +5869,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 18311.831,
       "y": 15736.772,
-      "description": "Tầng 13 · 击败红名怪【业炎幽翎】可解锁",
+      "description": "Tầng 13 · Đánh bại quái đỏ danh 【Anh Linh Hỏa Hàng】 để mở khóa",
       "floorId": "13",
       "levelId": "-1/13"
     },
@@ -5960,7 +5960,7 @@
       "title": "nơi kho báu",
       "x": 18352.101,
       "y": 15641.585,
-      "description": "Tầng 13 · 该藏宝地共5处宝箱 可通过大地图或游戏内通过【感知】查找（该藏宝地位于青栎庭院·下层区域，可在游戏内追踪该区域隐秘入口进入）",
+      "description": "Tầng 13 · Khu kho báu này có tổng cộng 5 rương, có thể tìm qua bản đồ lớn hoặc trong trò chơi qua 【Cảm nhận】 (khu kho báu này nằm ở Vườn Quercus Xanh·tầng dưới, có thể theo dõi lối vào bí mật của khu vực trong trò chơi để vào).",
       "floorId": "13",
       "levelId": "-1/13"
     },

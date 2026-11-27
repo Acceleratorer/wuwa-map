@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Penitent's End",
   "subtitle": "470 vị trí · 45 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -3093,7 +3093,7 @@
       "title": "Hộp Thoại·Laguna",
       "x": 17429.082,
       "y": 15257.901,
-      "description": "Tầng 9 · 传送到乐土右方向的信标，顺着眼前的木楼梯走，然后沿着木道一直走，来到第二张图的位置，声匣在第二张图二层的位置。",
+      "description": "Tầng 9 · Truyền tới ngọn hải đăng ở hướng phải của Lạc Địa, đi theo cầu thang gỗ trước mắt, sau đó đi dọc theo đường gỗ, đến vị trí của bản đồ thứ hai, Hộp âm thanh ở tầng hai của bản đồ thứ hai.",
       "floorId": "9",
       "levelId": "-1/9"
     },
@@ -3211,7 +3211,7 @@
       "title": "Hộp Thoại·Laguna",
       "x": 17564.612,
       "y": 15112.433,
-      "description": "Tầng 8 · 在地下，进入地下入口，左转就可以看到。",
+      "description": "Tầng 8 · Ở dưới lòng đất, vào cổng vào ngầm, rẽ trái là sẽ nhìn thấy.",
       "floorId": "8",
       "levelId": "-1/8"
     },
@@ -3361,7 +3361,7 @@
       "title": "Vuốt ngón tay trộm vàng",
       "x": 17367.642,
       "y": 14952.508,
-      "description": "Tầng 9 · 惊飞或击杀星币伏翼获得。使用大布偶击碎附近石堆j进入洞窟即可看到",
+      "description": "Tầng 9 · Có được khi làm kinh hoàng hoặc tiêu diệt Cánh Tiền Sao. Sử dụng búp bê lớn phá đống đá gần đó và vào hang sẽ thấy.",
       "floorId": "9",
       "levelId": "-1/9"
     },
@@ -4301,7 +4301,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 17563.383,
       "y": 15108.819,
-      "description": "Tầng 8 · 地下浮光海窟藏宝地，木架上方基准奇藏箱【坐标：8395，4824，187】当前标点位置有误",
+      "description": "Tầng 8 · Khu kho báu dưới lòng biển ánh sáng nổi, hộp kho báu kỳ dị trên giá gỗ [tọa độ: 8395, 4824, 187] vị trí dấu câu hiện tại không chính xác",
       "floorId": "8",
       "levelId": "-1/8"
     },
@@ -4356,7 +4356,7 @@
       "title": "Rương tinh xảo",
       "x": 17403.485,
       "y": 15033.772,
-      "description": "Tầng 9 · 完成吸收噩梦乌云后与npc对话出现宝箱。（强化螃蟹再最里面）",
+      "description": "Tầng 9 · Sau khi hoàn thành hấp thụ Mây Đen Ác Mộng, nói chuyện với NPC sẽ xuất hiện rương báu. (Cua tăng cường ở sâu nhất)",
       "floorId": "9",
       "levelId": "-1/9"
     },
@@ -4447,7 +4447,7 @@
       "title": "Rương đơn sơ",
       "x": 17566.419,
       "y": 15136.828,
-      "description": "Tầng 8 · 在浮光海窟里，传送到中枢信标的位置，朝着瀑布方向，或者北边的地下入口方向，就能来到地下位置。来到地下位置，顺着束流，来到这个小破船的位置，就可以周到。顺带一提，这次版本的宝箱大多藏在表面，感知特别好用。",
+      "description": "Tầng 8 · Trong Hang Hải Quang, truyền tới vị trí ngọn hải đăng trung tâm, hướng về phía thác nước, hoặc hướng cổng vào ngầm phía bắc, là có thể tới vị trí ngầm. Khi đến vị trí ngầm, theo luồng ánh sáng tới vị trí con thuyền nhỏ này là có thể nhận. Nhân tiện, hòm kho báu phiên bản lần này phần lớn đều ẩn trên bề mặt, cảm giác đặc biệt hữu dụng.",
       "floorId": "8",
       "levelId": "-1/8"
     },
@@ -4457,7 +4457,7 @@
       "title": "Rương đơn sơ",
       "x": 17489.619,
       "y": 15124.179,
-      "description": "Tầng 8 · 在中枢信标那边的洞（向信标左下角走）里是藏宝地其中一个宝箱，在地下，一个斜坡上的拐角那里，旁边有个可破坏的木箱和螃蟹石雕",
+      "description": "Tầng 8 · Trong hang gần ngọn hải đăng trung tâm (đi về phía dưới bên trái của hải đăng) có một trong những hòm kho báu, ở dưới lòng đất, ở một góc trên dốc, bên cạnh có một thùng gỗ có thể phá vỡ và tượng đá con cua.",
       "floorId": "8",
       "levelId": "-1/8"
     },
@@ -4511,7 +4511,7 @@
       "title": "Rương đơn sơ",
       "x": 17411.012,
       "y": 15044.668,
-      "description": "Tầng 9 · 传送到愚人乐土右边的地下信标，顺着道路来到与人乐土北边的地下区域，宝箱在柱子的上面。",
+      "description": "Tầng 9 · Truyền tới ngọn hải đăng ngầm bên phải Lạc Địa Người Ngốc, theo con đường tới khu vực ngầm phía bắc của Lạc Địa Nhân, hòm kho báu nằm trên cột.",
       "floorId": "9",
       "levelId": "-1/9"
     },
@@ -4894,7 +4894,7 @@
       "title": "nơi kho báu",
       "x": 17528.597,
       "y": 15127.079,
-      "description": "Tầng 8 · 该藏宝地共4处宝箱 可通过大地图或游戏内通过【感知】查找（该藏宝地位于浮光海窟地下区域 游戏内可通过追踪该区域隐秘入口进入）",
+      "description": "Tầng 8 · Khu kho báu này có tổng cộng 4 hộp báu, có thể tìm bằng bản đồ lớn hoặc trong trò chơi qua 【Nhận thức】 (khu kho báu nằm ở khu vực dưới lòng biển ánh sáng nổi, trong trò chơi có thể vào bằng cách theo dõi lối vào bí mật của khu vực)",
       "floorId": "8",
       "levelId": "-1/8"
     },
@@ -5006,7 +5006,7 @@
       "title": "Thử thách ba anh em",
       "x": 17402.166,
       "y": 15041.795,
-      "description": "Tầng 9 · 在标点附近与NPC对话后开启挑战，首次完成该挑战后可获得精密宝箱（该挑战位于地下区域，可追踪该挑战前往）",
+      "description": "Tầng 9 · Nói chuyện với NPC gần dấu chấm để mở thử thách, lần đầu hoàn thành thử thách này sẽ nhận được rương tinh xảo (thử thách này nằm ở khu vực ngầm, có thể theo dõi thử thách để tới).",
       "floorId": "9",
       "levelId": "-1/9"
     },

@@ -2089,6 +2089,50 @@ input:focus-visible {
   color: var(--accent);
 }
 
+.map-pip-trigger {
+  position: absolute;
+  z-index: 720;
+  right: 16px;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  min-height: 48px;
+  padding: 9px 15px;
+  border-color: rgba(99, 216, 255, 0.32);
+  color: #dff7ff;
+  background: rgba(10, 14, 23, 0.9);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.34);
+}
+
+.map-pip-trigger:hover {
+  border-color: rgba(99, 216, 255, 0.7);
+  color: #fff;
+}
+
+.map-pip-trigger .ui-icon {
+  color: var(--accent-teal);
+}
+
+.map-pip-trigger[hidden] {
+  display: none;
+}
+
+.map-pip-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--body);
+  background:
+    radial-gradient(circle at center, rgba(99, 216, 255, 0.1), transparent 45%),
+    var(--canvas);
+  text-align: center;
+}
+
+.map-pip-placeholder p {
+  margin: 0;
+  padding: 0 20px;
+}
+
 .map-switch-dialog {
   width: min(1080px, calc(100vw - 32px));
   max-width: none;
@@ -2376,6 +2420,13 @@ input:focus-visible {
 
   .map-switch-trigger {
     bottom: max(14px, env(safe-area-inset-bottom));
+  }
+
+  .map-pip-trigger:not([hidden]) {
+    right: 12px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    min-height: 44px;
+    padding: 7px 11px;
   }
 
   .map-switch-dialog {

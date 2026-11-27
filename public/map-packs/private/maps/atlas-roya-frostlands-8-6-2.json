@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Mount Gjallar",
   "subtitle": "135 vị trí · 31 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -638,7 +638,7 @@
       "title": "Kén rêu",
       "x": 9050.997,
       "y": 3966.476,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -648,7 +648,7 @@
       "title": "Kén rêu",
       "x": 9055.687,
       "y": 3970.93,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -658,7 +658,7 @@
       "title": "Kén rêu",
       "x": 9055.877,
       "y": 3971.445,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -668,7 +668,7 @@
       "title": "Kén rêu",
       "x": 9058.262,
       "y": 3971.626,
-      "description": "Tầng 45 · 地下区域观测廊道",
+      "description": "Tầng 45 · Hành lang quan sát khu vực ngầm",
       "floorId": "45",
       "levelId": "-1/45"
     },
@@ -678,7 +678,7 @@
       "title": "Kén rêu",
       "x": 9058.921,
       "y": 3971.726,
-      "description": "Tầng 46 · 地下区域观测廊道",
+      "description": "Tầng 46 · Hành lang quan sát khu vực dưới lòng đất",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -801,7 +801,7 @@
       "title": "Tàn dư cuối cùng",
       "x": 9769.864,
       "y": 3532.8,
-      "description": "Tầng 47 · 位于渐湖小屋通往雪原道路的半空中",
+      "description": "Tầng 47 · Nằm ở giữa không trung trên đường từ túp lều Sấm Hồ đến tuyết nguyên",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -921,7 +921,7 @@
       "title": "Nhà thám hiểm không được đánh dấu",
       "x": 8964.575,
       "y": 4381.115,
-      "description": "Tầng 44 · 该敌人气动伤害抗性提高。\n空间站如流星般坠落，连同那个时代的梦想一同深埋大地。探索者也是怀抱着那梦想中的一员，曾将脚步踏至天外，于星海漫步。如今却已被虚质浸染，栖身黑暗。在最后的力量与理智流逝前，他颤抖着手，将舱体永远封锁。",
+      "description": "Tầng 44 · Kháng sát thương khí động của kẻ địch này tăng.\nTrạm không gian rơi như một thiên thạch, chôn vùi cùng những giấc mơ của thời đại đó dưới lòng đất. Nhà thám hiểm cũng là một người ôm ấp giấc mơ ấy, từng đặt chân ra ngoài vũ trụ, đi dạo giữa biển sao. Giờ đây đã bị chất liệu ảo ảnh xuyên thấm, trú ngụ trong bóng tối. Trước khi sức mạnh và lý trí cuối cùng cạn kiệt, hắn run rẩy tay, đóng vĩnh viễn thân tàu.",
       "floorId": "44",
       "levelId": "-2/44"
     },
@@ -949,7 +949,7 @@
       "title": "Riling",
       "x": 9711.134,
       "y": 3783.981,
-      "description": "Tầng 47 · 坐下椅子，然后起来和日灵对话",
+      "description": "Tầng 47 · Ngồi xuống ghế, sau đó đứng dậy và trò chuyện với Nhật Linh",
       "floorId": "47",
       "levelId": "-1/47"
     },
@@ -959,7 +959,7 @@
       "title": "Riling",
       "x": 8924.16,
       "y": 4230.325,
-      "description": "Tầng 44",
+      "description": "Tầng 44 · Đi từ điểm dịch chuyển Hành lang Quan sát ở góc trên bên phải đến điểm đánh dấu. Đừng đi từ điểm dịch chuyển Khoang Bị Phong Tỏa vì nó ở tầng khác.",
       "floorId": "44",
       "levelId": "-2/44"
     },
@@ -1070,7 +1070,7 @@
       "title": "Ri Ling Liu Yin",
       "x": 8889.392,
       "y": 3996.699,
-      "description": "Tầng 46 · 射击中间",
+      "description": "Tầng 46 · Bắn vào giữa",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1228,7 +1228,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 8898.861,
       "y": 4061.365,
-      "description": "Tầng 46 · 以第二张图小爱位置来看，左手边三个宝箱，右手边两个；先看左手边，山崖近点有一个基准，屋子旁边的冰台上有一个朴素，屋子的高处有一个基准；再看右手边，屋子左方的集装箱上有一个基准，右侧最高的山崖上，有一个朴素；用鹰眼无人机一键开启就好。",
+      "description": "Tầng 46 · Theo vị trí Tiểu Ái ở bản đồ thứ hai, bên tay trái có ba rương kho báu, bên tay phải có hai; trước tiên xem bên tay trái, gần vách núi có một rương Tiêu chuẩn, trên bục băng cạnh nhà có một rương Đơn giản, trên cao của ngôi nhà có một rương Tiêu chuẩn; sau đó xem bên tay phải, trên container bên trái ngôi nhà có một rương Tiêu chuẩn, trên vách núi cao nhất bên phải có một rương Đơn giản; dùng máy bay trinh sát mắt đại bàng mở hết một lần là được.",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1238,7 +1238,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 8903.379,
       "y": 4081.242,
-      "description": "Tầng 46 · 以第二张图小爱位置来看，左手边三个宝箱，右手边两个；先看左手边，山崖近点有一个基准，屋子旁边的冰台上有一个朴素，屋子的高处有一个基准；再看右手边，屋子左方的集装箱上有一个基准，右侧最高的山崖上，有一个朴素；用鹰眼无人机一键开启就好。",
+      "description": "Tầng 46 · Theo vị trí Tiểu Ái ở bản đồ thứ hai, bên tay trái có ba rương kho báu, bên tay phải có hai; trước tiên xem bên tay trái, gần vách núi có một rương Tiêu chuẩn, trên bục băng cạnh nhà có một rương Đơn giản, trên cao của ngôi nhà có một rương Tiêu chuẩn; sau đó xem bên tay phải, trên container bên trái ngôi nhà có một rương Tiêu chuẩn, trên vách núi cao nhất bên phải có một rương Đơn giản; dùng máy bay trinh sát mắt đại bàng mở hết một lần là được.",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1248,7 +1248,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 8923.256,
       "y": 4085.76,
-      "description": "Tầng 46 · 以第二张图小爱位置来看，左手边三个宝箱，右手边两个；先看左手边，山崖近点有一个基准，屋子旁边的冰台上有一个朴素，屋子的高处有一个基准；再看右手边，屋子左方的集装箱上有一个基准，右侧最高的山崖上，有一个朴素；用鹰眼无人机一键开启就好。",
+      "description": "Tầng 46 · Theo vị trí Tiểu Ái ở bản đồ thứ hai, bên tay trái có ba rương kho báu, bên tay phải có hai; trước tiên xem bên tay trái, gần vách núi có một rương Tiêu chuẩn, trên bục băng cạnh nhà có một rương Đơn giản, trên cao của ngôi nhà có một rương Tiêu chuẩn; sau đó xem bên tay phải, trên container bên trái ngôi nhà có một rương Tiêu chuẩn, trên vách núi cao nhất bên phải có một rương Đơn giản; dùng máy bay trinh sát mắt đại bàng mở hết một lần là được.",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1304,7 +1304,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 8957.591,
       "y": 4023.416,
-      "description": "Tầng 46 · 先传送到这个标点旁边的地下信标，之后会有一个任务指引，一个胆怯的日灵，和它对话，对话之后跟着任务坐到崖边，日灵会把你推下去，卑鄙的日灵，之后清怪就可以。",
+      "description": "Tầng 46 · Trước tiên truyền tới tín hiệu ngầm gần dấu chấm này, sau đó sẽ có hướng dẫn nhiệm vụ, một Nhật Linh rụt rè, nói chuyện với nó, sau đó theo nhiệm vụ đi đến mép vách, Nhật Linh sẽ đẩy bạn xuống, Nhật Linh xảo quyệt, sau khi đó dọn sạch quái là xong.",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1341,7 +1341,7 @@
       "title": "Rương tinh xảo",
       "x": 9049.751,
       "y": 4031.548,
-      "description": "Tầng 46 · 使用显像功能，显像格洛犸图声骸。 该宝箱品质并非固定，根据冰洞次数来决定。全图共4个冰洞。 冰洞第一次为【基准】、第二次【精密】、第三次【涡纹】、第四次【日灵】（之后前往罗伊冰原·地表，日灵归还处上方，与日灵对话，获得成就【日灵三窟】）（感谢玩家反馈。）",
+      "description": "Tầng 46 · Sử dụng chức năng hiển thị hình ảnh, hiển thị xác âm Grohma. Chất lượng rương kho báu này không cố định, phụ thuộc vào số lần mang theo ốc băng. Toàn bản đồ có 4 hố băng. Hố băng lần đầu là [Tiêu chuẩn], lần thứ hai là [Tinh xảo], lần thứ ba là [Hoa văn xoáy], lần thứ tư là [Nhật Linh] (sau đó đi đến Băng nguyên Roy · mặt đất, trên chỗ trả Nhật Linh, nói chuyện với Nhật Linh để nhận thành tựu [Ba hang Nhật Linh]) (cảm ơn đóng góp từ người chơi.)",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1404,7 +1404,7 @@
       "title": "Rương đơn sơ",
       "x": 8916.028,
       "y": 4055.04,
-      "description": "Tầng 46 · 以第二张图小爱位置来看，左手边三个宝箱，右手边两个；先看左手边，山崖近点有一个基准，屋子旁边的冰台上有一个朴素，屋子的高处有一个基准；再看右手边，屋子左方的集装箱上有一个基准，右侧最高的山崖上，有一个朴素；用鹰眼无人机一键开启就好。",
+      "description": "Tầng 46 · Theo vị trí Tiểu Ái ở bản đồ thứ hai, bên tay trái có ba rương kho báu, bên tay phải có hai; trước tiên xem bên tay trái, gần vách núi có một rương Tiêu chuẩn, trên bục băng cạnh nhà có một rương Đơn giản, trên cao của ngôi nhà có một rương Tiêu chuẩn; sau đó xem bên tay phải, trên container bên trái ngôi nhà có một rương Tiêu chuẩn, trên vách núi cao nhất bên phải có một rương Đơn giản; dùng máy bay trinh sát mắt đại bàng mở hết một lần là được.",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1414,7 +1414,7 @@
       "title": "Rương đơn sơ",
       "x": 8908.8,
       "y": 4086.664,
-      "description": "Tầng 46 · 以第二张图小爱位置来看，左手边三个宝箱，右手边两个；先看左手边，山崖近点有一个基准，屋子旁边的冰台上有一个朴素，屋子的高处有一个基准；再看右手边，屋子左方的集装箱上有一个基准，右侧最高的山崖上，有一个朴素；用鹰眼无人机一键开启就好。",
+      "description": "Tầng 46 · Theo vị trí Tiểu Ái ở bản đồ thứ hai, bên tay trái có ba rương kho báu, bên tay phải có hai; trước tiên xem bên tay trái, gần vách núi có một rương Tiêu chuẩn, trên bục băng cạnh nhà có một rương Đơn giản, trên cao của ngôi nhà có một rương Tiêu chuẩn; sau đó xem bên tay phải, trên container bên trái ngôi nhà có một rương Tiêu chuẩn, trên vách núi cao nhất bên phải có một rương Đơn giản; dùng máy bay trinh sát mắt đại bàng mở hết một lần là được.",
       "floorId": "46",
       "levelId": "-1/46"
     },
@@ -1525,7 +1525,7 @@
       "title": "Lối vào theo tầng",
       "x": 9141.63,
       "y": 3995.678,
-      "description": "Tầng 45 · \"永冻遗航\"分层入口",
+      "description": "Tầng 45 · Lối vào phân tầng \"Hành Trình Băng Vĩnh Hằng\"",
       "floorId": "45",
       "levelId": "-1000000/45"
     },
@@ -1535,7 +1535,7 @@
       "title": "Lối vào theo tầng",
       "x": 8928.334,
       "y": 4236.46,
-      "description": "Tầng 44 · “封锁舱段·天槎空间站”分层入口",
+      "description": "Tầng 44 · “Khoang phong tỏa·Trạm Không gian Thiên Tra” lối vào phân tầng",
       "floorId": "44",
       "levelId": "-2/44"
     },

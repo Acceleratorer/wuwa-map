@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-912",
   "title": "Simulacrum Nexus of Mengzhou",
   "subtitle": "276 vị trí · 26 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-10-22.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/912/{x}_{y}.webp",
     "tileSize": 768,
@@ -1705,7 +1705,7 @@
       "title": "Rương huy quang",
       "x": 4115.576,
       "y": 6613.835,
-      "description": "Tầng 62 · Rương kho báu trong nhiệm vụ \"Xuanxin Ru Yue Gửi Tình Yêu Đến Trái Đất\".",
+      "description": "Tầng 62 · Rương kho báu trong nhiệm vụ \"Xuân Xuân Như Nguyệt Gửi Tình Yêu Đến Trái Đất\".",
       "floorId": "62",
       "levelId": "-1/62"
     },
@@ -2169,7 +2169,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 4481.506,
       "y": 5626.278,
-      "description": "Tầng 65 · Nếu không thấy phần thưởng của BOSS tên đỏ, bạn cần phải thực hiện nhiệm vụ Đạo giáo \"Trở Về Tâm\".",
+      "description": "Tầng 65 · Nếu chưa nhìn thấy phần thưởng của BOSS tên đỏ, bạn cần phải trải qua nhiệm vụ Đạo giáo \"Trở về trái tim tần số đã mất\".",
       "floorId": "65",
       "levelId": "-1/65"
     },
@@ -2179,7 +2179,7 @@
       "title": "Di sản của thủy triều·Vàng",
       "x": 5001.939,
       "y": 6099.727,
-      "description": "Tầng 64 · Để nhận được phần thưởng của BOSS tên đỏ, nếu chưa xem thì cần phải vượt qua sứ mệnh Đạo giáo \"Trở Về Tâm\".",
+      "description": "Tầng 64 · Nếu chưa nhìn thấy phần thưởng của BOSS tên đỏ, bạn cần phải trải qua nhiệm vụ Đạo giáo \"Trở về trái tim tần số đã mất\".",
       "floorId": "64",
       "levelId": "-1/64"
     },
@@ -2960,7 +2960,7 @@
       "title": "Khu vực dị thường tổng hợp",
       "x": 4101.716,
       "y": 6260.257,
-      "description": "Những dị thường có ít tác động hơn và sự lây lan đã được kiểm soát nằm rải rác khắp Mengshu Tianluo. Những kẻ lang thang có thể sử dụng chìa khóa bí mật tương ứng của cõi trái tim hoặc sửa chữa nó với sự trợ giúp của Tianluo Fox Shadow thông qua Shadow Binding Yuanji.",
+      "description": "Chiếu Khối Khóa vào bông hoa là được. (Nhiệm vụ Ghi chép Hoa trong tim có thể chiếm khu vực này.)",
       "levelId": "0"
     },
     {

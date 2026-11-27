@@ -4,7 +4,7 @@
   "progressMapId": "wuwa-kuro-state-8",
   "title": "Septimont",
   "subtitle": "888 vị trí · 55 loại điểm",
-  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-09-30.",
+  "attribution": "Dữ liệu và tile bản đồ: KURO GAMES official interactive map; dùng phi thương mại theo permission do chủ dự án xác nhận. Tải ngày 2026-11-26.",
   "tiles": {
     "src": "map-packs/private/maps/8/{x}_{y}.webp",
     "tileSize": 768,
@@ -6199,7 +6199,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20283.332,
       "y": 21347.689,
-      "description": "Tầng 20 · 传送到分界山龙尾巴那里的信标，然后朝着第二张图红圈位置走，也就是封层地图入口（见图3），需要先变身斩一下石头，进入之后顺着道路走就可以。",
+      "description": "Tầng 20 · Dịch chuyển đến ngọn hải đăng ở đuôi rồng Núi Phân Giới, sau đó đi về vị trí vòng tròn đỏ ở hình thứ hai, chính là lối vào bản đồ tầng phong ấn (xem hình 3), cần biến hình chém đá một cái trước, vào sau đó đi theo đường là được.",
       "floorId": "20",
       "levelId": "-1/20"
     },
@@ -6671,7 +6671,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 21074.092,
       "y": 21155.726,
-      "description": "Tầng 21 · 传送到下水道右边的信标，然后走到第二张图的位置，朝着露帕面对方向走，就会来到第三张图的房间，对一下位置，然后朝着第三张图露帕正对位置进去。",
+      "description": "Tầng 21 · Dịch chuyển đến ngọn hải đăng bên phải của cống, sau đó đi đến vị trí trong hình thứ hai, đi về phía đối diện với Lupa, sẽ đến phòng của hình thứ ba, đối chiếu vị trí, rồi vào hướng đối diện với Lupa của hình thứ ba.",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -6681,7 +6681,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20820.028,
       "y": 21061.271,
-      "description": "Tầng 21 · 传送到下水道北方向的信标，之后视角朝左方向看，转到第二张图的位置，朝着露帕正对方向走，就能看到宝箱。",
+      "description": "Tầng 21 · Dịch chuyển đến ngọn hải đăng hướng bắc của cống, sau đó quay góc nhìn sang bên trái, di chuyển đến vị trí trong hình thứ hai, đi về phía đối diện với Lupa, là có thể thấy rương.",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -6701,7 +6701,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20847.432,
       "y": 20951.573,
-      "description": "Tầng 21 · 需要将中间的紫色宝箱的怪物消灭就可以进去了",
+      "description": "Tầng 21 · Cần tiêu diệt quái vật ở rương báu tím giữa thì mới có thể vào được.",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -6751,7 +6751,7 @@
       "title": "Rương tiêu chuẩn",
       "x": 20529.092,
       "y": 20983.567,
-      "description": "Tầng 21 · 与机关交互开启挑战【地底飞行挑战】，完成挑战后可获得三个宝箱，顺便达成成就【我好像在飞】（标点由玩家改文件用提供）",
+      "description": "Tầng 21 · Tương tác với cơ chế mở thách thức 【Thách thức bay dưới lòng đất】, sau khi hoàn thành thách thức sẽ nhận được ba rương báu, tiện thể đạt được thành tựu 【Tôi như đang bay】 (dấu câu do người chơi sửa file sử dụng cung cấp).",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -7201,7 +7201,7 @@
       "title": "Rương tinh xảo",
       "x": 20531.802,
       "y": 20982.664,
-      "description": "Tầng 21 · 与机关交互开启挑战【地底飞行挑战】，完成挑战后可获得三个宝箱，顺便达成成就【我好像在飞】（标点由玩家改文件用提供）",
+      "description": "Tầng 21 · Tương tác với cơ chế mở thách thức 【Thách thức bay dưới lòng đất】, sau khi hoàn thành thách thức sẽ nhận được ba rương báu, tiện thể đạt được thành tựu 【Tôi như đang bay】 (dấu câu do người chơi sửa file sử dụng cung cấp).",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -7559,7 +7559,7 @@
       "title": "Rương huy quang",
       "x": 20309.624,
       "y": 21470.985,
-      "description": "Tầng 20 · 这个分界山的危行任务结束之后给的，任务名字荣耀尽头的天空·试炼之地",
+      "description": "Tầng 20 · Nhiệm vụ nguy hiểm trên ngọn núi phân ranh này sẽ được trao sau khi kết thúc, tên nhiệm vụ là Bầu Trời Cuối Vinh Quang·Vùng Thử Thách",
       "floorId": "20",
       "levelId": "-2/20"
     },
@@ -7578,7 +7578,7 @@
       "title": "Rương huy quang",
       "x": 20534.513,
       "y": 20982.664,
-      "description": "Tầng 21 · 与机关交互开启挑战【地底飞行挑战】，完成挑战后可获得三个宝箱，顺便达成成就【我好像在飞】（标点由玩家改文件用提供）",
+      "description": "Tầng 21 · Tương tác với cơ chế mở thách thức 【Thách thức bay dưới lòng đất】, sau khi hoàn thành thách thức sẽ nhận được ba rương báu, tiện thể đạt được thành tựu 【Tôi như đang bay】 (dấu câu do người chơi sửa file sử dụng cung cấp).",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -8427,7 +8427,7 @@
       "title": "Phần còn lại của nhà truyền giáo",
       "x": 20993.506,
       "y": 21171.501,
-      "description": "Tầng 21 · 位于地下水道。以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯，以巫觋之姿，为黑潮传道。",
+      "description": "Tầng 21 · Nằm ở cống ngầm. Lấy san hô làm xương, rong biển làm thịt, tín ngưỡng mù quáng làm dẫn dắt, chúng cùng tạo nên hình hài meme của tín ngưỡng Thủy Triều Đen, với tư thế thần thánh, truyền đạo Thủy Triều Đen.",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -8437,7 +8437,7 @@
       "title": "Phần còn lại của nhà truyền giáo",
       "x": 20993.506,
       "y": 21180.536,
-      "description": "Tầng 21 · 位于地下水道。以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯，以巫觋之姿，为黑潮传道",
+      "description": "Tầng 21 · Nằm ở dưới cống. Lấy san hô làm xương, cỏ biển làm thịt, tín điều làm dẫn lối, chúng cùng đúc nên hình thái mô phỏng tín ngưỡng Thủy Triều Đen, với hình dáng pháp sư, để truyền đạo Thủy Triều Đen",
       "floorId": "21",
       "levelId": "-1/21"
     },
@@ -8447,7 +8447,7 @@
       "title": "Phần còn lại của nhà truyền giáo",
       "x": 20987.181,
       "y": 21174.212,
-      "description": "Tầng 21 · 位于地下水道。以珊瑚为骨，海草为肉，愚信为引，它们共塑着黑潮信仰的模因之躯，以巫觋之姿，为黑潮传道。",
+      "description": "Tầng 21 · Nằm ở cống ngầm. Lấy san hô làm xương, rong biển làm thịt, tín ngưỡng mù quáng làm dẫn dắt, chúng cùng tạo nên hình hài meme của tín ngưỡng Thủy Triều Đen, với tư thế thần thánh, truyền đạo Thủy Triều Đen.",
       "floorId": "21",
       "levelId": "-1/21"
     },
