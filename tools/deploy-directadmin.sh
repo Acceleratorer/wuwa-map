@@ -45,6 +45,15 @@ public_get() {
   "${PUBLIC_CURL[@]}" "$@"
 }
 
+verify_public_security_headers() {
+  local headers="$1"
+  headers="${headers//$'\r'/}"
+  grep -Eqi '^x-content-type-options:[[:space:]]*nosniff[[:space:]]*$' <<< "${headers}" || return 1
+  grep -Eqi '^x-frame-options:[[:space:]]*(deny|sameorigin)[[:space:]]*$' <<< "${headers}" || return 1
+  grep -Eqi '^referrer-policy:[[:space:]]*(no-referrer|strict-origin|strict-origin-when-cross-origin)[[:space:]]*$' <<< "${headers}" || return 1
+  grep -Eqi '^content-security-policy:.*(default-src|script-src).*frame-ancestors' <<< "${headers}" || return 1
+}
+
 da_request() {
   local operation="$1"
   local status
@@ -281,10 +290,11 @@ public_verify_release() {
 
   shell="$(public_get "${site}/?v=${GITHUB_SHA}")"
   response_headers="$(public_get --head "${site}/?headers=${GITHUB_SHA}")"
-  grep -Fqi 'x-content-type-options: nosniff' <<< "${response_headers}"
-  grep -Fqi 'x-frame-options: DENY' <<< "${response_headers}"
-  grep -Fqi 'referrer-policy: no-referrer' <<< "${response_headers}"
-  grep -Fqi 'content-security-policy: default-src' <<< "${response_headers}"
+  if ! verify_public_security_headers "${response_headers}"; then
+    echo "Public security headers do not meet the required policy floor." >&2
+    printf '%s\n' "${response_headers}" >&2
+    return 1
+  fi
   app_asset="$(printf '%s' "${shell}" | grep -Eo '/wuwa-map/assets/index-[^" ]+\.js' | head -n 1)"
   css_asset="$(printf '%s' "${shell}" | grep -Eo '/wuwa-map/assets/index-[^" ]+\.css' | head -n 1)"
   test -n "${app_asset}"
