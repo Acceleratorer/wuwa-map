@@ -30,6 +30,7 @@ import { LocalDatabase, progressRecordId } from "./storage";
 import { SyncApiError, SyncClient, type RemoteSession } from "./sync";
 import { buildMarkerSearchIndex, normalizeSearchText } from "./marker-search";
 import { filterVisibleMarkers } from "./marker-visibility";
+import { consumeInviteCode } from "./invite-url";
 import type {
   MapCatalog,
   MapCatalogEntry,
@@ -225,15 +226,29 @@ app.innerHTML = `
         ${uiIcon("signal")}
         <span id="visible-count">0 điểm đang hiển thị</span>
       </div>
-      <button class="map-switch-trigger" id="map-switch-trigger" type="button" aria-haspopup="dialog">
-        ${uiIcon("map")}
-        <span>Chuyển bản đồ</span>
-        ${uiIcon("switch")}
-      </button>
-      <button class="secondary-button map-pip-trigger" id="map-pip-trigger" type="button" aria-label="Mở bản đồ nổi trên cửa sổ game" aria-pressed="false" title="Mở bản đồ nổi (trình duyệt desktop hỗ trợ Document PiP)">
-        ${uiIcon("pip")}
-        <span>Mở PiP</span>
-      </button>
+      <div class="map-control-dock" aria-label="Điều khiển bản đồ">
+        <button class="map-control-button" id="map-filter-trigger" type="button" aria-label="Mở bộ lọc điểm">
+          ${uiIcon("layers")}
+          <span>Bộ lọc</span>
+        </button>
+        <button class="map-control-button" id="map-hide-completed-trigger" type="button" aria-label="Ẩn điểm đã nhặt" aria-pressed="false">
+          ${uiIcon("eye")}
+          <span>Ẩn đã nhặt</span>
+        </button>
+        <button class="map-control-button" id="map-fit-trigger" type="button" aria-label="Căn toàn bản đồ">
+          ${uiIcon("fit")}
+          <span>Căn map</span>
+        </button>
+      <button class="map-switch-trigger" id="map-switch-trigger" type="button" aria-haspopup="dialog" aria-label="Chuyển bản đồ">
+          ${uiIcon("map")}
+          <span>Chuyển bản đồ</span>
+          ${uiIcon("switch")}
+        </button>
+        <button class="secondary-button map-pip-trigger" id="map-pip-trigger" type="button" aria-label="Mở bản đồ nổi trên cửa sổ game" aria-pressed="false" title="Mở bản đồ nổi (trình duyệt desktop hỗ trợ Document PiP)">
+          ${uiIcon("pip")}
+          <span>Mở PiP</span>
+        </button>
+      </div>
       <div class="map-hint">${uiIcon("fit")} Kéo để di chuyển · Cuộn để phóng to</div>
     </main>
   </div>
@@ -350,6 +365,9 @@ function mustQuery<T extends Element>(selector: string): T {
 const elements = {
   mapStage: mustQuery<HTMLElement>(".map-stage"),
   mapContainer: mustQuery<HTMLElement>("#map"),
+  mapFilterTrigger: mustQuery<HTMLButtonElement>("#map-filter-trigger"),
+  mapHideCompletedTrigger: mustQuery<HTMLButtonElement>("#map-hide-completed-trigger"),
+  mapFitTrigger: mustQuery<HTMLButtonElement>("#map-fit-trigger"),
   mapPipTrigger: mustQuery<HTMLButtonElement>("#map-pip-trigger"),
   sidebar: mustQuery<HTMLElement>("#sidebar"),
   sidebarToggle: mustQuery<HTMLButtonElement>("#sidebar-toggle"),
@@ -558,13 +576,14 @@ if ("serviceWorker" in navigator && import.meta.env.PROD) {
 
 async function bootstrapRemoteSession(): Promise<RemoteSession | undefined> {
   const url = new URL(window.location.href);
-  const inviteCode = url.searchParams.get("invite");
+  const inviteCode = consumeInviteCode(url);
+  if (inviteCode) {
+    window.history.replaceState(null, "", url);
+  }
 
   try {
     if (inviteCode) {
       const session = await syncClient.claimInvite(inviteCode);
-      url.searchParams.delete("invite");
-      window.history.replaceState(null, "", url);
       initialSyncMessage = `Thiết bị đã liên kết với ${session.profile.name}.`;
       return session;
     }
@@ -1004,8 +1023,18 @@ function renderStaticMapDetails(): void {
   elements.mapAttribution.textContent = activeMapPack.attribution;
   elements.demoNotice.hidden = activeMapPack.id !== demoMapPack.id;
   elements.hideCompleted.checked = hideCompleted;
+  renderMapControlState();
   renderFloorSelector();
   renderMapSwitcher();
+}
+
+function renderMapControlState(): void {
+  const pressed = String(hideCompleted);
+  elements.mapHideCompletedTrigger.setAttribute("aria-pressed", pressed);
+  elements.mapHideCompletedTrigger.classList.toggle("is-active", hideCompleted);
+  elements.mapHideCompletedTrigger.title = hideCompleted
+    ? "Hiện cả điểm đã nhặt"
+    : "Ẩn điểm đã nhặt";
 }
 
 function renderFloorSelector(): void {
@@ -1322,6 +1351,7 @@ async function applyActiveArea(areaId: string): Promise<void> {
   );
   updateRouteDetails();
   updateProgressDisplay();
+  renderMapControlState();
   map.fitBounds(activeRouteBounds(), {
     animate: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
     padding: [24, 24],
@@ -1406,6 +1436,8 @@ async function activateMapPack(
   renderCategories();
   initializeMap();
   renderMarkers();
+  renderMapControlState();
+  window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
   setSidebarOpen(false);
 }
 
@@ -1430,11 +1462,11 @@ async function confirmMapSwitch(): Promise<void> {
       if (!selectedMapPack) {
         throw new Error("Không tải được dữ liệu bản đồ đã chọn.");
       }
+      await activateMapPack(selectedMapPack, switchAreaId);
       await database.putSettings([
         { key: "activeMapPackId", value: switchMapId },
         { key: `activeArea:${switchMapId}`, value: switchAreaId },
       ]);
-      await activateMapPack(selectedMapPack, switchAreaId);
       closeDialog(elements.mapSwitchDialog);
       showToast(`Đã chuyển tới ${activeMapPack.title}.`);
       void syncRemoteProgress();
@@ -2442,8 +2474,37 @@ function bindEvents(): void {
   elements.hideCompleted.addEventListener("change", async () => {
     hideCompleted = elements.hideCompleted.checked;
     await database.putSetting("hideCompleted", hideCompleted);
+    renderMapControlState();
     renderMarkers();
   });
+
+  elements.mapFilterTrigger.addEventListener("click", () => {
+    setSidebarOpen(true);
+    window.requestAnimationFrame(() => {
+      elements.sidebar.scrollTo({
+        top: 0,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "auto"
+          : "smooth",
+      });
+      elements.searchInput.focus();
+    });
+  });
+
+  elements.mapHideCompletedTrigger.addEventListener("click", () => {
+    elements.hideCompleted.checked = !elements.hideCompleted.checked;
+    elements.hideCompleted.dispatchEvent(new Event("change"));
+  });
+
+  const fitActiveRoute = () => {
+    map.fitBounds(activeRouteBounds(), {
+      animate: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+      padding: [24, 24],
+    });
+    setSidebarOpen(false);
+  };
+
+  elements.mapFitTrigger.addEventListener("click", fitActiveRoute);
 
   elements.toggleAllCategories.addEventListener("click", async () => {
     const atlasCategoryIds = new Set(
@@ -2478,8 +2539,7 @@ function bindEvents(): void {
   });
 
   elements.fitMap.addEventListener("click", () => {
-    map.fitBounds(mapViewBounds);
-    setSidebarOpen(false);
+    fitActiveRoute();
   });
 
   elements.floorSelect.addEventListener("change", () => {

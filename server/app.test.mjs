@@ -3,18 +3,20 @@ import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { after, before, test } from "node:test";
-import { createWayfinderServer } from "./app.mjs";
+import { createWayfinderServer, RateLimiter } from "./app.mjs";
 import { hashToken } from "./security.mjs";
 
 const origin = "http://wayfinder.test";
 const tempDirectory = mkdtempSync(join(tmpdir(), "wayfinder-server-"));
 const databasePath = join(tempDirectory, "test.sqlite");
-const silentLogger = { error() {} };
+const loggedErrors = [];
+const silentLogger = { error(_message, context) { loggedErrors.push(context); } };
 const { server, repository } = createWayfinderServer({
   databasePath,
   distDirectory: join(tempDirectory, "missing-dist"),
   allowedOrigins: [origin],
   cookieSecure: false,
+  trustProxy: true,
   logger: silentLogger,
 });
 
@@ -166,4 +168,52 @@ test("state-changing endpoints reject foreign origins and invalid input", async 
     body: "{}",
   });
   assert.equal(wrongContentType.status, 415);
+});
+
+test("trusted proxy rate limiting uses the last forwarded address", async () => {
+  for (let attempt = 0; attempt < 180; attempt += 1) {
+    const response = await api("/health", {
+      headers: {
+        "X-Forwarded-For": `spoof-${attempt}, 198.51.100.42`,
+      },
+    });
+    assert.equal(response.status, 200);
+  }
+
+  const blocked = await api("/health", {
+    headers: { "X-Forwarded-For": "another-spoof, 198.51.100.42" },
+  });
+  assert.equal(blocked.status, 429);
+
+  const otherClient = await api("/health", {
+    headers: { "X-Forwarded-For": "spoof, 198.51.100.43" },
+  });
+  assert.equal(otherClient.status, 200);
+});
+
+test("rate limiter reclaims expired entries and caps unique clients", () => {
+  const realNow = Date.now;
+  let now = realNow();
+  Date.now = () => now;
+
+  try {
+    const limiter = new RateLimiter(2);
+    assert.equal(limiter.consume("client-a", 1, 10), true);
+    assert.equal(limiter.consume("client-b", 1, 10), true);
+    assert.equal(limiter.consume("client-c", 1, 10), false);
+
+    now += 11;
+    assert.equal(limiter.consume("client-c", 1, 10), true);
+    assert.equal(limiter.consume("client-a", 1, 10), true);
+  } finally {
+    Date.now = realNow;
+  }
+});
+
+test("unexpected request errors do not log query strings", async () => {
+  const staticBaseUrl = baseUrl.replace(/\/api$/, "");
+  const response = await fetch(`${staticBaseUrl}/?invite=secret-test-value`);
+  assert.equal(response.status, 500);
+  assert.equal(loggedErrors.at(-1)?.path, "/wuwa-map/");
+  assert.doesNotMatch(JSON.stringify(loggedErrors.at(-1)), /secret-test-value/);
 });

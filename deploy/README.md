@@ -71,8 +71,10 @@ sudo -u wuwa-map /usr/bin/node --env-file=/etc/wuwa-map.env \
   server/create-invite.mjs friend 72
 ```
 
-Gửi riêng URL được in ra. Sau khi mở thành công, URL invite bị xóa khỏi thanh
-địa chỉ và thiết bị giữ session bằng cookie `HttpOnly`.
+Gửi riêng URL được in ra. Mã invite nằm trong URL fragment nên không được gửi
+kèm request trang đầu; ứng dụng xóa mã khỏi thanh địa chỉ trước khi gọi API.
+Link query cũ vẫn được chấp nhận và cũng được xóa trước khi claim. Thiết bị giữ
+session bằng cookie `HttpOnly`.
 
 ## 6. Backup và quản lý thiết bị
 

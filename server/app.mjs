@@ -25,15 +25,32 @@ class HttpError extends Error {
   }
 }
 
-class RateLimiter {
-  constructor() {
+export class RateLimiter {
+  constructor(maxEntries = 10_000) {
     this.entries = new Map();
+    this.maxEntries = maxEntries;
+    this.operations = 0;
   }
 
   consume(key, limit, windowMs) {
     const now = Date.now();
-    const entry = this.entries.get(key);
+    this.operations += 1;
+    if (this.operations % 256 === 0) {
+      this.pruneExpired(now);
+    }
+
+    let entry = this.entries.get(key);
+    if (entry?.resetAt <= now) {
+      this.entries.delete(key);
+      entry = undefined;
+    }
     if (!entry || entry.resetAt <= now) {
+      if (this.entries.size >= this.maxEntries) {
+        this.pruneExpired(now);
+        if (this.entries.size >= this.maxEntries) {
+          return false;
+        }
+      }
       this.entries.set(key, { count: 1, resetAt: now + windowMs });
       return true;
     }
@@ -42,6 +59,14 @@ class RateLimiter {
     }
     entry.count += 1;
     return true;
+  }
+
+  pruneExpired(now) {
+    for (const [key, entry] of this.entries) {
+      if (entry.resetAt <= now) {
+        this.entries.delete(key);
+      }
+    }
   }
 }
 
@@ -116,7 +141,10 @@ function getClientIp(request, trustProxy) {
   if (trustProxy) {
     const forwarded = request.headers["x-forwarded-for"];
     if (typeof forwarded === "string") {
-      return forwarded.split(",")[0]?.trim() ?? "unknown";
+      const proxyObservedIp = forwarded.split(",").at(-1)?.trim();
+      if (proxyObservedIp) {
+        return proxyObservedIp;
+      }
     }
   }
   return request.socket.remoteAddress ?? "unknown";
@@ -394,7 +422,7 @@ export function createWayfinderServer({
       }
       logger.error("Unhandled request error", {
         method: request.method,
-        path: request.url,
+        path: (request.url ?? "/").split("?", 1)[0],
         error,
       });
       sendJson(response, 500, { error: "Lỗi server nội bộ." });

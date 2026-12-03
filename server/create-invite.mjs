@@ -26,7 +26,7 @@ try {
     (process.env.APP_ORIGIN ?? "http://127.0.0.1:8787").split(",")[0].trim(),
   );
   const inviteUrl = new URL("/wuwa-map/", appOrigin);
-  inviteUrl.searchParams.set("invite", code);
+  inviteUrl.hash = new URLSearchParams({ invite: code }).toString();
 
   console.log(`Profile: ${profile.name} (${profile.id})`);
   console.log(`Expires: ${new Date(expiresAt).toISOString()}`);
