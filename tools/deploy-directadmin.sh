@@ -208,6 +208,32 @@ PY
     "${API_BASE}/filemanager-actions/upload?dir=${directory_query}&name=${name_query}&perm=420&overwrite=true"
 }
 
+da_upload_file() {
+  local directory="$1"
+  local name="$2"
+  local local_file="$3"
+  local directory_query
+  local name_query
+  directory_query="$(python3 - "${directory}" <<'PY'
+import sys
+import urllib.parse
+
+print(urllib.parse.quote(sys.argv[1], safe=""))
+PY
+)"
+  name_query="$(python3 - "${name}" <<'PY'
+import sys
+import urllib.parse
+
+print(urllib.parse.quote(sys.argv[1], safe=""))
+PY
+)"
+  da_request "upload file" \
+    --request POST \
+    --form "file=@${local_file};type=application/octet-stream" \
+    "${API_BASE}/filemanager-actions/upload?dir=${directory_query}&name=${name_query}&perm=420&overwrite=true"
+}
+
 da_chmod_directories() {
   local deploy_dir="$1"
   python3 - "${deploy_dir}" <<'PY'
@@ -548,6 +574,8 @@ fi
 da_mkdir "${STAGING_DIR}"
 da_upload "${RELEASE_ROOT}" "${ARCHIVE_NAME}"
 da_extract "${ARCHIVE_PATH}" "${STAGING_DIR}"
+# DirectAdmin's archive extractor skips dotfiles; restore the tracked web policy explicitly.
+da_upload_file "${STAGING_DIR}" ".htaccess" "dist/.htaccess"
 da_chmod_directories "${STAGING_DIR}"
 verify_staging_release
 
