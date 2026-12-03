@@ -601,6 +601,12 @@ if [[ "${current_status}" == 200 ]]; then
 fi
 da_move "${STAGING_DIR}" "${REMOTE_DIR}"
 release_promoted=1
+# DirectAdmin/LiteSpeed may omit dotfiles during directory moves; restore it at the live path.
+da_upload_file "${REMOTE_DIR}" ".htaccess" "dist/.htaccess"
+if [[ "$(da_stat_status "${REMOTE_DIR}/.htaccess")" != 200 ]]; then
+  echo "The live .htaccess policy file was not created after promotion." >&2
+  exit 1
+fi
 
 public_verify_release
 if ! da_remove "${ARCHIVE_PATH}" false; then
