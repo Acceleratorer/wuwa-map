@@ -14,6 +14,8 @@
     <a href="./deploy/STATIC_HOSTING.md">Deploy static</a>
     ·
     <a href="./deploy/README.md">Deploy full-stack</a>
+    ·
+    <a href="./docs/LIVE-SYNC.md">Live Sync</a>
   </p>
 
   <p>
@@ -51,6 +53,7 @@
 |  Export/import JSON để backup hoặc chuyển tiến trình sang máy khác |
 |  Local-only fallback khi không có backend; PWA runtime cache cho production |
 |  Backend Node + SQLite tùy chọn với one-time invite và session dài hạn |
+|  Live Sync qua companion app + SSE, có marker player trong map/PiP |
 |  Import map pack riêng có validation, không khóa vào một nguồn dữ liệu |
 
 ## Snapshot dữ liệu
@@ -79,6 +82,7 @@ community-maintained.
 | Offline | Tiến trình vẫn lưu local | Local trước, đồng bộ lại sau |
 | Chuyển thiết bị | Export/import JSON | Đồng bộ qua backend |
 | Độ khó deploy | Rất thấp | Cần Node, HTTPS và storage bền |
+| Live Sync | Không có | Cần Node API + companion |
 
 Nếu chỉ đưa map cho một người bạn dùng trên một thiết bị, **static hosting là đủ**.
 Xem hướng dẫn tại [`deploy/STATIC_HOSTING.md`](deploy/STATIC_HOSTING.md).

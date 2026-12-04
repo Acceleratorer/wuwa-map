@@ -170,6 +170,72 @@ test("state-changing endpoints reject foreign origins and invalid input", async 
   assert.equal(wrongContentType.status, 415);
 });
 
+test("live session accepts a companion position and streams it to the map", async () => {
+  const inviteCode = "live_invite_code_1234567890_123456";
+  const now = Date.now();
+  repository.createInvite({
+    codeHash: hashToken(inviteCode),
+    profileId: "owner",
+    expiresAt: now + 60_000,
+    now,
+  });
+
+  const claim = await api("/invites/claim", {
+    method: "POST",
+    headers: jsonHeaders(),
+    body: JSON.stringify({ code: inviteCode }),
+  });
+  assert.equal(claim.status, 200);
+  const cookie = claim.headers.get("set-cookie")?.split(";", 1)[0];
+  assert.ok(cookie);
+
+  const liveSession = await api("/live/session", {
+    method: "POST",
+    headers: { ...jsonHeaders(), Cookie: cookie },
+    body: JSON.stringify({
+      maps: [
+        {
+          mapId: "clean-room-demo",
+          bounds: { minX: 0, minY: 0, maxX: 1000, maxY: 800 },
+        },
+      ],
+    }),
+  });
+  assert.equal(liveSession.status, 200);
+  const { token } = await liveSession.json();
+  assert.match(token, /^[a-zA-Z0-9_-]{32,100}$/);
+
+  const stream = await api("/live/stream?mapId=clean-room-demo", {
+    headers: { Cookie: cookie },
+  });
+  assert.equal(stream.status, 200);
+  assert.match(stream.headers.get("content-type") ?? "", /text\/event-stream/);
+  const reader = stream.body?.getReader();
+  assert.ok(reader);
+  const initial = await reader.read();
+  assert.match(new TextDecoder().decode(initial.value), /event: status/);
+
+  const position = await api("/live/position", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "X-Wayfinder-Live-Token": token,
+    },
+    body: JSON.stringify({
+      mapId: "clean-room-demo",
+      x: 120,
+      y: 240,
+      timestamp: Date.now(),
+    }),
+  });
+  assert.equal(position.status, 202);
+  const update = await reader.read();
+  const updateText = new TextDecoder().decode(update.value);
+  assert.match(updateText, /event: position/);
+  assert.match(updateText, /"x":120/);
+  await reader.cancel();
+});
+
 test("trusted proxy rate limiting uses the last forwarded address", async () => {
   for (let attempt = 0; attempt < 180; attempt += 1) {
     const response = await api("/health", {

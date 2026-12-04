@@ -1,6 +1,7 @@
 export type UiIconName =
   | "check"
   | "close"
+  | "copy"
   | "database"
   | "download"
   | "eye"
@@ -21,6 +22,7 @@ export type UiIconName =
 const ICON_CONTENT: Record<UiIconName, string> = {
   check: '<path d="m5 12 4 4L19 6"/>',
   close: '<path d="M18 6 6 18M6 6l12 12"/>',
+  copy: '<rect x="8" y="8" width="11" height="11" rx="2"/><path d="M5 16H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1"/>',
   database:
     '<ellipse cx="12" cy="5" rx="7" ry="3"/><path d="M5 5v6c0 1.7 3.1 3 7 3s7-1.3 7-3V5M5 11v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>',
   download: '<path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/>',

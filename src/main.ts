@@ -27,7 +27,12 @@ import {
   resolveCompatibleAreaId,
 } from "./progress-migration";
 import { LocalDatabase, progressRecordId } from "./storage";
-import { SyncApiError, SyncClient, type RemoteSession } from "./sync";
+import {
+  SyncApiError,
+  SyncClient,
+  type LivePosition,
+  type RemoteSession,
+} from "./sync";
 import { buildMarkerSearchIndex, normalizeSearchText } from "./marker-search";
 import { filterVisibleMarkers } from "./marker-visibility";
 import { consumeInviteCode } from "./invite-url";
@@ -226,6 +231,15 @@ app.innerHTML = `
         ${uiIcon("signal")}
         <span id="visible-count">0 điểm đang hiển thị</span>
       </div>
+      <section class="live-position-hud" id="live-position-hud" hidden aria-live="polite">
+        <div class="live-position-status">
+          <span class="live-position-dot"></span>
+          <span id="live-position-label">Live Sync tắt</span>
+        </div>
+        <button class="live-follow-button" id="live-follow-toggle" type="button" aria-pressed="false">
+          Theo dõi
+        </button>
+      </section>
       <div class="map-control-dock" aria-label="Điều khiển bản đồ">
         <button class="map-control-button" id="map-filter-trigger" type="button" aria-label="Mở bộ lọc điểm">
           ${uiIcon("layers")}
@@ -342,6 +356,23 @@ app.innerHTML = `
         </div>
       </section>
 
+      <section class="dialog-section live-sync-section">
+        <div class="live-sync-heading">
+          <div>
+            <h3>Live Sync</h3>
+            <p>Hiện vị trí từ companion app lên bản đồ và cửa sổ PiP.</p>
+          </div>
+          <span class="live-badge" id="live-sync-badge"><i></i><span id="live-sync-badge-label">OFFLINE</span></span>
+        </div>
+        <div class="live-sync-actions">
+          <button id="start-live-sync" class="primary-button" type="button">${uiIcon("signal")} Bật Live Sync</button>
+          <button id="copy-live-token" class="secondary-button" type="button" disabled>${uiIcon("copy")} Copy token</button>
+        </div>
+        <button id="stop-live-sync" class="danger-button full-width" type="button" hidden>Ngắt Live Sync</button>
+        <code class="live-token-output" id="live-token-output" hidden></code>
+        <small class="live-sync-help">Companion chỉ gửi tọa độ được phép. Không đọc memory, hook process hoặc tự động hóa game.</small>
+      </section>
+
       <div class="dialog-footer">
         <span id="storage-status">IndexedDB đang hoạt động</span>
         <button class="primary-button" value="cancel">${uiIcon("check")} Xong</button>
@@ -369,6 +400,9 @@ const elements = {
   mapHideCompletedTrigger: mustQuery<HTMLButtonElement>("#map-hide-completed-trigger"),
   mapFitTrigger: mustQuery<HTMLButtonElement>("#map-fit-trigger"),
   mapPipTrigger: mustQuery<HTMLButtonElement>("#map-pip-trigger"),
+  livePositionHud: mustQuery<HTMLElement>("#live-position-hud"),
+  livePositionLabel: mustQuery<HTMLElement>("#live-position-label"),
+  liveFollowToggle: mustQuery<HTMLButtonElement>("#live-follow-toggle"),
   sidebar: mustQuery<HTMLElement>("#sidebar"),
   sidebarToggle: mustQuery<HTMLButtonElement>("#sidebar-toggle"),
   sidebarScrim: mustQuery<HTMLButtonElement>("#sidebar-scrim"),
@@ -424,6 +458,12 @@ const elements = {
   mapPackFileInput: mustQuery<HTMLInputElement>("#map-pack-file-input"),
   syncStatus: mustQuery<HTMLElement>("#sync-status"),
   toast: mustQuery<HTMLElement>("#toast"),
+  liveSyncBadge: mustQuery<HTMLElement>("#live-sync-badge"),
+  liveSyncBadgeLabel: mustQuery<HTMLElement>("#live-sync-badge-label"),
+  startLiveSync: mustQuery<HTMLButtonElement>("#start-live-sync"),
+  copyLiveToken: mustQuery<HTMLButtonElement>("#copy-live-token"),
+  stopLiveSync: mustQuery<HTMLButtonElement>("#stop-live-sync"),
+  liveTokenOutput: mustQuery<HTMLElement>("#live-token-output"),
 };
 
 elements.mapPipTrigger.hidden =
@@ -510,6 +550,11 @@ let switchSectionId = catalogSectionForMap(activeMapPack.id)?.id ?? "";
 let switchAreaId = activeAreaId;
 let map: LeafletMap;
 let mapPipWindow: Window | undefined;
+let liveStreamCleanup: (() => void) | undefined;
+let liveToken: string | undefined;
+let livePosition: LivePosition | undefined;
+let liveStale = true;
+let liveFollowing = false;
 let mapPipPlaceholder: HTMLElement | undefined;
 let mapPipDragCleanup: (() => void) | undefined;
 let mapSwitchDialogPlaceholder: Comment | undefined;
@@ -520,6 +565,7 @@ let imageBounds: L.LatLngBounds;
 let mapContentBounds: L.LatLngBounds;
 let mapViewBounds: L.LatLngBounds;
 let markerLayer: LayerGroup;
+let livePlayerLayer: LayerGroup;
 let floorTileLayer: TileLayer | undefined;
 let floorScrimLayer: ImageOverlay;
 let toastTimer: number | undefined;
@@ -1437,6 +1483,8 @@ async function activateMapPack(
   initializeMap();
   renderMarkers();
   renderMapControlState();
+  renderLivePlayer();
+  await connectLiveStream(activeMapPack);
   window.requestAnimationFrame(() => map.invalidateSize({ pan: false }));
   setSidebarOpen(false);
 }
@@ -1777,6 +1825,7 @@ function initializeMap(): void {
   }).addTo(map);
   updateFloorLayer();
   markerLayer = L.layerGroup().addTo(map);
+  livePlayerLayer = L.layerGroup().addTo(map);
   map.fitBounds(activeRouteBounds(), { animate: false });
   if (window.matchMedia("(max-width: 820px)").matches) {
     map.setZoom(Math.min(map.getZoom() + 0.75, map.getMaxZoom()), {
@@ -1784,6 +1833,160 @@ function initializeMap(): void {
     });
   }
   map.setMaxBounds(mapContentBounds.pad(0.18));
+}
+
+function livePositionLatLng(position: LivePosition): L.LatLngExpression {
+  return [activeMapDimensions.height - position.y, position.x];
+}
+
+function renderLivePlayer(): void {
+  livePlayerLayer.clearLayers();
+  if (!livePosition || livePosition.mapId !== activeMapPack.id) {
+    return;
+  }
+
+  L.marker(livePositionLatLng(livePosition), {
+    icon: L.divIcon({
+      className: "live-player-marker",
+      html: '<span class="live-player-pulse"></span><span class="live-player-core"></span>',
+      iconSize: [34, 34],
+      iconAnchor: [17, 17],
+    }),
+    interactive: false,
+    zIndexOffset: 10_000,
+  }).addTo(livePlayerLayer);
+}
+
+function renderLiveState(): void {
+  const active = liveToken !== undefined;
+  const state = !active ? "offline" : liveStale ? "stale" : "live";
+  const label = !active
+    ? "Live Sync tắt"
+    : liveStale
+      ? "Đang chờ tọa độ"
+      : "Đang nhận vị trí";
+  elements.livePositionHud.hidden = !active;
+  elements.livePositionLabel.textContent = label;
+  elements.livePositionHud.dataset.state = state;
+  elements.liveSyncBadgeLabel.textContent = state === "live" ? "LIVE" : state === "stale" ? "STALE" : "OFFLINE";
+  elements.liveSyncBadge.dataset.state = state;
+  elements.liveFollowToggle.setAttribute("aria-pressed", String(liveFollowing));
+  elements.liveFollowToggle.textContent = liveFollowing ? "Đang theo dõi" : "Theo dõi";
+  elements.copyLiveToken.disabled = !liveToken;
+  elements.stopLiveSync.hidden = !active;
+  elements.startLiveSync.disabled = active;
+  elements.liveTokenOutput.hidden = !liveToken;
+  elements.liveTokenOutput.textContent = liveToken ?? "";
+}
+
+function applyLivePosition(position: LivePosition): void {
+  livePosition = position;
+  liveStale = false;
+  renderLiveState();
+  renderLivePlayer();
+  if (liveFollowing && position.mapId === activeMapPack.id) {
+    map.panTo(livePositionLatLng(position), { animate: false });
+  }
+}
+
+function stopLiveSync(): void {
+  const token = liveToken;
+  liveStreamCleanup?.();
+  liveStreamCleanup = undefined;
+  liveToken = undefined;
+  livePosition = undefined;
+  liveStale = true;
+  liveFollowing = false;
+  livePlayerLayer?.clearLayers();
+  renderLiveState();
+  if (token && remoteSession) {
+    void syncClient.stopLiveSession(token).catch(() => undefined);
+  }
+}
+
+async function startLiveSync(): Promise<void> {
+  if (!remoteSession) {
+    showToast("Live Sync cần profile đã liên kết server.", "error");
+    return;
+  }
+  elements.startLiveSync.disabled = true;
+  try {
+    const liveSession = await syncClient.createLiveSession([
+      {
+        mapId: activeMapPack.id,
+        bounds: activeMapPack.bounds ?? {
+          minX: 0,
+          minY: 0,
+          maxX: activeMapDimensions.width,
+          maxY: activeMapDimensions.height,
+        },
+      },
+    ]);
+    liveToken = liveSession.token;
+    liveStale = true;
+    liveStreamCleanup = syncClient.openLiveStream(
+      activeMapPack.id,
+      applyLivePosition,
+      (status) => {
+        liveStale = status.stale;
+        renderLiveState();
+        renderLivePlayer();
+      },
+      () => {
+        liveStale = true;
+        renderLiveState();
+        renderLivePlayer();
+      },
+    );
+    renderLiveState();
+    showToast("Live Sync đã bật. Copy token cho companion app.");
+  } catch (error) {
+    stopLiveSync();
+    elements.startLiveSync.disabled = false;
+    showToast(errorMessage(error), "error");
+  }
+}
+
+function liveRegistrationForMap(mapPack: MapPack) {
+  const dimensions = mapPackDimensions(mapPack);
+  return {
+    mapId: mapPack.id,
+    bounds: mapPack.bounds ?? {
+      minX: 0,
+      minY: 0,
+      maxX: dimensions.width,
+      maxY: dimensions.height,
+    },
+  };
+}
+
+async function connectLiveStream(mapPack: MapPack): Promise<void> {
+  if (!liveToken) {
+    return;
+  }
+  liveStreamCleanup?.();
+  liveStreamCleanup = undefined;
+  try {
+    await syncClient.addLiveMaps(liveToken, [liveRegistrationForMap(mapPack)]);
+    liveStreamCleanup = syncClient.openLiveStream(
+      mapPack.id,
+      applyLivePosition,
+      (status) => {
+        liveStale = status.stale;
+        renderLiveState();
+        renderLivePlayer();
+      },
+      () => {
+        liveStale = true;
+        renderLiveState();
+        renderLivePlayer();
+      },
+    );
+  } catch (error) {
+    liveStale = true;
+    renderLiveState();
+    showToast(`Không kết nối Live Sync cho ${mapPack.title}: ${errorMessage(error)}`, "error");
+  }
 }
 
 function createTileLayer(
@@ -2460,6 +2663,31 @@ function bindEvents(): void {
   elements.mapSwitchTrigger.addEventListener("click", openMapSwitcher);
   elements.mapPipTrigger.addEventListener("click", () => {
     void toggleMapPictureInPicture();
+  });
+  elements.startLiveSync.addEventListener("click", () => {
+    void startLiveSync();
+  });
+  elements.stopLiveSync.addEventListener("click", () => {
+    stopLiveSync();
+    showToast("Live Sync đã ngắt.");
+  });
+  elements.liveFollowToggle.addEventListener("click", () => {
+    liveFollowing = !liveFollowing;
+    renderLiveState();
+    if (liveFollowing && livePosition?.mapId === activeMapPack.id) {
+      map.panTo(livePositionLatLng(livePosition), { animate: false });
+    }
+  });
+  elements.copyLiveToken.addEventListener("click", async () => {
+    if (!liveToken) {
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(liveToken);
+      showToast("Đã copy live token cho companion app.");
+    } catch {
+      window.prompt("Copy live token này:", liveToken);
+    }
   });
   elements.confirmMapSwitch.addEventListener("click", () => {
     void confirmMapSwitch();

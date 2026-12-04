@@ -11,12 +11,19 @@ import {
   parseCookies,
   randomToken,
 } from "./security.mjs";
+import {
+  LIVE_TOKEN_PATTERN,
+  LiveSessionRegistry,
+  normalizeLiveBounds,
+  validateLivePosition,
+} from "./live-position.mjs";
 
 const APP_BASE = "/wuwa-map/";
 const API_BASE = "/wuwa-map/api";
 const MAX_BODY_BYTES = 64 * 1024;
 const ID_PATTERN = /^[a-zA-Z0-9:_-]{1,128}$/;
 const INVITE_PATTERN = /^[a-zA-Z0-9_-]{20,100}$/;
+const LIVE_MAPS_MAX = 50;
 
 class HttpError extends Error {
   constructor(status, message) {
@@ -164,6 +171,40 @@ function assertIdentifier(value, fieldName) {
   return value;
 }
 
+function liveTokenFromRequest(request) {
+  const token = request.headers["x-wayfinder-live-token"];
+  if (typeof token !== "string" || !LIVE_TOKEN_PATTERN.test(token)) {
+    throw new HttpError(401, "Live session token không hợp lệ.");
+  }
+  return token;
+}
+
+function parseLiveMaps(payload) {
+  if (
+    typeof payload !== "object" ||
+    payload === null ||
+    !Array.isArray(payload.maps) ||
+    payload.maps.length === 0 ||
+    payload.maps.length > LIVE_MAPS_MAX
+  ) {
+    throw new HttpError(400, "Danh sách bản đồ live không hợp lệ.");
+  }
+
+  return payload.maps.map((map) => {
+    if (typeof map !== "object" || map === null) {
+      throw new HttpError(400, "Bản đồ live không hợp lệ.");
+    }
+    const bounds = normalizeLiveBounds(map.bounds);
+    if (!bounds) {
+      throw new HttpError(400, "Phạm vi bản đồ live không hợp lệ.");
+    }
+    return {
+      mapId: assertIdentifier(map.mapId, "mapId"),
+      bounds,
+    };
+  });
+}
+
 function mimeType(pathname) {
   const types = {
     ".css": "text/css; charset=utf-8",
@@ -222,6 +263,7 @@ export function createWayfinderServer({
   const distRoot = resolve(distDirectory);
   const originSet = new Set(allowedOrigins);
   const rateLimiter = new RateLimiter();
+  const liveSessions = new LiveSessionRegistry();
   const sessionMaxAgeSeconds = sessionDays * 24 * 60 * 60;
 
   function authenticate(request) {
@@ -300,6 +342,27 @@ export function createWayfinderServer({
       return;
     }
 
+    if (request.method === "POST" && path === "/live/position") {
+      const token = liveTokenFromRequest(request);
+      const liveSession = liveSessions.get(token);
+      if (!liveSession) {
+        throw new HttpError(401, "Live session không tồn tại.");
+      }
+      if (!rateLimiter.consume(`live:${liveSession.tokenHash}`, 120, 60_000)) {
+        throw new HttpError(429, "Live Sync gửi quá nhanh.");
+      }
+      const result = validateLivePosition(await readJson(request), liveSession);
+      if (result.error) {
+        throw new HttpError(400, result.error);
+      }
+      liveSessions.publish(token, result.position);
+      sendJson(response, 202, {
+        accepted: true,
+        receivedAt: result.position.receivedAt,
+      });
+      return;
+    }
+
     const session = authenticate(request);
     if (!session) {
       throw new HttpError(401, "Thiết bị chưa được xác thực.");
@@ -318,6 +381,87 @@ export function createWayfinderServer({
       sendJson(response, 200, {
         records: repository.getProgress(session.profile.id, mapId),
       });
+      return;
+    }
+
+    if (request.method === "POST" && path === "/live/session") {
+      assertAllowedOrigin(request, originSet);
+      const payload = await readJson(request);
+      const maps = parseLiveMaps(payload);
+      liveSessions.removeForOwner(session.profile.id);
+      const token = randomToken();
+      for (const map of maps) {
+        liveSessions.register(token, map.mapId, map.bounds, session.profile.id);
+      }
+      sendJson(response, 200, {
+        token,
+        maps: maps.map((map) => map.mapId),
+      });
+      return;
+    }
+
+    if (request.method === "POST" && path === "/live/session/maps") {
+      assertAllowedOrigin(request, originSet);
+      const payload = await readJson(request);
+      if (
+        typeof payload !== "object" ||
+        payload === null ||
+        typeof payload.token !== "string" ||
+        !LIVE_TOKEN_PATTERN.test(payload.token)
+      ) {
+        throw new HttpError(400, "Live session token không hợp lệ.");
+      }
+      const liveSession = liveSessions.get(payload.token);
+      if (!liveSession || liveSession.ownerProfileId !== session.profile.id) {
+        throw new HttpError(401, "Live session không tồn tại.");
+      }
+      for (const map of parseLiveMaps(payload)) {
+        liveSessions.register(
+          payload.token,
+          map.mapId,
+          map.bounds,
+          session.profile.id,
+        );
+      }
+      sendJson(response, 200, { maps: [...liveSession.maps.keys()] });
+      return;
+    }
+
+    if (request.method === "POST" && path === "/live/session/stop") {
+      assertAllowedOrigin(request, originSet);
+      const payload = await readJson(request);
+      if (
+        typeof payload !== "object" ||
+        payload === null ||
+        typeof payload.token !== "string" ||
+        !LIVE_TOKEN_PATTERN.test(payload.token)
+      ) {
+        throw new HttpError(400, "Live session token không hợp lệ.");
+      }
+      const liveSession = liveSessions.get(payload.token);
+      if (!liveSession || liveSession.ownerProfileId !== session.profile.id) {
+        throw new HttpError(401, "Live session không tồn tại.");
+      }
+      liveSessions.remove(payload.token);
+      sendEmpty(response, 204);
+      return;
+    }
+
+    if (request.method === "GET" && path === "/live/stream") {
+      const mapId = assertIdentifier(url.searchParams.get("mapId"), "mapId");
+      const liveSession = liveSessions.getForOwner(session.profile.id);
+      if (!liveSession?.maps.has(mapId)) {
+        throw new HttpError(404, "Live session chưa đăng ký bản đồ này.");
+      }
+      response.writeHead(200, {
+        "Content-Type": "text/event-stream; charset=utf-8",
+        "Cache-Control": "no-cache, no-store, must-revalidate",
+        Connection: "keep-alive",
+        "X-Accel-Buffering": "no",
+      });
+      response.flushHeaders?.();
+      const cleanup = liveSessions.subscribe(liveSession.tokenHash, mapId, response);
+      request.once("close", cleanup);
       return;
     }
 
